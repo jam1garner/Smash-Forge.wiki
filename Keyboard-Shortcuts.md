@@ -17,7 +17,7 @@
 | ------------- | ------------- |
 |r| save render alpha|
 |p | save render no alpha|
-|g | save gif|
+|g | save gif for selected animation|
 |f | toggle fps camera |
 |shift | increase zoom speed |
 |up  | zoom in |
