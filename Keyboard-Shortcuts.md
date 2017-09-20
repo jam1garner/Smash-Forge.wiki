@@ -21,7 +21,6 @@
 |shift | increase zoom speed |
 |up  | zoom in |
 |down | zoom out |
-|SKAPON | ??? |
 
 
 
