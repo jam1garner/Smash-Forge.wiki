@@ -1,6 +1,7 @@
 | Keystroke | Action |
 | ------------- | ------------- |
 |ctrl + o| open file|
+| ctrl + s | save file|
 |ctrl + shift + o| open character folder|
 |ctrl + shift + s| open stage folder|
 
