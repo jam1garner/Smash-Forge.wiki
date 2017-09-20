@@ -1,5 +1,14 @@
 ## File  
+**Open NUT-**  
+**New NUT-**  
+**Save NUT (ZLIB)-**  
+**Export Entire NUT-**  
+**Import Entire NUT-**  
 ## Texture  
+**Import-**  
+**Export-**  
+**Remove-**  
+**Replace-**  
 ## Editing  
 **Edit Width Default Program-** Opens the selected texture in the default program for .DDS files.    
 **Pick Program to Edit With-**  Select a program to open and edit the selected texture.  
