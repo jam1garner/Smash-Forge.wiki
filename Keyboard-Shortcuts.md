@@ -8,7 +8,7 @@
 ### NUD Material Editor
 | Keystroke | Action |
 | ------------- | ------------- |
-|d| delete material property|
+|d / delete| delete material property|
 
 
 ### Viewport
