@@ -1,5 +1,5 @@
 ## What is Smash Forge?
-Smash Forge is a program started by Jam1Garner with help from Ploaj, Smb123w64gb, Sammi and others for working with Smash 4 filetypes. It includes Model importing, animation importing, and working with everything from character movesets to level data. 
+Smash Forge is a program started by Jam1Garner with help from Ploaj, Sammi, Struz, SMG, Rubendal, Smb123w64gb, and others for working with Smash 4 filetypes. It includes Model importing, animation importing, and working with everything from character movesets to level data. 
 
 ## How do I run Smash Forge?
 Download the latest_commit.zip from the releases tab on the Github page. Extract the zip folder and run the exe file. The program runs from within the folder, so no installer is necessary. Be sure to not download the source code, which requires visual studio to build the solution file.
