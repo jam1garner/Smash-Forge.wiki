@@ -1,3 +1,9 @@
+| Keystroke | Action |
+| ------------- | ------------- |
+|ctrl + o| open file|
+|ctrl + shift + o| open character folder|
+|ctrl + shift + s| open stage folder|
+
 ### NUD Material Editor
 | Keystroke | Action |
 | ------------- | ------------- |
