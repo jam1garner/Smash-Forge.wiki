@@ -7,17 +7,17 @@
 
 
 # Model Render Settings
-Show Vertex Colors- enables/disables the rendering of vertex color and vertex alpha  
-Show Normals-  
-Material Lighting  
-Use Normal Maps  
-Camera Light  
-Diffuse Intensity  
-Specular Intensity  
-Fresnel Intensity  
-Ambient Intensity  
-Reflection Intensity  
-Model Scale  
+**Show Vertex Colors-** enables/disables the rendering of vertex color and vertex alpha  
+**Show Normals-**    
+**Material Lighting**    
+**Use Normal Maps**    
+**Camera Light**    
+**Diffuse Intensity**    
+**Specular Intensity**    
+**Fresnel Intensity**    
+**Ambient Intensity**    
+**Reflection Intensity**    
+**Model Scale**    
 
 ## Render Modes
 **Texture-** Fully shaded with all textures and materials rendered. Allows for alpha blending.   
@@ -33,12 +33,12 @@ Model Scale
 
 
 ### Character Lighting
-Diffuse  
-Ambient  
-Fresnel Sky   
-Fresnel Ground  
-Specular  
-Reflection    
+**Diffuse**    
+**Ambient**    
+**Fresnel Sky**     
+**Fresnel Ground**    
+**Specular**    
+**Reflection**      
 
 ### Stage Lighting
 Diffuse Lights  
