@@ -1,2 +1,2 @@
-Welcome to the Smash-Forge wiki!
-WIP
+## What is Smash Forge?
+
