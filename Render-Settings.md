@@ -9,15 +9,20 @@
 # Model Render Settings
 **Show Vertex Colors-** enables/disables the rendering of vertex color and vertex alpha  
 **Show Normals-**    
-**Material Lighting**    
-**Use Normal Maps**    
-**Camera Light**    
-**Diffuse Intensity**    
-**Specular Intensity**    
-**Fresnel Intensity**    
-**Ambient Intensity**    
-**Reflection Intensity**    
-**Model Scale**    
+**Material Lighting-** enables/disables material lighting. Material Lighting enables you to accurately preview NUD materials in real time in custom lighting conditions. This can reduce the need for in game testing of textures and materials.  
+* Diffuse
+* Fresnel
+* Specular
+* Reflection  
+    
+**Use Normal Maps-** enables/disables normal map rendering. Ambient occlusion, which is stored in the alpha channel of the normal maps will always be rendered, however.     
+**Camera Light-** When enabled, all of the light rotation values for character lights will be overridden with 0. This does not affect stage lighting. Light will appear to shine from the camera.     
+**Diffuse Intensity-** intensity multiplier for the diffuse component. Diffuse lighting uses a color gradient between the diffuse and ambient color.        
+**Specular Intensity-** intensity multiplier for the specular component.    
+**Fresnel Intensity-** intensity multiplier for the specular component.      
+**Ambient Intensity-** intensity multiplier for the ambient portion of the diffuse component. Diffuse lighting uses a color gradient between the diffuse and ambient color.        
+**Reflection Intensity-** intensity multiplier for the reflection component, which includes, cubemaps, stage cubemaps, and sphere maps.      
+**Model Scale-**    
 
 ## Render Modes
 **Texture-** Fully shaded with all textures and materials rendered. Allows for alpha blending.   
