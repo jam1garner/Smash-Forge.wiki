@@ -11,7 +11,7 @@
 **Remove-** Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.  
 **Replace-** Replace the selected texture with a DDS or PNG image on your computer.  
 ## Editing  
-**Edit Width Default Program-** Opens the selected texture in the default program for .DDS files.    
+**Edit With Default Program-** Opens the selected texture in the default program for .DDS files.    
 **Pick Program to Edit With-**  Select a program to open and edit the selected texture.  
 **Import Edited File-**  Import the edited version of the selected texture. This will replace the existing texture with the edited one. Select this option after saving and editing the texture.  
 **TexID-** Opens a window to select the type, character, and slot number for the new texture IDs. This affects all textures in the selected NUT. Values in the popup window are in decimal, but the texture list will display the values in hexadecimal.  
