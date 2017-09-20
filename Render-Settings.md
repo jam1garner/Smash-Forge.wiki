@@ -1,3 +1,11 @@
+# Display Settings  
+**Render Model**  
+**Render Bones**  
+**Render Camera Path**  
+**Render Floor-** enables/disables drawing the floor grid.  
+**Render Background-** enables/disables drawing the background. The background color is black when disabled. Renders with alpha will have transparent backgrounds with this disabled.  
+
+
 # Model Render Settings
 Show Vertex Colors- enables/disables the rendering of vertex color and vertex alpha  
 Show Normals-  
@@ -19,9 +27,9 @@ Model Scale
 **Vertex Color** - Displays the RGB channels of the vertex color. Alpha blending is disabled.  
 **Ambient Occlusion-** Displays the alpha channel of the normal maps, which is the ambient occlusion map. Alpha blending is disabled.  
 **UVCoords-** The red channel is the U coordinate, the green channel is the V coordinates, and the blue channel is always 1. Alpha blending is disabled.  
-UVTestPattern  
-Tangents  
-Bitangents  
+**UVTestPattern-** Renders the model with a single UV test pattern texture for every model. This is useful for checking UV maps.  
+**Tangents-** Displays the tangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
+**Bitangents-** Displays the bitangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
 
 
 ### Character Lighting
