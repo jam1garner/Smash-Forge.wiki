@@ -42,3 +42,7 @@
 
 ### Stage Lighting
 **Diffuse Lights**    
+
+# System Information  
+### OpenGL Version:  
+### Renderer:  
