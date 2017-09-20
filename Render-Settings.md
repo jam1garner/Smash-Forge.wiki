@@ -41,4 +41,4 @@
 **Reflection**      
 
 ### Stage Lighting
-Diffuse Lights  
+**Diffuse Lights**    
