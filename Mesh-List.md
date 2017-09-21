@@ -12,8 +12,9 @@ Reposition
 Single Bind to Bone  
 ## Polygons  
 **Edit Material-** opens a material editor for the selected polygon. See the NUD Material Editor page for more information. Many changes in the material editor will be rendered in real time in the viewport with Material Lighting enabled.    
-Copy Material  
-Delete   
-Flip UVs  
+**Copy Material-** opens a polygon selector to select what materials will be replaced with the currently selected material. Forge will crash if you try to copy a material to itself. Materials are linked until you close and reopen Forge, meaning that editing one instance of a copied material will affect all other instances.  
+**Delete-** deletes the selected polygon. This cannot be undone.     
+**Flip UVs (Vertical)-**  
+**Flip UVs (Horizontal)-**  
 **Smooth Normals-** averages the normals of the selected polygon. This action cannot be undone.   
 **Detach-**    
