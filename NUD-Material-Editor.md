@@ -6,12 +6,12 @@
 The material flags represented in hexadecimal. Editing the values in the text box will update the material flags.
 Some flags values will be rendered in the viewport. Changing the 4th byte will change the textures used.
 ## Blending  
-**SrcFactor-**  
-**DstFactor-**  
-**AlphaTest-**  
-**AlphaFunc-**  
-**Ref Alpha-**  
-**Cull Mode-**  
+**SrcFactor-** the source factor used for alpha blending.  
+**DstFactor-** the destination factor used for alpha blending.  
+**AlphaTest-** enables/disables alpha testing.  
+**AlphaFunc-** the function used to test whether a fragment passes or fails the alpha test.  
+**Ref Alpha-** the comparison value used to discard fragments when alpha testing. Values are 0 - 255 rather than 0.0 - 1.0.  
+**Cull Mode-** enables/disables face culling. Back or front faces can be culled.  
 **z-Buffer Offset-**  
 # Textures Tab  
 **Texture Preview-** renders the RGB channels on the left and the alpha channel on the right for the selected texture.  
