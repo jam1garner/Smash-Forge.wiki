@@ -4,9 +4,9 @@ The corresponding menu can be accessed by right clicking a model, polygon group,
 ## Models
 **Save as NUD-** Save the selected model as a NUD. Use this option when you are done making changes to a model. If you edit multiple models, you will have to save each model individually.   
 **Make Metal-** converts all the materials of the selected model to a metal material. This feature preserves normal and diffuse maps, meaning that the texture IDs of the diffuse map and normal map will be the same in the metal material. Materials that do not have a normal map will not use a metal material with a normal map.    
-Material  
-Merge  
-Add Blank Mesh  
+**Material-** export as XML saves an XML file containing all the material data for the model. This file can be edited in any text editor.  Import from XML injects the materials from an XML file. This is useful for transferring old materials to a new model.    
+**Merge-**    
+**Add Blank Mesh-**    
 ## Polygon Groups  
 Reposition  
 Single Bind to Bone  
