@@ -1,0 +1,15 @@
+For model imports, open a DAE model file in Forge. It is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc/_projects.php&showproject=91) before importing the model for the best results.
+
+## Import Options
+
+**Flip UVs -** Vertically flips the texture coordinates (UVs)  
+**Rotate 90 -** Rotates the imported model 90 degrees along the X Axis  
+**Remove \#\#\# from Mesh Name -** Removes the "\#\#\#" text that is generated in some 3D modelling programs  
+**Import Textures -** Imports all textures associated with the model into the NUT Editor, as long as their names are 1 to 8-digit hexadecimal numbers and are either dds or png image files  
+**Ignore Vertex Colors (sets all to 127) -** Sets all Vertex Colors on the model to 127, 127, 127  
+**Divide Vert Color by 2 -** Divides the value of each color channel by 2 for all parts of the model with Vertex Colors  
+**Smooth Normals -** Averages the normals of the imported model  
+**Use Stage Material -** Sets the Material Flags for each mesh to "A4011041"  
+**Scale -** Scales the imported model using this value as a multiplier  
+**Vert Type -** How precise Normals, Tangents, and Bitangents are  
+**Bone Type -** 
