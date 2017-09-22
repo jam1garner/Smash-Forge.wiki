@@ -1,5 +1,5 @@
 ## Importing a DAE to use with Smash Forge
-NUD files can be created in Smash Forge from models in the DAE format. This allows for importing custom models. The most reliable method to get a DAE to work with Forge is to export the FBX from 3ds Max with the axis set to z-up under advanced options. Open the FBX file in Noesis and export as DAE. Open the DAE file in Smash Forge and select the appropriate import settings. Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc/_projects.php&showproject=91) before importing the model for the best results.
+NUD files can be created in Smash Forge from models in the DAE format. This allows for importing custom models. The most reliable method to get a DAE to work with Forge is to export the FBX from 3ds Max with the axis set to z-up under advanced options. Open the FBX file in Noesis and export as DAE. Open the DAE file in Smash Forge and select the appropriate import settings. Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php) before importing the model for the best results.
 
 ## Import Options
 
