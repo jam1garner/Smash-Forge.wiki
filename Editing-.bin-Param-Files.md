@@ -47,3 +47,5 @@ complete or partially complete labels in Smash Forge.
 * simple_cafe_param.bin
 * simple_character_db_cafe.bin
 * stage_param.bin
+
+## Editing ui_character_db.bin
