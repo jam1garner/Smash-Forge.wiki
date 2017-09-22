@@ -6,8 +6,6 @@ The LVD Editor is located in the tab labelled "Level Editor" at the bottom of th
 
 # Collisions
 
-## Parameters
-
 ### Name  
 The name of the collision  
 ### Start Position  
@@ -49,21 +47,35 @@ Disables the ability for players to perform a Wall Jump on the Line
 
 # Spawns
 
-Where players are spawned in at the beginning of a match. 4 to 8 Spawns can be created for one LVD. The naming for them is as follows:
+Where players are spawned in at the beginning of a match. 4 to 8 spawns can be created for one LVD. The naming for them is as follows:
 
 **Name 1:** SPAWN\_00\_P0X  
 **Name 2:** 00\_P0X
 
-"X" is the player number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the Respawns.
+"X" is the player number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
 
 # Respawns
 
-Where a player's Repsawn Platform stops moving after they die. You must have 1 Respawn for each Spawn. The naming for Respawns is as follows:
+Where a player's respawn platform stops moving after they die. You must have 1 respawn for each Spawn. The naming for respawns is as follows:
 
 **Name 1:** RESPAWN\_00\_P0X  
 **Name 2:** 00\_P0X
 
-"X" is the player number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the Respawns.
+"X" is the player number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
+
+# Enemy Spawners
+
+# Item Spawners
+
+The areas where items will be spawned in. Each entry has sections that are further divided into vertices. The area between the vertices is where ttems will be spawned periodically.
+
+### Sections
+
+These can be created using the **+** button and can be removed with the **-** button. You must have one selected to edit its Vertices
+
+### Vertices
+
+These can be created using the **+** button and can be removed with the **-** button. They can be moved using the X and Y boxes.
 
 # Camera Bounds
 
@@ -83,21 +95,7 @@ The boundaries of where players will die if they cross them. It is generally a g
 **Y+ -** The boundary in the positive Y direction, above the stage  
 **Y- -** The boundary in the negative Y direction, underneath the stage
 
-# Enemy Spawners
-
-# Item Spawners
-
-The areas where Items will be spawned in. Each entry has Sections that are further divided into Vertices. The area between the Vertices is where Items will be spawned periodically.
-
-### Sections
-
-These can be created using the **+** button and can be removed with the **-** button. You must have one selected to edit its Vertices
-
-### Vertices
-
-These can be created using the **+** button and can be removed with the **-** button. They can be moved using the X and Y boxes.
-
-## General Points
+# General Points
 
 Used to mark the placement of certain actions within the stage. They must exist in order for the actions to work properly. They must all be named:
 
