@@ -1,16 +1,17 @@
 ## File  
 ### Open NUT
-
+Open a NUT file from your computer.
 ### New NUT
 creates a new, empty NUT.  
 ### Save NUT
 Save the selected NUT file to the specified location.    
 ### Save NUT (ZLIB)
-
+Save the selected NUT file with ZLIB compression to the specified location.
 ### Export Entire NUT
 save all textures from the selected NUT as DDS files to the specified folder. This does not preserve mipmaps for unmodified NUTS from the game.  
 ### Import Entire NUT
 imports all the DDS files from the specified folder and creates a new NUT.  
+
 ## Texture  
 ### Import
 Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature.  
@@ -32,6 +33,6 @@ Opens a window to select the type, character, and slot number for the new textur
 
 ## Texture Settings Panel  
 ### Hash ID
-the texture ID displayed in hexadecimal. Typing in the textbox will edit the texture ID of the selected texture. Save the NUT to save your changes.  
+The texture ID displayed in hexadecimal. Typing in the textbox will edit the texture ID of the selected texture. Save the NUT to save your changes.  
 ### RGBA
-enables/disables rendering of the Red, Green, Blue, and Alpha Channels for all textures in the NUT editor.   
+Enables/disables rendering of the Red, Green, Blue, and Alpha Channels for all textures in the NUT editor.   

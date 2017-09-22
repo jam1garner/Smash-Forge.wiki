@@ -1,8 +1,28 @@
 # Material Presets  
+If you do not have the material presets listed below, you should redownload the latest_commit.zip. Descriptions, images, and usage tips can be found in Part 2 of the material editing guide.  
+* Character Mats
+    * Mat01 [Beginners Material]
+    * Mat02 [Standard Nrm Map]
+    * Mat03 [Skin Ramp]
+    * Mat04 [Metal NUD]
+    * Mat05 [Metal Ganon Armor]
+    * Mat06 [Metal Reflectivity Map]
+    * Mat07 [Cel-Shade]
+    * Mat08 [Material Colored Hair]
+    * Mat09 [Satin Material]
+    * Mat10 [Smash64 Look]
+    * Mat11 [JoeTE Glow]
+    * Mat12 [Bayo Hair Spec Ramp]
+* Stage Mats
+
 ### Load Preset  
-Replace the current material with one of the material presets. There are different presets for character and stage materials.  
+Replace the current material with one of the material presets. There are different presets for character and stage materials.
 ### Save Preset  
 Saves the current material as a .NMT file you can use when loading presets. Place your material presets in the materials folder of the Smash Forge main directory.  
+
+# Material Selector
+Most material will only have a `Material_0`. For materials with multiple layers, such as eyes with final smash materials, you will also be able to select the `Material_1`.
+
 # Material Flags Tab  
 ##  Flags
 The material flags represented in hexadecimal. Editing the values in the text box will update the material flags.
@@ -21,12 +41,33 @@ The comparison value used to discard fragments when alpha testing. Values are 0 
 ### Cull Mode
 Enables/disables face culling. Back or front faces can be culled.  
 ### z-Buffer Offset  
+
+## Effects
+### Shadows
+### Glow
+
 # Textures Tab  
-### Texture Preview  
+## Textures  
 Renders the RGB channels on the left and the alpha channel on the right for the selected texture.  
 ### Textures List  
 Displays the texture types used for the current material. Changing the texture flags will update this list.  
-**Texture ID-** displays the ID of the currently selected texture. If you want to change the ID, use the NUT Editor instead.  
+## Texture ID
+Displays the ID of the currently selected texture. If you want to change the ID, use the NUT Editor instead. The Texture ID should match a texture in the model.nut or a dummy texture ID.
+
+## Texture Properties
+### WrapModeX
+### WrapModeY  
+### Map Mode
+### Min Filter
+The texure filtering method used for minimizing. This can usually just be left at `Nearest` or `Nearest_Mipmap_Linear`.
+### Mag Filter
+The texure filtering method used for magnification. Using `Linear` will prevent textures from looking jagged when zooming in. For low resolution spritework, such as Pac Man's ghosts, set this to `Nearest` to avoid blurring the textures.   
+### Mip Detail
+
+## 4th Byte (experimental WIP)
+This section contains checkboxes for all of the different texture types. The checkboxes are disabled for now until texture flags are better understood. Changing the 4th byte will change what checkboxes are enabled in this section.
+
+
 ## Effects
 ### Shadows  
 # Properties Tab  
