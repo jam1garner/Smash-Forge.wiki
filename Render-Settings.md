@@ -10,10 +10,11 @@
 **Show Vertex Colors-** enables/disables the rendering of vertex color and vertex alpha  
 **Show Normals-**    
 **Material Lighting-** enables/disables material lighting. Material Lighting enables you to accurately preview NUD materials in real time in custom lighting conditions. This can reduce the need for in game testing of textures and materials.  
-* Diffuse
-* Fresnel
-* Specular
-* Reflection  
+* **Diffuse-** half lambert shading with a diffuse/ambient color gradient.  
+* **Fresnel-** hemisphere fresnel lighting with ground and sky colors. The exponent is controlled by NU_fresnelParams.  
+* **Specular-** blinn-phong specular. The exponent is controlled by NU_specularParams for isotropic materials and NU_reflectionParams for anisotropic materials.  
+* **Reflection-** cubemap and sphere map reflections.      
+* **Values Rendered by Material Lighting-** NU_aoMinGain, NU_colorSamplerUV, NU_normalSamplerAUV, NU_effColorGain, NU_colorGain, NU_finalColorGain, NU_colorOffset, NU_diffuseColor, NU_specularColor, NU_specularColorGain, NU_specularParams, NU_fresnelColor, NU_fresnelParams, NU_reflectionColor, NU_reflectionParams, NU_softLightingParams, NU_customSoftLightParams, NU_alphaBlendParams  
     
 **Use Normal Maps-** enables/disables normal map rendering. Ambient occlusion, which is stored in the alpha channel of the normal maps will always be rendered, however.     
 **Camera Light-** When enabled, all of the light rotation values for character lights will be overridden with 0. This does not affect stage lighting. Light will appear to shine from the camera.     
