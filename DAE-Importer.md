@@ -8,8 +8,8 @@ For model imports, open a DAE model file in Forge. It is recommended to use [Noe
 **Import Textures -** Imports all textures associated with the model into the NUT Editor, as long as their names are 1 to 8-digit hexadecimal numbers and are either dds or png image files  
 **Ignore Vertex Colors (sets all to 127) -** Sets all Vertex Colors on the model to 127, 127, 127  
 **Divide Vert Color by 2 -** Divides the value of each color channel by 2 for all parts of the model with Vertex Colors  
-**Smooth Normals -** Averages the normals of the imported model  
-**Use Stage Material -** Sets the Material Flags for each mesh to "A4011041"  
+**Smooth Normals -** averages the normals of the imported model.  
+**Use Stage Material -** assigns a basic stage material to all models. The material flags will be set to A4011041.   
 **Scale -** Scales the imported model using this value as a multiplier  
-**Vert Type -** How precise Normals, Tangents, and Bitangents are  
-**Bone Type -** 
+**Vert Type -** precision of the vertex normals, tangents, and bitangents. Use Normals, Tan, Bi-Tan, Half Float (Half Float) for best results. Using the float option currently causes issues with tangents and bitangents.    
+**Bone Type -** precision of the skin weights. This is best set to Bone Weight(Float).
