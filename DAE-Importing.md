@@ -3,15 +3,27 @@ NUD files can be created in Smash Forge from models in the DAE format. This allo
 
 ## Import Options
 
-**Flip UVs -** Vertically flips the texture coordinates (UVs)  
-**Rotate 90 -** Rotates the imported model 90 degrees along the X Axis  
-**Remove \#\#\# from Mesh Name -** Removes the "\#\#\#" text that is generated in some 3D modelling programs  
-**Import Textures -** Imports all textures associated with the model into the NUT Editor, as long as their names are 1 to 8-digit hexadecimal numbers and are either dds or png image files  
-**Ignore Vertex Colors (sets all to 127) -** Sets all Vertex Colors on the model to 127, 127, 127  
-**Divide Vert Color by 2 -** Divides the value of each color channel by 2 for all parts of the model with Vertex Colors  
-**Smooth Normals -** averages the normals of the imported model.  
-**Use Stage Material -** assigns a basic stage material to all models. The material flags will be set to A4011041.   
-**Scale -** Scales the imported model using this value as a multiplier.  
-**Open VBN-** models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."    
-**Vert Type -** precision of the vertex normals, tangents, and bitangents. Use Normals, Tan, Bi-Tan, Half Float (Half Float) for best results. Using the float option currently causes issues with tangents and bitangents.    
-**Bone Type -** precision of the skin weights. This is best set to Bone Weight(Float).
+### Flip UVs  
+Vertically flips the texture coordinates (UVs)  
+### Rotate 90  
+Rotates the imported model 90 degrees along the X Axis  
+### Remove \#\#\# from Mesh Name
+Removes the "\#\#\#" text that is generated in some 3D modelling programs  
+### Import Textures  
+Imports all textures associated with the model into the NUT Editor, as long as their names are 1 to 8-digit hexadecimal numbers and are either dds or png image files  
+### Ignore Vertex Colors (sets all to 127)
+Sets all Vertex Colors on the model to 127, 127, 127  
+### Divide Vert Color by 2 
+Divides the value of each color channel by 2 for all parts of the model with Vertex Colors  
+### Smooth Normals 
+Averages the normals of the imported model.  
+### Use Stage Material
+Assigns a basic stage material to all models. The material flags will be set to A4011041.   
+### Scale
+Scales the imported model using this value as a multiplier.  
+### Open VBN 
+Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."    
+### Vert Type
+Precision of the vertex normals, tangents, and bitangents. Use Normals, Tan, Bi-Tan, Half Float (Half Float) for best results. Using the float option currently causes issues with tangents and bitangents.    
+### Bone Type 
+Precision of the skin weights. This is best set to Bone Weight(Float).
