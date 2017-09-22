@@ -11,6 +11,7 @@ NUD files can be created in Smash Forge from models in the DAE format. This allo
 **Divide Vert Color by 2 -** Divides the value of each color channel by 2 for all parts of the model with Vertex Colors  
 **Smooth Normals -** averages the normals of the imported model.  
 **Use Stage Material -** assigns a basic stage material to all models. The material flags will be set to A4011041.   
-**Scale -** Scales the imported model using this value as a multiplier  
+**Scale -** Scales the imported model using this value as a multiplier.  
+**Open VBN-** models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."    
 **Vert Type -** precision of the vertex normals, tangents, and bitangents. Use Normals, Tan, Bi-Tan, Half Float (Half Float) for best results. Using the float option currently causes issues with tangents and bitangents.    
 **Bone Type -** precision of the skin weights. This is best set to Bone Weight(Float).
