@@ -11,25 +11,24 @@ The default texture used for displaying TexID errors in forge can be edited with
 
 ### Floor Grid
 Rendering of the floor grid can be enabled/disabled with `True` or `False`.
-``` xml
+```xml
 <floor>
   <enabled>True</enabled>
   <style>Normal</style>
   <color>Gray</color>
   <size>30</size>
-</floor> ```
+</floor>
+```  
 
 ### Viewport Background
 ```xml
-<render_background>True</render_background>
-<back_gradient_top>#1A1A1A</back_gradient_top>
-<back_gradient_bottom>#4D4D4D</back_gradient_bottom> ```
-## Render Settings
-`<type>Texture</type>`  
-`<render_vertex_color>True</render_vertex_color>`    
-`<render_normals>True</render_normals>`   
-`<camera_light>True</camera_light>`  
-`<use_normal_map>True</use_normal_map>`
+<render_background>True</render_background>  
+<back_gradient_top>#1A1A1A</back_gradient_top>  
+<back_gradient_bottom>#4D4D4D</back_gradient_bottom>  
+```  
+
+## Render Settings  
+
 
 ### Model rendering
 ```xml
@@ -39,7 +38,8 @@ Rendering of the floor grid can be enabled/disabled with `True` or `False`.
   <render_wireframe>False</render_wireframe>
   <render_bones>True</render_bones>
   <render_bounding_boxes>False</render_bounding_boxes>
-</render_model>```
+</render_model>
+```
 
 ### Lighting  
 This section enables or disables the different components of Material Lighting. I recommend setting this to `True` by default to more accurately preview models.
@@ -50,7 +50,8 @@ This section enables or disables the different components of Material Lighting. 
   <render_specular>True</render_specular>
   <render_fresnel>True</render_fresnel>
   <render_reflection>True</render_reflection>
-</lighting>```
+</lighting>
+```
 
 ### FOV  
 ### Zoom Speed  
@@ -68,4 +69,5 @@ The rendering of various LVD components can be enabled or disabled with `True` a
   <render_general_points>True</render_general_points>
   <render_otherLVDEntries>True</render_otherLVDEntries>
   <render_swag>False</render_swag>
-</render_LVD>```
+</render_LVD>
+```
