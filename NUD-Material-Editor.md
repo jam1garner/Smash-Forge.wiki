@@ -1,12 +1,14 @@
 # Material Presets  
-**Load Preset-** replace the current material with one of the material presets. There are different presets for character and stage materials.  
-**Save Preset-** saves the current material as a .NMT file you can use when loading presets. Place your material presets in the materials folder of the Smash Forge main directory.  
+### Load Preset  
+Replace the current material with one of the material presets. There are different presets for character and stage materials.  
+### Save Preset  
+Saves the current material as a .NMT file you can use when loading presets. Place your material presets in the materials folder of the Smash Forge main directory.  
 # Material Flags Tab  
 ##  Flags
 The material flags represented in hexadecimal. Editing the values in the text box will update the material flags.
 Some flags values will be rendered in the viewport. Changing the 4th byte will change the textures used.
 ## Blending  
-### SrcFactor 
+### SrcFactor
 The source factor used for alpha blending.  
 ### DstFactor  
 The destination factor used for alpha blending.  
@@ -25,7 +27,7 @@ Renders the RGB channels on the left and the alpha channel on the right for the 
 ### Textures List  
 Displays the texture types used for the current material. Changing the texture flags will update this list.  
 **Texture ID-** displays the ID of the currently selected texture. If you want to change the ID, use the NUT Editor instead.  
-## Effects 
+## Effects
 ### Shadows  
 # Properties Tab  
 ### Properties  

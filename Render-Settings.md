@@ -1,9 +1,11 @@
 # Display Settings  
 ### Render Model  
+Enables/disables drawing of all models in the viewport. This is useful if you're only interested in seeing the skeleton, LVD, etc.  
 ### Render Bones  
+Enables/disables drawing VBN files in the viewport. Bones will always draw on top of everything else.  
 ### Render Camera Path  
 ### Render Floor
-Enables/disables drawing the floor grid.  
+Enables/disables drawing the floor grid. The appearance of the floor grid can be customized in the config file.    
 ### Render Background
 Enables/disables drawing the background. The background color is black when disabled. Renders with alpha will have transparent backgrounds with this disabled.  
 
@@ -12,14 +14,6 @@ Enables/disables drawing the background. The background color is black when disa
 ### Show Vertex Colors
 Enables/disables the rendering of vertex color and vertex alpha  
 ### Show Normals-    
-### Material Lighting
-Enables/disables material lighting. Material Lighting enables you to accurately preview NUD materials in real time in custom lighting conditions. This can reduce the need for in game testing of textures and materials.  
-* **Diffuse-** half lambert shading with a diffuse/ambient color gradient.  
-* **Fresnel-** hemisphere fresnel lighting with ground and sky colors. The exponent is controlled by NU_fresnelParams.  
-* **Specular-** blinn-phong specular. The exponent is controlled by NU_specularParams for isotropic materials and NU_reflectionParams for anisotropic materials.  
-* **Reflection-** cubemap and sphere map reflections.      
-* **Values Rendered by Material Lighting-** NU_aoMinGain, NU_colorSamplerUV, NU_normalSamplerAUV, NU_effColorGain, NU_colorGain, NU_finalColorGain, NU_colorOffset, NU_diffuseColor, NU_specularColor, NU_specularColorGain, NU_specularParams, NU_fresnelColor, NU_fresnelParams, NU_reflectionColor, NU_reflectionParams, NU_softLightingParams, NU_customSoftLightParams, NU_alphaBlendParams  
-
 
 ### Use Normal Maps  
 Enables/disables normal map rendering. Ambient occlusion, which is stored in the alpha channel of the normal maps will always be rendered, however.     
@@ -33,17 +27,45 @@ Intensity multiplier for the specular component.
 Intensity multiplier for the specular component.      
 ### Ambient Intensity  
 Intensity multiplier for the ambient portion of the diffuse component. Diffuse lighting uses a color gradient between the diffuse and ambient color.        
-**Reflection Intensity-** intensity multiplier for the reflection component, which includes, cubemaps, stage cubemaps, and sphere maps.      
-**Model Scale-**    
+### Reflection Intensity  
+Intensity multiplier for the reflection component, which includes, cubemaps, stage cubemaps, and sphere maps.      
+### Model Scale      
+
+## Material Lighting
+Enables/disables material lighting. Material Lighting enables you to accurately preview NUD materials in real time in custom lighting conditions. This can reduce the need for in game testing of textures and materials.  
+Diffuse half lambert shading with a diffuse/ambient color gradient.  
+#### Fresnel
+ hemisphere fresnel lighting with ground and sky colors. The exponent is controlled by NU_fresnelParams.  
+### Specular
+Blinn-phong specular. The exponent is controlled by NU_specularParams for isotropic materials and NU_reflectionParams for anisotropic materials.  
+### Reflection
+Cubemap and sphere map reflections.
+
+### Values Rendered by Material Lighting
+* NU_aoMinGain
+* NU_colorSamplerUV
+* NU_normalSamplerAUV, NU_effColorGain, NU_colorGain
+* NU_finalColorGain
+* NU_colorOffset
+* NU_diffuseColor
+* NU_specularColor
+* NU_specularColorGain
+* NU_specularParams
+* NU_fresnelColor
+* NU_fresnelParams,
+* NU_reflectionColor, NU_reflectionParams, NU_softLightingParams, NU_customSoftLightParams, NU_alphaBlendParams  
+
 
 ## Render Modes
+You can choose between several different rendering modes for previewing lighting/materials and debugging shading issues.
 ### Texture  
 Fully shaded with all textures and materials rendered. Allows for alpha blending.   
 ### Normals(Color)  
-Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps.     
+Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
 ### Normals(BnW)    
+A special greyscale representation of vertex normals. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
 ### Normal Maps  
- Displays the RGB channels of the normal maps. Alpha blending is disabled.  
+ Displays the RGB channels of the normal maps. Alpha blending is disabled. Models without a normal map will display the default texture.
 ### Vertex Color
 Displays the RGB channels of the vertex color. Alpha blending is disabled.  
 ### Ambient Occlusion  
@@ -58,16 +80,60 @@ Displays the tangents remapped to a visible range. Black regions will cause issu
 Displays the bitangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
 
 
-### Character Lighting
-**Diffuse**    
-**Ambient**    
-**Fresnel Sky**     
-**Fresnel Ground**    
-**Specular**    
-**Reflection**      
+# Character Lighting
+## Diffuse    
+Diffuse lighting is a gradient between the diffuse and ambient color based on the half lambert term.  
+`diffuseLighting = mix(ambientColor, diffuseColor, halfLambert)`
+### Hue
+Values range from 0 - 360.  
+### Saturation
+Saturation values range from 0 - 1.0.  
+### Intensity
+The intensity of the light.
+## Ambient   
+* **Hue - ** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
 
-### Stage Lighting
-**Diffuse Lights**    
+## Fresnel Sky   
+The sky color for the fresnel hemisphere lighting.
+
+* **Hue - ** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+## Fresnel Ground  
+The ground color for the fresnel hemisphere lighting.
+* **Hue - ** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+## Specular    
+* **Hue - ** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+## Reflection    
+* **Hue - ** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the cubemap reflections.  
+
+# Stage Lighting
+### Diffuse Lights
+* **Hue - ** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+### Stage Fog    
+* **Hue - ** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity (brightness) of the fog color.
+
+# Z Depth
+### Enable Depth testing
+Enables/disables depth testing for all models. Disabling depth testing looks better for Game & Watch but should be enabled for all other cases.  
+### Z Axis Scale
+Scales all of the depth values by the specified amount. This can be used to give objects a flat appearance (Game & Watch). The effect is purely visual and does not change the actual geometry.
 
 # System Information  
 When reporting issues with model rendering, please include this information to help diagnose issues.  
