@@ -9,7 +9,6 @@ Enables/disables drawing the floor grid. The appearance of the floor grid can be
 ### Render Background
 Enables/disables drawing the background. The background color is black when disabled. Renders with alpha will have transparent backgrounds with this disabled.  
 
-
 # Model Render Settings
 ### Show Vertex Colors
 Enables/disables the rendering of vertex color and vertex alpha  
