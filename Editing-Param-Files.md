@@ -1,10 +1,11 @@
-# Viewing .bin files in Smash Forge
+# Viewing param (.bin) files in Smash Forge
 Smash Forge contains labels for many of the common .bin files. All of the labelled .bin
 files have a corresponind .ini file in the `param_labels` folder. You can still edit .bin files
-that do not have a label. In this case, the groups and values will have basic number labels. The files
-can be opened using `File > Open > Open File` or `Ctrl + O`. The following param files have
-complete or partially complete labels in Smash Forge.
+that do not have a label. In this case, the groups and values will have basic number labels. The files can be opened using `File > Open > Open File` or `Ctrl + O`. The following param files have
+complete or partially complete labels in Smash Forge. The material_params.ini file is a special
+file used just by Smash Forge for providing labels and descriptions for material parameters.  
 
+## Labelled Param Files
 * stdat_Cave.bin
 * stdat_DKReturns.bin
 * stdat_DxOnett.bin
@@ -48,4 +49,50 @@ complete or partially complete labels in Smash Forge.
 * simple_character_db_cafe.bin
 * stage_param.bin
 
+## Param File Basic Structure
+When you open a param file, it will be structured into different groups. Each group can have
+multiple entries. Additionally, each entry can have
+multiple different values. A param file that hasn't been researched yet might be structured as follows.
+* Group [1]
+    * Entry [0]
+        * 0
+        * 1
+        * 2
+    * Entry [1]
+        * 0
+        * 1
+    * Entry [2]
+        * 0
+        * 1
+* Group [2]
+    * Entry [0]
+        * 0
+        * 1
+    * Entry [1]
+        * 0
+        * 1  
+
+The second example is from a labelled .bin file.
+* Light set
+    * Fighter light 0-1
+        * 0
+        * enabled
+        * Hue
+
+For each value in an entry, the left value is the label, and the right value is the value you are editing. For example:
+
+| Label | Value |
+| - | --- |
+|Hue| 210|
+|Color Saturation| 0|
+|Color Intensity| 0.5|
+
+
+# Editing Param files
+Once you have opened the appropriate param file, the param file will open in a new tab in Smash Forge. You can expand the groups and edit any of the entry values. When you are finished, make sure you
+are on the param tab and go to `File > Save` or press `Ctrl + S`. You can save the file to a new location or overwrite the existing param file.
+
 ## Editing ui_character_db.bin
+
+
+## Editing light_set_param.bin
