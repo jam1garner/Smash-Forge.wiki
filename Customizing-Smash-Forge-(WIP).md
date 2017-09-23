@@ -2,7 +2,7 @@
 The config file is saved in the Forge directory. You can edit the values in any text editor. You can also change the settings within the program itself and click file>save config. This will make your current settings the default settings every time Smash Forge is run. Not all settings can be saved to the config. The features below can be customized using the config file.   
 
 ## Editing the XML file
-The config file for Smash Forge uses the XML format. Values are enclosed between between opening and closing braces in the form `<param>value</param>`. Groups of parameters are organized in the same way. Some parameters are not added to the config file by default, but you can easily add them to the corresponding section.  
+The config file for Smash Forge uses the XML format. Values are enclosed between between opening and closing braces in the form `<param>value</param>`. Groups of parameters are organized in the same way. Some parameters are not added to the config file by default, but you can easily add them to the corresponding section.  Any text editor will work, but I recommend a text editor with syntax highlighting such as [Atom](https://atom.io/) or [Notepad++](https://notepad-plus-plus.org/).
 
 
 ## Config Settings
@@ -10,7 +10,7 @@ The config file for Smash Forge uses the XML format. Values are enclosed between
 The default texture used for displaying TexID errors in forge can be edited with the line `<default_texture>(texture location)</default_texture>`. Replace (texture location) with the file path to a texture on your computer.
 
 ### Floor Grid
-Rendering of the floor grid can be enabled/disabled with `True` or `False`.
+Rendering of the floor grid can be enabled/disabled with `True` or `False`. The floor style can be Normal, Textured, UserTexture, or Solid.
 ```xml
 <floor>
   <enabled>True</enabled>
@@ -28,9 +28,14 @@ Rendering of the floor grid can be enabled/disabled with `True` or `False`.
 ```  
 
 ## Render Settings  
-
+### Render Type
+The render types are Texture, Normals, NormalsBnW, NormalMap, VertColor, AmbientOcclusion, UVCoords, UVTestPattern, Tangents, and Bitangents.
+```xml
+<type>Texture</type>
+```
 
 ### Model rendering
+Model rendering can be enabled/disabled using the config. The rendering of a wireframe overlay, bones, and selection highlighting can also be enabled/disabled.
 ```xml
 <render_model>
   <enabled>True</enabled>
@@ -53,9 +58,6 @@ This section enables or disables the different components of Material Lighting. 
 </lighting>
 ```
 
-### FOV  
-### Zoom Speed  
-### Render Depth  
 ### LVD
 The rendering of various LVD components can be enabled or disabled with `True` and `False`, respectively.
 ```xml
