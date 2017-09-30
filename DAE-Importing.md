@@ -24,6 +24,6 @@ Scales the imported model using this value as a multiplier.
 ### Open VBN 
 Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."    
 ### Vert Type
-Precision of the vertex normals, tangents, and bitangents. Use Normals, Tan, Bi-Tan, Half Float (Half Float) for best results. Using the float option currently causes issues with tangents and bitangents.    
+Precision of the vertex normals, tangents, and bitangents. Currently, tangents and bitangents are always recalculated on import.  
 ### Bone Type 
 Precision of the skin weights. This is best set to Bone Weight(Float).
