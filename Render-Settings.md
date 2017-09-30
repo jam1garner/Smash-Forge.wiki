@@ -57,14 +57,16 @@ Cubemap and sphere map reflections.
 
 ## Render Modes
 You can choose between several different rendering modes for previewing lighting/materials and debugging shading issues.
-### Texture  
+### Shaded   
 Fully shaded with all textures and materials rendered. Allows for alpha blending.   
 ### Normals(Color)  
 Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
 ### Normals(BnW)    
 A special greyscale representation of vertex normals. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
+### Diffuse Maps
+Displays only the RGB channels of the diffuse textures with no shading.  
 ### Normal Maps  
- Displays the RGB channels of the normal maps. Alpha blending is disabled. Models without a normal map will display the default texture.
+Displays the RGB channels of the normal maps. Alpha blending is disabled. Models without a normal map will display the default texture.
 ### Vertex Color
 Displays the RGB channels of the vertex color. Alpha blending is disabled.  
 ### Ambient Occlusion  
