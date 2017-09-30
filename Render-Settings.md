@@ -12,8 +12,6 @@ Enables/disables drawing the background. The background color is black when disa
 # Model Render Settings
 ### Show Vertex Colors
 Enables/disables the rendering of vertex color and vertex alpha  
-### Show Normals-    
-
 ### Use Normal Maps  
 Enables/disables normal map rendering. Ambient occlusion, which is stored in the alpha channel of the normal maps will always be rendered, however.     
 ### Camera Light  
