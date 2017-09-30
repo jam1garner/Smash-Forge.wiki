@@ -142,3 +142,5 @@ When reporting issues with model rendering, please include this information to h
 The maximum shading language version supported by your computer. This should be at least 3.30 in order to use model rendering.  
 ### Renderer  
 Displays the name of the renderer (GPU). Examples include Intel(R)HD Graphics 620, Radeon(TM) RX 480 Graphics, etc.
+
+# Area Lights (WIP)
