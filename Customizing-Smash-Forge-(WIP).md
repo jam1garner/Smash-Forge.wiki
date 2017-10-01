@@ -19,6 +19,12 @@ Rendering of the floor grid can be enabled/disabled with `True` or `False`. The 
   <size>30</size>
 </floor>
 ```  
+### Camera Zoom Speed
+The `zoom_speed` controls the global zoom speed of the camera. The `zoom_speed` is multiplied by `zoom_modifier_speed` when you hold down shift.  
+``` xml
+<zoom_speed>1</zoom_speed>
+<zoom_modifier_multiplier>2</zoom_modifier_multiplier>
+```
 
 ### Viewport Background
 ```xml
