@@ -31,7 +31,7 @@ Intensity multiplier for the reflection component, which includes, cubemaps, sta
 ## Material Lighting
 Enables/disables material lighting. Material Lighting enables you to accurately preview NUD materials in real time in custom lighting conditions. This can reduce the need for in game testing of textures and materials.  
 Diffuse half lambert shading with a diffuse/ambient color gradient.  
-#### Fresnel
+### Fresnel
  hemisphere fresnel lighting with ground and sky colors. The exponent is controlled by NU_fresnelParams.  
 ### Specular
 Blinn-phong specular. The exponent is controlled by NU_specularParams for isotropic materials and NU_reflectionParams for anisotropic materials.  
