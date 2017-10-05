@@ -118,15 +118,21 @@ The ground color for the fresnel hemisphere lighting.
 * **Intensity -** the intensity of the cubemap reflections.  
 
 # Stage Lighting
-### Diffuse Lights
-* **Hue -** values range from 0 - 360.  
-* **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity of the light.
+## Diffuse Lights
+### Hue
+Values range from 0 - 360.  
+### Saturation
+Saturation values range from 0 - 1.0.  
+### Intensity
+The intensity of the light.
 
-### Stage Fog    
-* **Hue -** values range from 0 - 360.  
-* **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity (brightness) of the fog color.
+## Stage Fog    
+### Hue
+Values range from 0 - 360.  
+### Saturation
+Saturation values range from 0 - 1.0.  
+### Intensity
+The intensity (brightness) of the fog color.
 
 # Z Depth
 ### Enable Depth testing
