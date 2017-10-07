@@ -90,25 +90,25 @@ Saturation values range from 0 - 1.0.
 ### Intensity
 The intensity of the light.
 ## Ambient   
-* **Hue - ** values range from 0 - 360.  
+* **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
 ## Fresnel Sky   
 The sky color for the fresnel hemisphere lighting.
 
-* **Hue - ** values range from 0 - 360.  
+* **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
 ## Fresnel Ground  
 The ground color for the fresnel hemisphere lighting.
-* **Hue - ** values range from 0 - 360.  
+* **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
 ## Specular    
-* **Hue - ** values range from 0 - 360.  
+* **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
