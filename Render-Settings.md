@@ -58,6 +58,7 @@ You can choose between several different rendering modes for previewing lighting
 ### Shaded   
 Fully shaded with all textures and materials rendered. Allows for alpha blending.   
 ### Normals(Color)  
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render_Modes/normals_color.png" align="top" height="515" width="657" ></a>  
 Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
 ### Normals(BnW)    
 A special greyscale representation of vertex normals. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
