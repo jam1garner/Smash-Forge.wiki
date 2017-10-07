@@ -7,7 +7,11 @@ The config file for Smash Forge uses the XML format. Values are enclosed between
 
 ## Config Settings
 ### Default Texture
-The default texture used for displaying TexID errors in forge can be edited with the line `<default_texture>(texture location)</default_texture>`. Replace (texture location) with the file path to a texture on your computer.
+``` xml
+<default_texture>(texture location)</default_texture>.
+```
+The default texture used for displaying TexID errors in forge can be edited by adding the
+necessary line and changing the texture file path. Replace (texture location) with the file path to a texture on your computer.
 
 ### Floor Grid
 Rendering of the floor grid can be enabled/disabled with `True` or `False`. The floor style can be Normal, Textured, UserTexture, or Solid.
