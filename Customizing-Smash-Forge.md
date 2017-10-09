@@ -2,7 +2,7 @@
 The config file is saved in the Forge directory. You can edit the values in any text editor. You can also change the settings within the program itself and click file>save config. This will make your current settings the default settings every time Smash Forge is run. Not all settings can be saved to the config. The features below can be customized using the config file.   
 
 ## Editing the XML file
-The config file for Smash Forge uses the XML format. Values are enclosed between between opening and closing braces in the form `<param>value</param>`. Groups of parameters are organized in the same way. Some parameters are not added to the config file by default, but you can easily add them to the corresponding section.  Any text editor will work, but I recommend a text editor with syntax highlighting such as [Atom](https://atom.io/) or [Notepad++](https://notepad-plus-plus.org/).
+The config file for Smash Forge uses the XML format. Values are enclosed between between opening and closing braces in the form `<param>value</param>`. Groups of parameters are organized in the same way. Some parameters are not added to the config file by default, but you can easily add them to the corresponding section.  Any text editor will work, but a text editor with syntax highlighting such as [Atom](https://atom.io/) or [Notepad++](https://notepad-plus-plus.org/) is recommended.
 
 
 ## Config Settings
@@ -24,7 +24,7 @@ Rendering of the floor grid can be enabled/disabled with `True` or `False`. The 
 </floor>
 ```  
 ### Camera Zoom Speed
-The `zoom_speed` controls the global zoom speed of the camera. The `zoom_speed` is multiplied by `zoom_modifier_speed` when you hold down shift.  
+The `zoom_speed` controls the global zoom speed of the camera. The `zoom_speed` is multiplied by `zoom_modifier_speed` when you hold down Shift.  
 ``` xml
 <zoom_speed>1</zoom_speed>
 <zoom_modifier_multiplier>2</zoom_modifier_multiplier>
@@ -57,7 +57,7 @@ Model rendering can be enabled/disabled using the config. The rendering of a wir
 ```
 
 ### Lighting  
-This section enables or disables the different components of Material Lighting. I recommend setting this to `True` by default to more accurately preview models.
+This section enables or disables the different components of Material Lighting. It is recommend setting this to `True` by default to more accurately preview models.
 ```xml
 <lighting>
   <enabled>False</enabled>
