@@ -6,6 +6,33 @@ complete or partially complete labels in Smash Forge. The material_params.ini fi
 file used just by Smash Forge for providing labels and descriptions for material parameters.  
 
 ## Labelled Param Files
+* allstar_param_cafe.bin
+* event_param.bin
+* fighter_param.bin
+* fighter_param_common.bin
+* fighter_param_vl_lizardon.bin
+* fighter_param_vl_luigi.bin
+* fighter_param_vl_mario.bin
+* fighter_param_vl_xxx.bin
+* global_parameter_menu.bin
+* item_assist_gen_param.bin
+* item_pokemon_gen_param.bin
+* item_stage_gen_param.bin
+* kumite_param_cafe.bin
+* light_set_param.bin
+    * controls lighting parameters for character and stage models
+    * controls diffuse, ambient, fresnel, specular, fog, and shadows
+* material_params.ini
+    * used only by Forge for the Material editor
+    * labels for material parameters
+    * descriptions of material properties
+* render_param.bin
+* simple_cafe_param.bin
+* simple_character_db_cafe.bin
+* stage_param.bin
+    * located in stage's param folder
+    * files end in `_stprm.bin`
+    * controls camera FOV, rotations, position, etc
 * stdat_Cave.bin
 * stdat_DKReturns.bin
 * stdat_DxOnett.bin
@@ -24,30 +51,14 @@ file used just by Smash Forge for providing labels and descriptions for material
 * stdat_YoshiU.bin
 * ui_button_sequence.bin
 * ui_character_db.bin
+    * controls character slot number
+    * controls character nameplates
 * ui_figure_db.bin
 * ui_movie_db.bin
 * ui_soft_db.bin
 * ui_sound_call_voice_db.bin
 * ui_stage_db.bin
 * worldsmash_param.bin
-* allstar_param_cafe.bin
-* event_param.bin
-* fighter_param.bin
-* fighter_param_common.bin
-* fighter_param_vl_lizardon.bin
-* fighter_param_vl_luigi.bin
-* fighter_param_vl_mario.bin
-* fighter_param_vl_xxx.bin
-* global_parameter_menu.bin
-* item_assist_gen_param.bin
-* item_pokemon_gen_param.bin
-* item_stage_gen_param.bin
-* kumite_param_cafe.bin
-* light_set_param.bin
-* render_param.bin
-* simple_cafe_param.bin
-* simple_character_db_cafe.bin
-* stage_param.bin
 
 ## Param File Basic Structure
 When you open a param file, it will be structured into different groups. Each group can have
@@ -91,8 +102,3 @@ For each value in an entry, the left value is the label, and the right value is 
 # Editing Param files
 Once you have opened the appropriate param file, the param file will open in a new tab in Smash Forge. You can expand the groups and edit any of the entry values. When you are finished, make sure you
 are on the param tab and go to `File > Save` or press `Ctrl + S`. You can save the file to a new location or overwrite the existing param file.
-
-## Editing ui_character_db.bin
-
-
-## Editing light_set_param.bin
