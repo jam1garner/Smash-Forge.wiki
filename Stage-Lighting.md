@@ -15,4 +15,28 @@ Stage can have up to 16 different lights used for stage models. Each light has a
 * Fog sets 0 - 15
 
 # Previewing Stage Lighting in Forge
-Many of the important values from the light_set_param.bin can be previewed in Forge's viewport. Reading the values from the param files directly is not implemented at this time, so you will have to enter the values manually into the [Render Settings](https://github.com/jam1garner/Smash-Forge/wiki/Render-Settings). 
+Many of the important values from the light_set_param.bin can be previewed in Forge's viewport. Reading the values from the param files directly is not implemented at this time, so you will have to enter the values manually into the [Render Settings](https://github.com/jam1garner/Smash-Forge/wiki/Render-Settings).
+
+## Converting Values
+### Misc  
+| light_set_param.bin | Forge Render Settings |
+| ------------- | ------------- |
+|Fresnel Sky Hue Color| Character Lighting > Fresnel Sky > Hue|
+|Fresnel Sky Color Saturation | Character Lighting > Fresnel Sky > Saturation|
+|Fresnel Sky Color Intensity | Character Lighting > Fresnel Sky > Intensity|
+|Fresnel Ground Hue Color| Character Lighting > Fresnel Ground > Hue|
+|Fresnel Ground Color Saturation | Character Lighting > Fresnel Ground > Saturation|
+|Fresnel Ground Color Intensity | Character Lighting > Fresnel Ground > Intensity|
+|Diffuse Hue Color | Character Lighting > Diffuse > Hue|
+|Diffuse Saturation | Character Lighting > Diffuse > Saturation|
+|Diffuse Intensity | Character Lighting > Diffuse > Intensity|
+
+### Light Set
+Smash Forge currently only renders one light set. Hue, saturation, intensity, and rotation values can be used exactly as they appear in light_set_param.bin.
+
+| light_set_param.bin | Forge Render Settings |
+| ------------- | ------------- |
+|Stage light 0-1| Stage Lighting > Diffuse Light 1|
+|Stage light 0-2| Stage Lighting > Diffuse Light 2|
+|Stage light 0-3| Stage Lighting > Diffuse Light 3|
+|Stage light 0-4| Stage Lighting > Diffuse Light 4|
