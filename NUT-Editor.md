@@ -1,35 +1,33 @@
 ## File  
-### Open NUT
-Open a NUT file from your computer.
-### New NUT
-creates a new, empty NUT.  
-### Save NUT
-Save the selected NUT file to the specified location.    
-### Save NUT (ZLIB)
-Save the selected NUT file with ZLIB compression to the specified location.
-### Export Entire NUT
-save all textures from the selected NUT as DDS files to the specified folder. This does not preserve mipmaps for unmodified NUTS from the game.  
-### Import Entire NUT
-imports all the DDS files from the specified folder and creates a new NUT.  
+
+| Action | Description |
+| ------------- | ------------- |
+|Open Nut| Open a NUT file from your computer.|
+|New Nut| Creates a new, empty NUT. |
+|Save Nut| Save the selected NUT file to the specified location. |
+|Save Nut (ZLIB)| Save the selected NUT file with ZLIB compression to the specified location. |
+|Export Entire NUT | imports all the DDS files from the specified folder and creates a new NUT.  |
+|Import Entire NUT | imports all the DDS files from the specified folder and creates a new NUT. |
+
 
 ## Texture  
-### Import
-Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature.  
-### Export
-Export the selected texture as a DDS file to be used with other programs.  
-### Remove
-Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.  
-### Replace
-Replace the selected texture with a DDS or PNG image on your computer.  
+| Action | Description |
+| ------------- | ------------- |
+| Import | Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature. |
+| Export | Export the selected texture as a DDS file to be used with other programs. |  
+| Remove | Deletes the selected texture from the NUT. This change will become permanent once you save the NUT. |
+| Replace | Replace the selected texture with a DDS or PNG image on your computer. |
+
 ## Editing  
-### Edit With Default Program
-Opens the selected texture in the default program for .DDS files.    
-### Pick Program to Edit With
- Select a program to open and edit the selected texture.  
-### Import Edited File
- Import the edited version of the selected texture. This will replace the existing texture with the edited one. Select this option after saving and editing the texture.  
-### TexID
-Opens a window to select the type, character, and slot number for the new texture IDs. This affects all textures in the selected NUT. Values in the popup window are in decimal, but the texture list will display the values in hexadecimal.  
+| Action | Description |
+| ------------- | ------------- |
+| Edit With Default Program | Opens the selected texture in the default program for .DDS files. |   
+| Pick Program to Edit With | Select a program to open and edit the selected texture.  |
+| Import Edited File | Import the edited version of the selected texture. This will replace the existing texture with the edited one. Select this option after saving and editing the texture. |
+| TexID | Changes texture IDs based on type, character, and slot number for the new texture IDs. Values in the popup window are in decimal, but the texture list displays hex |
+
+
+
 
 ## Texture Settings Panel  
 ### Hash ID
