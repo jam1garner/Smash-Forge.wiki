@@ -1,5 +1,5 @@
 # light_set_param.bin
-Forge can edit and save the light_set_param.bin from a stage's render folder. Forge will also label most of the values for easier editing.
+Forge can edit and save the light_set_param.bin from a stage's render folder. Forge will also label most of the values for easier editing. You can read more about editing param files on the param files page.
 ## light_set Structure
 Stage can have up to 16 different lights used for stage models. Each light has an associated fog color. Character lighting is found under the `Misc` group.  
 ### Misc
