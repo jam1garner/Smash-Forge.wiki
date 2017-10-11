@@ -36,3 +36,7 @@ Opens a window to select the type, character, and slot number for the new textur
 The texture ID displayed in hexadecimal. Typing in the textbox will edit the texture ID of the selected texture. Save the NUT to save your changes.  
 ### RGBA
 Enables/disables rendering of the Red, Green, Blue, and Alpha Channels for all textures in the NUT editor.   
+
+## Editing Default NUTs in Forge
+Due to differences in format, if you choose to use Smash Forge to edit a previously unedited NUT file from the game, _you will need to recreate the NUT_.   
+## Creating Custom NUTS in Forge
