@@ -19,7 +19,7 @@ file used just by Smash Forge for providing labels and descriptions for material
 * item_pokemon_gen_param.bin
 * item_stage_gen_param.bin
 * kumite_param_cafe.bin
-* light_set_param.bin
+* [light_set_param.bin](https://github.com/jam1garner/Smash-Forge/wiki/Stage-Lighting)
     * controls lighting parameters for character and stage models
     * controls diffuse, ambient, fresnel, specular, fog, and shadows
 * material_params.ini
