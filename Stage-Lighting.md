@@ -30,6 +30,9 @@ Many of the important values from the light_set_param.bin can be previewed in Fo
 |Diffuse Hue Color | Character Lighting > Diffuse > Hue|
 |Diffuse Saturation | Character Lighting > Diffuse > Saturation|
 |Diffuse Intensity | Character Lighting > Diffuse > Intensity|
+|Ambient Hue Color | Character Lighting > Ambient > Hue|
+|Ambient Saturation | Character Lighting > Ambient > Saturation|
+|Ambient Intensity | Character Lighting > Ambient > Intensity|
 
 ### Light Set
 Smash Forge currently only renders one light set. Hue, saturation, intensity, and rotation values can be used exactly as they appear in light_set_param.bin.
