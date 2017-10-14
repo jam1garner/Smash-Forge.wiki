@@ -1,0 +1,1 @@
+Ruben has created a [guide](https://ssbworld.com/blog/127/how-to-use-smash-forge-for-character-hitboxhurtbox-and-stage-visualization) you can read for opening the necessary files to visualize hitboxes and hurtboxes in Smash Forge. 
