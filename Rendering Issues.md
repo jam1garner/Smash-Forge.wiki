@@ -1,20 +1,32 @@
 # Minimum System Requirements
 Smash Forge uses OpenGL for rendering models, LVD, bones, textures, etc.
 Forge currently requires at least OpenGL and GLSL versions 3.30 for model and texture rendering.
+Rendering for hitboxes, hurtboxes, LVD, bones, etc uses older featuers of OpenGL and should work
+fine on most systems. Texture and model rendering used more advanced techniques, so these are more
+likely to have issues.
 
 # Reporting Rendering Issues
 Rendering and shaders in Smash Forge are constantly be changed and improved. Due to the
-nature of OpenGL, rendering may not work properly on certain systems.
+nature of OpenGL, rendering may not work properly on certain systems.  
+
+If models appear invisible
+or the textures in the NUT Editor and Material Editor appear white, this is most likely a shader
+issue. You can report issues in the #Smash-Forge channel of the Smash 4 Modding discord or on
+GitHub directly. Please upload the appropriate shader error log when reporting issues.
+
+If Forge crashes when opening models, your system most likely doesn't support the necessary version of OpenGL. Uploading a shader error log will still be helpful in this case.
+
+If there are issues with bones or LVD rendering, for example, this is most likely a bug within the program. Feel free to report these issues so they can be fixed. Descriptions of what specifically is broken is necessary to diagnose these issues.
 
 ## Shader Error Logs
 Smash Forge can generate error logs for all of the shaders to better help the developers
-debug shading issues. In addition, the logs contain basic system information to better
-diagnose issues. Go to `File > Export Shader Error Logs` to save error logs for all shaders
-to Forge's main directory. The following shaders will all generate error logs. If MBN files
+debug shading issues. In addition, the logs contain basic system information to understand what types of systems are having issues. Go to `File > Export Shader Error Logs` to save error logs for all shaders
+to Forge's main directory. If MBN files
 don't render properly, you should check the MBN error log, for example. If nothing renders, this
 most likely means your system is not current enough to support OpenGL and GLSL 3.30.
 
 ### Shader List
+The following shaders will all generate error logs.
 * MBN
 * DAT
 * NUD
@@ -22,9 +34,6 @@ most likely means your system is not current enough to support OpenGL and GLSL 3
 * Quad (currently not implemented)
 
 ### System information
-```
-Vendor: Intel
-Renderer: Intel(R) HD Graphics 620
-OpenGL Version: 4.5.0 - Build 22.20.16.4729  
-GLSL Version: 4.50 - Build 22.20.16.4729
-```
+The shader error log contains basic system information to see what systems are having issues with
+rendering in Forge. Shaders are developed on modern AMD and Intel graphics, so we can't guarantee
+that everything will work perfectly on other systems. Any supported Intel, AMD, or NVIDIA graphics should work, however. Keep in mind the error logs will look slightly for different systems.
