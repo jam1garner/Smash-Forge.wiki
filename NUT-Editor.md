@@ -38,5 +38,6 @@ The texture ID displayed in hexadecimal. Typing in the textbox will edit the tex
 Enables/disables rendering of the Red, Green, Blue, and Alpha Channels for all textures in the NUT editor.   
 
 ## Editing Default NUTs in Forge
-Due to differences in format, if you choose to use Smash Forge to edit a previously unedited NUT file from the game, _you will need to recreate the NUT_.   
+Due to differences in format, if you choose to use Smash Forge to edit a previously unedited NUT file from the game, you will need to recreate the NUT. This requires you to export the entire NUT and resave all the textures. Save the textures as DXT1 or DXT5 with mipmaps. Importing as PNG for ABGR textures will also work. Once you've resaved all the textures, you can import the entire NUT to create a new NUT. After completing these steps correctly, you can import, replace, and edit the textures as you normally would with a custom NUT file. 
+
 ## Creating Custom NUTS in Forge
