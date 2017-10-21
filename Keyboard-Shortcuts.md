@@ -18,10 +18,16 @@
 |r| save render alpha|
 |p | save render no alpha|
 |g | save gif for selected animation|
-|f | toggle fps camera |
 |shift | increase zoom speed |
 |up  | zoom in |
 |down | zoom out |
 
+### FPS Camera
 
-
+| Keystroke | Action |
+| ------------- | ------------- |
+|f | toggle fps camera |
+|w| zoom in|
+|a| move left |
+|s| zoom out |
+|d| move right |
