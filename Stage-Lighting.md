@@ -43,3 +43,12 @@ Smash Forge currently only renders one light set. Hue, saturation, intensity, an
 |Stage light 0-2| Stage Lighting > Diffuse Light 2|
 |Stage light 0-3| Stage Lighting > Diffuse Light 3|
 |Stage light 0-4| Stage Lighting > Diffuse Light 4|
+
+### Fog Set
+Smash Forge currently only renders one fog set. Hue, saturation, intensity, and rotation values can be used exactly as they appear in light_set_param.bin. It's recommended to use the values from `Stage Fog 0` for best results. 
+
+| light_set_param.bin | Forge Render Settings |
+| ------------- | ------------- |
+| Hue | Stage Lighting > Fog > Hue |
+| Saturation | Stage Lighting > Fog > Saturation |
+| Brightness | Stage Lighting > Fog > Intensity|
