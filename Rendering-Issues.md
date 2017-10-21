@@ -37,3 +37,9 @@ The following shaders will all generate error logs.
 The shader error log contains basic system information to see what systems are having issues with
 rendering in Forge. Shaders are developed on modern AMD and Intel graphics, so we can't guarantee
 that everything will work perfectly on other systems. Any supported Intel, AMD, or NVIDIA graphics should work, however. Keep in mind the error logs will look slightly for different systems.
+```
+Vendor: ATI Technologies Inc.
+Renderer: Radeon (TM) RX 480 Graphics
+OpenGL Version: 4.5.13474 Compatibility Profile Context 22.19.162.4
+GLSL Version: 4.50
+```
