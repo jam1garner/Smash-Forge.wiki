@@ -36,7 +36,7 @@ The following shaders will all generate error logs.
 ### System information
 The shader error log contains basic system information to see what systems are having issues with
 rendering in Forge. Shaders are developed on modern AMD and Intel graphics, so we can't guarantee
-that everything will work perfectly on other systems. Any supported Intel, AMD, or NVIDIA graphics should work, however. Keep in mind the error logs will look slightly for different systems. The following examples are of modern GPUS. The version numbers for each of the examples is 4.50, but each is formatted slightly differently. Only version 3.30 is required, which was released around 2010. 
+that everything will work perfectly on other systems. Any supported Intel, AMD, or NVIDIA graphics should work, however. Keep in mind the error logs will look slightly for different systems. The following examples are of modern GPUS. The version numbers for each of the examples is 4.50, but each is formatted slightly differently. Only version 3.30 is required, which was released around 2010.
 
 ```
 Vendor: ATI Technologies Inc.
@@ -56,3 +56,6 @@ Renderer: Intel(R) HD Graphics 620
 OpenGL Version: 4.5.0 - Build 22.20.16.4729
 GLSL Version: 4.50 - Build 22.20.16.4729
 ```
+
+### Shader Compilation Error Examples
+ 
