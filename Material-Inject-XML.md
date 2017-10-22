@@ -11,6 +11,10 @@ and selecting `Material > Import from XML`.
 
 
 ## Editing Materials
+The XML file can be edited in your text editor of choice. The process is very similar to the
+other material editing scripts. All material properties use floating point values, meaning
+that values will be written as 0.0 or 1.0 instead of 0 or 255. The srcFactor, wrapModeS, etc
+correspond to the numbers used in Forge's material editor.
 ### Material XML Structure
 ``` xml
 <mesh name="Rosetta_FaceM_VIS_O_OBJ_O_NOSORT_FAR">
@@ -41,13 +45,18 @@ and selecting `Material > Import from XML`.
             * material & flags
                 * textures and material paramaters
 
-The model is organized into meshes. Each mesh has a name that will match the name that appears in Forge's mesh list.
-Under each mesh, you will have 1 or more polygon groups enclosed by the ``<polygon> </polygon>`` tags.
-This is where you will find the values to edit. The texture hash (or texture ID), flags,
-and material params can all be edited.
+The model is organized into meshes. Each mesh has a name that will match the name that appears in Forge's mesh list. Under each mesh, you will have 1 or more polygon groups enclosed by the `<polygon> </polygon>` tags. Each polygon has a `polygon id= "x"` where "x" is the polygon ID. The polygon ID starts with 0 for the first polygon in a mesh and counts up by 1 for each polygon. Inside the `<polygon> </polygon>` tags, you will find the values to edit. The texture hash (or texture ID), flags, and material paramaters can all be edited.
+
+### Adding or Removing Polygons/Meshes
+
+### Using Default Materials for Partial Imports
+
+### Copying Materials
 
 
 ### Common Errors with Material Inject XML
 1. The poly count is incorrect. Make sure "xx" contains the correct number of polygon
 groups for the line `<NUDMATERIAL polycount="xx">` in the first line of the XML file.
-2. The syntax is incorrect. The basic structure is ``<section start> section attribute </section end>``. Don't forget the closing tag.
+The easiest way to tell what the correct number should be is to export the materials from
+your model as XML and read the first line of the file.
+2. The syntax is incorrect. The basic structure is ``<section start> section attribute </section end>``. Don't forget the closing tag!
