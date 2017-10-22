@@ -17,6 +17,62 @@ Stage can have up to 16 different lights used for stage models. Each light has a
 # Previewing Stage Lighting in Forge
 Many of the important values from the light_set_param.bin can be previewed in Forge's viewport. Reading the values from the param files directly is not implemented at this time, so you will have to enter the values manually into the [Render Settings](https://github.com/jam1garner/Smash-Forge/wiki/Render-Settings).
 
+## Render Settings
+# Character Lighting
+## Diffuse    
+Diffuse lighting is a gradient between the diffuse and ambient color based on the half lambert term.  
+`diffuseLighting = mix(ambientColor, diffuseColor, halfLambert)`
+### Hue
+Values range from 0 - 360.  
+### Saturation
+Saturation values range from 0 - 1.0.  
+### Intensity
+The intensity of the light.
+## Ambient   
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+## Fresnel Sky   
+The sky color for the fresnel hemisphere lighting.
+
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+## Fresnel Ground  
+The ground color for the fresnel hemisphere lighting.
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+## Specular    
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.
+
+## Reflection    
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the cubemap reflections.  
+
+# Stage Lighting
+## Diffuse Lights
+### Hue
+Values range from 0 - 360.  
+### Saturation
+Saturation values range from 0 - 1.0.  
+### Intensity
+The intensity of the light.
+
+## Stage Fog    
+### Hue
+Values range from 0 - 360.  
+### Saturation
+Saturation values range from 0 - 1.0.  
+### Intensity
+The intensity (brightness) of the fog color.
+
 ## Converting Values
 ### Misc  
 | light_set_param.bin | Forge Render Settings |
