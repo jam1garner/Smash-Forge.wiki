@@ -59,3 +59,4 @@ GLSL Version: 4.50 - Build 22.20.16.4729
 
 ### Shader Compilation Error Examples
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 1.png" align="top" height="432" width="623" ></a>  
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 2.png" align="top" height="488" width="623" ></a>  
