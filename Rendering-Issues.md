@@ -20,18 +20,22 @@ If there are issues with bones or LVD rendering, for example, this is most likel
 
 ## Shader Error Logs
 Smash Forge can generate error logs for all of the shaders to better help the developers
-debug shading issues. In addition, the logs contain basic system information to understand what types of systems are having issues. Go to `File > Export Shader Error Logs` to save error logs for all shaders
-to Forge's main directory. If MBN files
-don't render properly, you should check the MBN error log, for example. If nothing renders, this
-most likely means your system is not current enough to support OpenGL and GLSL 3.30.
+debug shading issues. In addition, the logs contain basic system information to understand what types of systems are having issues. If MBN files don't render properly, you should check the MBN error log, for example. If nothing renders, this most likely means your system is not current enough to support OpenGL and GLSL 3.30. **Be sure you have downloaded the latest drivers.**
+
+Go to `File > Export Shader Error Logs` to save error logs for all shaders
+to Forge's main directory.
 
 ### Shader List
-The following shaders will all generate error logs.
-* MBN
-* DAT
-* NUD
-* Texture (NUT Editor & Material Editor)
-* Quad (currently not implemented)
+The following shaders will all generate error logs.  
+
+| Shader | Error Log |
+| ------------- | ------------- |
+|MBN| MBN_ErrorLog.txt |
+|NUD | NUD_ErrorLog.txt |
+|DAT | DAT_ErrorLog.txt|
+|Textures | Texture_ErrorLog.txt |
+|Quad  | Quad_ErrorLog.txt |
+
 
 ### System information
 The shader error log contains basic system information to see what systems are having issues with
