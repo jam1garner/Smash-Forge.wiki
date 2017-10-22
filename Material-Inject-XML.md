@@ -1,4 +1,5 @@
 # Material Inject XML
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Material XML/Material Inject XML.jpeg" align="top" height="515" width="657" ></a>  
 Smash Forge contains functionality to edit materials manually using an XML file, similar to the old Material_Inject scripts. This version has fewer bugs, meaning that NUDs won't be incompatible with Forge after injecting. Anything you can do with Forge's Material Editor can be done with the XML file, but it gives you more manual control. XML is a specially formatted text file, so any text editor will be fine. I recommend Notepad++ or Atom.
 
 ### Exporting Materials
