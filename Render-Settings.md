@@ -52,6 +52,7 @@ Cubemap and sphere map reflections.
 * NU_fresnelParams,
 * NU_reflectionColor, NU_reflectionParams, NU_softLightingParams, NU_customSoftLightParams, NU_alphaBlendParams  
 
+## [Stage & Character Lighting](https://github.com/jam1garner/Smash-Forge/wiki/Stage-&-Character-Lighting)
 
 ## Render Modes
 You can choose between several different rendering modes for previewing lighting/materials and debugging shading issues.

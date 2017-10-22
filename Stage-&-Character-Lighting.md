@@ -8,70 +8,67 @@ Stage can have up to 16 different lights used for stage models. Each light has a
     * Ambient color
     * Fresnel Ground/Sky Colors
     * Shadow Parameters
+
 ### Light Set
 * Some character lights
-* Stage lights 0 - 15
+* Stage lights 0 - 15  
+
 ### Fog Set
 * Fog sets 0 - 15
 
 # Previewing Stage Lighting in Forge
-Many of the important values from the light_set_param.bin can be previewed in Forge's viewport. Reading the values from the param files directly is not implemented at this time, so you will have to enter the values manually into the [Render Settings](https://github.com/jam1garner/Smash-Forge/wiki/Render-Settings).
+Many of the important values from the light_set_param.bin can be previewed in Forge's viewport. Reading the values from the param files directly is not implemented at this time, so you will have to enter the values manually into the [Render Settings](https://github.com/jam1garner/Smash-Forge/wiki/Render-Settings). The render settings used for character and stage lighting are described below.
 
-## Render Settings
-# Character Lighting
-## Diffuse    
+
+## Character Lighting
+### Diffuse    
 Diffuse lighting is a gradient between the diffuse and ambient color based on the half lambert term.  
 `diffuseLighting = mix(ambientColor, diffuseColor, halfLambert)`
-### Hue
-Values range from 0 - 360.  
-### Saturation
-Saturation values range from 0 - 1.0.  
-### Intensity
-The intensity of the light.
-## Ambient   
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.  
+
+### Ambient   
 * **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
-## Fresnel Sky   
+### Fresnel Sky   
 The sky color for the fresnel hemisphere lighting.
 
 * **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
-## Fresnel Ground  
+### Fresnel Ground  
 The ground color for the fresnel hemisphere lighting.
 * **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
-## Specular    
+### Specular    
+Specular lighting controls the color and intensity of the Blinn-phong specular term.  
+The exponent can be either isotropic (NU_specularParams) or anisotropic (NU_reflectionParams).  
+`pow(dot(N, halfAngle), exponent) `
 * **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
 * **Intensity -** the intensity of the light.
 
-## Reflection    
+### Reflection    
 * **Hue -** values range from 0 - 360.  
 * **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity of the cubemap reflections.  
+* **Intensity -** the intensity of the cubemap reflections.
 
-# Stage Lighting
-## Diffuse Lights
-### Hue
-Values range from 0 - 360.  
-### Saturation
-Saturation values range from 0 - 1.0.  
-### Intensity
-The intensity of the light.
+## Stage Lighting
+### Diffuse Lights
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity of the light.  
 
-## Stage Fog    
-### Hue
-Values range from 0 - 360.  
-### Saturation
-Saturation values range from 0 - 1.0.  
-### Intensity
-The intensity (brightness) of the fog color.
+### Stage Fog    
+* **Hue -** values range from 0 - 360.  
+* **Saturation -** saturation values range from 0 - 1.0.  
+* **Intensity -** the intensity (brightness) of the fog.
 
 ## Converting Values
 ### Misc  
@@ -101,7 +98,7 @@ Smash Forge currently only renders one light set. Hue, saturation, intensity, an
 |Stage light 0-4| Stage Lighting > Diffuse Light 4|
 
 ### Fog Set
-Smash Forge currently only renders one fog set. Hue, saturation, intensity, and rotation values can be used exactly as they appear in light_set_param.bin. It's recommended to use the values from `Stage Fog 0` for best results. 
+Smash Forge currently only renders one fog set. Hue, saturation, intensity, and rotation values can be used exactly as they appear in light_set_param.bin. It's recommended to use the values from `Stage Fog 0` for best results.
 
 | light_set_param.bin | Forge Render Settings |
 | ------------- | ------------- |
