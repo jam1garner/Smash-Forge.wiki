@@ -14,13 +14,13 @@ or the textures in the NUT Editor and Material Editor appear white, this is most
 issue. You can report issues in the #Smash-Forge channel of the Smash 4 Modding discord or on
 GitHub directly. Please upload the appropriate shader error log when reporting issues.
 
-If Forge crashes when opening models, your system most likely doesn't support the necessary version of OpenGL. Uploading a shader error log will still be helpful in this case.
+If Forge crashes when opening models, your system most likely doesn't support the necessary version of OpenGL. **Be sure you have downloaded the latest drivers.** Uploading a shader error log will still be helpful in this case. Some shader compilation errors may also cause crashes.  
 
-If there are issues with bones or LVD rendering, for example, this is most likely a bug within the program. Feel free to report these issues so they can be fixed. Descriptions of what specifically is broken is necessary to diagnose these issues.
+If there are issues with bones or LVD rendering, for example, this is most likely a bug within the program. Please report these issues so they can be fixed. Descriptions of what specifically is broken is necessary to diagnose these issues. 
 
 ## Shader Error Logs
 Smash Forge can generate error logs for all of the shaders to better help the developers
-debug shading issues. In addition, the logs contain basic system information to understand what types of systems are having issues. If MBN files don't render properly, you should check the MBN error log, for example. If nothing renders, this most likely means your system is not current enough to support OpenGL and GLSL 3.30. **Be sure you have downloaded the latest drivers.**
+debug shading issues. In addition, the logs contain basic system information to understand what types of systems are having issues. If MBN files don't render properly, you should check the MBN error log, for example. If nothing renders, this most likely means your system is not current enough to support OpenGL and GLSL 3.30. 
 
 Go to `File > Export Shader Error Logs` to save error logs for all shaders
 to Forge's main directory.
