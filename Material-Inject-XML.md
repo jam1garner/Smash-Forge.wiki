@@ -1,19 +1,18 @@
 # Material Inject XML
-Smash Forge contains functionality to edit materials manually using an XML file, similar to the old Material_Inject scripts. This version has fewer bugs, meaning that NUDs won't be incompatible with Forge after injecting. Anything you can do with Forge's Material Editor can be done with the XML file, but it gives you more manual control. XML is a specially formatted text file, so any text editor will be fine. I recommend Notepad++ or Atom.
+Smash Forge contains functionality to edit materials manually using an XML file, similar to the old Material_Inject scripts. This version has fewer bugs, meaning that NUDs won't be incompatible with Forge after injecting. Anything you can do with Forge's Material Editor can be done with the XML file, but it gives you more manual control. XML is a specially formatted text file, so any text editor will be fine. I recommend [Notepad++](https://notepad-plus-plus.org/) or [Atom](https://atom.io/).
 
 ### Exporting Materials
-To export the materials as an XML file, right click the Model 0 in the mesh list and select "Export material as XML."
-Choose a name that makes sense and save the file. Now you can open this file in a text editor.
+To export the materials as an XML file, right click the Model 0 in the mesh list and select `Material > Export material as XML`.
+Choose a name that makes sense and save the file.
 
 ### Importing Materials
-When you're done editing the XML file, save it and import from XML by right clicking Model 0.
-
+When you're done editing the XML file, save it and import from XML by right clicking Model 0
+and selecting `Material > Import from XML`.
 
 ### Common Errors with Material Inject XML
-1. The poly count is incorrect. Make sure "x" contains the correct number of polygon
-groups for the line <NUDMATERIAL polycount="x"> (first line of xml file)  
+1. The poly count is incorrect. Make sure "xx" contains the correct number of polygon
+groups for the line `<NUDMATERIAL polycount="xx">` in the first line of the XML file.
 2. The syntax is incorrect. The basic structure is ``<section start> section attribute </section end>``.
-
 
 ### Material XML Structure
 ``` xml
