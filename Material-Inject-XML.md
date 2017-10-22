@@ -9,7 +9,6 @@ Choose a name that makes sense and save the file.
 When you're done editing the XML file, save it and import from XML by right clicking Model 0
 and selecting `Material > Import from XML`.
 
-
 ## Editing Materials
 The XML file can be edited in your text editor of choice. The process is very similar to the
 other material editing scripts. All material properties use floating point values, meaning
@@ -49,10 +48,21 @@ The model is organized into meshes. Each mesh has a name that will match the nam
 
 ### Adding or Removing Polygons/Meshes
 
+
 ### Using Default Materials for Partial Imports
+The ideal way to use the XML export feature is for copying materials onto a new model. If you
+reimport the dae, you won't have to manually fix the materials every time. When reimporting the
+same model, you won't need to edit the XML. Applying default materials to a partial import will
+require some editing in a text editor, however. The basic process is as follows.
+1. Export the XML file for the default character
+2. Export the XML file for your import
+3. Copy paste the appropriate materials from the default character XML to the XML for the import
+4. Use this new merged XML file to import materials for your import
 
 ### Copying Materials
-
+You can copy paste materials by copy pasting everything inside the `<material> </material>` tags. Aftering copying the material, you will need to fix the `texture hash`
+to match the appropriate texture in the model.nut or [dummy texture](https://gamebanana.com/tuts/12214). If you are copying a material with more textures than the original material, be sure that you have added
+these textures to the model.nut.
 
 ### Common Errors with Material Inject XML
 1. The poly count is incorrect. Make sure "xx" contains the correct number of polygon
