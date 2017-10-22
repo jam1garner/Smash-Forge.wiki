@@ -9,11 +9,8 @@ Choose a name that makes sense and save the file.
 When you're done editing the XML file, save it and import from XML by right clicking Model 0
 and selecting `Material > Import from XML`.
 
-### Common Errors with Material Inject XML
-1. The poly count is incorrect. Make sure "xx" contains the correct number of polygon
-groups for the line `<NUDMATERIAL polycount="xx">` in the first line of the XML file.
-2. The syntax is incorrect. The basic structure is ``<section start> section attribute </section end>``.
 
+## Editing Materials
 ### Material XML Structure
 ``` xml
 <mesh name="Rosetta_FaceM_VIS_O_OBJ_O_NOSORT_FAR">
@@ -38,7 +35,19 @@ groups for the line `<NUDMATERIAL polycount="xx">` in the first line of the XML 
 </mesh>
 ```
 
+* NUDMATERIAL
+    * mesh
+        * polygon
+            * material & flags
+                * textures and material paramaters
+
 The model is organized into meshes. Each mesh has a name that will match the name that appears in Forge's mesh list.
-Under each mesh, you will have 1 or more polygon groups enclosed by the <polygon></polygon> tags. This is where you will find the values to edit.
-The texture hash (or texture ID), flags, and material params can all be edited.
-You can also perform more advanced edits that Forge wouldn't allow, which are covered in Part II of this series.
+Under each mesh, you will have 1 or more polygon groups enclosed by the ``<polygon> </polygon>`` tags.
+This is where you will find the values to edit. The texture hash (or texture ID), flags,
+and material params can all be edited.
+
+
+### Common Errors with Material Inject XML
+1. The poly count is incorrect. Make sure "xx" contains the correct number of polygon
+groups for the line `<NUDMATERIAL polycount="xx">` in the first line of the XML file.
+2. The syntax is incorrect. The basic structure is ``<section start> section attribute </section end>``. Don't forget the closing tag.
