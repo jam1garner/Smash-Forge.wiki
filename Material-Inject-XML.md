@@ -40,14 +40,21 @@ correspond to the numbers used in Forge's material editor.
 
 * NUDMATERIAL
     * mesh
-        * polygon
+        * polygon 0
+            * material & flags
+                * textures and material paramaters
+        * polygon 1
             * material & flags
                 * textures and material paramaters
 
 The model is organized into meshes. Each mesh has a name that will match the name that appears in Forge's mesh list. Under each mesh, you will have 1 or more polygon groups enclosed by the `<polygon> </polygon>` tags. Each polygon has a `polygon id= "x"` where "x" is the polygon ID. The polygon ID starts with 0 for the first polygon in a mesh and counts up by 1 for each polygon. Inside the `<polygon> </polygon>` tags, you will find the values to edit. The texture hash (or texture ID), flags, and material paramaters can all be edited.
 
 ### Adding or Removing Polygons/Meshes
-
+If you add or remove meshes and don't want to export the materials again, you will
+have to edit the XML file. Change the `xx` in `<NUDMATERIAL polycount="xx">` to
+match the new number of polygon groups. New polygons, meshes, etc can be added to
+the XML. You may need to update the polygon ID if you add or remove a polygon from
+a mesh with multiple polygons.
 
 ### Using Default Materials for Partial Imports
 The ideal way to use the XML export feature is for copying materials onto a new model. If you
@@ -65,7 +72,7 @@ to match the appropriate texture in the model.nut or [dummy texture](https://gam
 these textures to the model.nut.
 
 ### Common Errors with Material Inject XML
-1. The poly count is incorrect. Make sure "xx" contains the correct number of polygon
+1. The poly count is incorrect. Make sure `xx` contains the correct number of polygon
 groups for the line `<NUDMATERIAL polycount="xx">` in the first line of the XML file.
 The easiest way to tell what the correct number should be is to export the materials from
 your model as XML and read the first line of the file.

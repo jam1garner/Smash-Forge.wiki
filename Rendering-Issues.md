@@ -36,7 +36,6 @@ The following shaders will all generate error logs.
 |Textures | Texture_ErrorLog.txt | NUT Editor & Material Editor |
 |Quad  | Quad_ErrorLog.txt | *not yet implemented* |
 
-
 ### System information
 The shader error log contains basic system information to see what systems are having issues with
 rendering in Forge. Shaders are developed on modern AMD and Intel graphics, so we can't guarantee

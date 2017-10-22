@@ -8,22 +8,22 @@ Vertically flips the texture coordinates (UVs).
 ### Rotate 90  
 Rotates the imported model 90 degrees along the X Axis.  
 ### Remove \#\#\# from Mesh Name
-Removes the "\#\#\#" text that is generated in some 3D modeling programs. 
+Removes the "\#\#\#" text that is generated in some 3D modeling programs.
 ### Import Textures  
 Imports all textures associated with the model into the NUT Editor, as long as their names are 1 to 8-digit hexadecimal numbers and are either DDS or PNG image files.
 ### Ignore Vertex Colors (sets all to 127)
 Sets all Vertex Colors on the model to 127, 127, 127.
-### Divide Vert Color by 2 
+### Divide Vert Color by 2
 Divides the value of each color channel by 2 for all parts of the model with Vertex Colors.
-### Smooth Normals 
+### Smooth Normals
 Averages the normals of the imported model.  
 ### Use Stage Material
 Assigns a basic stage material to all models. The material flags will be set to `A4011041`.   
 ### Scale
 Scales the imported model using this value as a multiplier.  
-### Open VBN 
+### Open VBN
 Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."    
 ### Vert Type
 Precision of the vertex normals, tangents, and bitangents. Currently, tangents and bitangents are always recalculated on import.  
-### Bone Type 
+### Bone Type
 Precision of the skin weights. This is best set to Bone Weight(Float).
