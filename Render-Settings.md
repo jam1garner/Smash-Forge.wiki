@@ -89,61 +89,8 @@ Displays the tangents remapped to a visible range. Black regions will cause issu
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/bitangents.png" align="top" height="515" width="657" ></a>   
 Displays the bitangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
 
+[Stage & Character Lighting]
 
-# Character Lighting
-## Diffuse    
-Diffuse lighting is a gradient between the diffuse and ambient color based on the half lambert term.  
-`diffuseLighting = mix(ambientColor, diffuseColor, halfLambert)`
-### Hue
-Values range from 0 - 360.  
-### Saturation
-Saturation values range from 0 - 1.0.  
-### Intensity
-The intensity of the light.
-## Ambient   
-* **Hue -** values range from 0 - 360.  
-* **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity of the light.
-
-## Fresnel Sky   
-The sky color for the fresnel hemisphere lighting.
-
-* **Hue -** values range from 0 - 360.  
-* **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity of the light.
-
-## Fresnel Ground  
-The ground color for the fresnel hemisphere lighting.
-* **Hue -** values range from 0 - 360.  
-* **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity of the light.
-
-## Specular    
-* **Hue -** values range from 0 - 360.  
-* **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity of the light.
-
-## Reflection    
-* **Hue -** values range from 0 - 360.  
-* **Saturation -** saturation values range from 0 - 1.0.  
-* **Intensity -** the intensity of the cubemap reflections.  
-
-# Stage Lighting
-## Diffuse Lights
-### Hue
-Values range from 0 - 360.  
-### Saturation
-Saturation values range from 0 - 1.0.  
-### Intensity
-The intensity of the light.
-
-## Stage Fog    
-### Hue
-Values range from 0 - 360.  
-### Saturation
-Saturation values range from 0 - 1.0.  
-### Intensity
-The intensity (brightness) of the fog color.
 
 # Z Depth
 ### Enable Depth testing
