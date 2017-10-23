@@ -57,7 +57,7 @@ Model rendering can be enabled/disabled using the config. The rendering of a wir
 ```
 
 ### Lighting  
-This section enables or disables the different components of Material Lighting. It is recommend setting this to `True` by default to more accurately preview models.
+This section enables or disables the different components of Material Lighting. It is recommended to  set this to `True` by default to more accurately preview models.
 ```xml
 <lighting>
   <enabled>False</enabled>
