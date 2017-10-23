@@ -13,7 +13,8 @@ and selecting `Material > Import from XML`.
 The XML file can be edited in your text editor of choice. The process is very similar to the
 other material editing scripts. All material properties use floating point values, meaning
 that values will be written as 0.0 or 1.0 instead of 0 or 255. The srcFactor, wrapModeS, etc
-correspond to the numbers used in Forge's material editor.
+correspond to the numbers used in Forge's material editor. You can find [Part 1](https://gamebanana.com/tuts/12139) and [Part 2](https://gamebanana.com/tuts/12214) of the material editing guide on Gamebanana for more information.
+
 ### Material XML Structure
 ``` xml
 <mesh name="Rosetta_FaceM_VIS_O_OBJ_O_NOSORT_FAR">
