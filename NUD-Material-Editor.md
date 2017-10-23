@@ -36,7 +36,7 @@ Replace the current material with one of the material presets. There are differe
 Saves the current material as a .NMT file you can use when loading presets. Place your material presets in the materials folder of the Smash Forge main directory.  
 
 # Material Selector
-Most material will only have a `Material_0`. For materials with multiple layers, such as eyes with final smash materials, you will also be able to select the `Material_1`.
+Most materials will only have a `Material_0`. For materials with multiple layers, such as eyes with final smash materials, you will also be able to select the `Material_1`.
 
 # Material Flags Tab  
 ##  Flags
