@@ -57,37 +57,37 @@ Cubemap and sphere map reflections.
 ## Render Modes
 You can choose between several different rendering modes for previewing lighting/materials and debugging shading issues.
 ### Shaded   
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/shaded.png" align="top" height="515" width="657" ></a>  
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/shaded.png" align="top" height="auto" width="auto" ></a>  
 Fully shaded with all textures and materials rendered. Allows for alpha blending.   
 ### Normals(Color)  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normals color.png" align="top" height="515" width="657" ></a>  
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normals color.png" align="top" height="auto" width="auto" ></a>  
 Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
 ### Normals(BnW)
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normals BnW.png" align="top" height="515" width="657" ></a>     
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normals BnW.png" align="top" height="auto" width="auto" ></a>     
 A special greyscale representation of vertex normals. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
 ### Diffuse Maps
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/diffuse maps.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/diffuse maps.png" align="top" height="auto" width="auto" ></a>   
 Displays only the RGB channels of the diffuse textures with no shading.  
 ### Normal Maps  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normal maps.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normal maps.png" align="top" height="auto" width="auto" ></a>   
 Displays the RGB channels of the normal maps. Alpha blending is disabled. Models without a normal map will display the default texture.
 ### Vertex Color
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/vertex color.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/vertex color.png" align="top" height="auto" width="auto" ></a>   
 Displays the RGB channels of the vertex color. Alpha blending is disabled.  
 ### Ambient Occlusion  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/ambient occlusion.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/ambient occlusion.png" align="top" height="auto" width="auto" ></a>   
 Displays the alpha channel of the normal maps, which is the ambient occlusion map. Alpha blending is disabled.  
 ### UVCoords  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/uv coords.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/uv coords.png" align="top" height="auto" width="auto" ></a>   
 The red channel is the U coordinate, the green channel is the V coordinates, and the blue channel is always 1. Alpha blending is disabled.  
 ### UVTestPattern  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/uv test pattern.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/uv test pattern.png" align="top" height="auto" width="auto" ></a>   
 Renders the model with a single UV test pattern texture for every model. This is useful for checking UV maps.  
 ### Tangents  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/tangents.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/tangents.png" align="top" height="auto" width="auto" ></a>   
 Displays the tangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
 ### Bitangents  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/bitangents.png" align="top" height="515" width="657" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/bitangents.png" align="top" height="auto" width="auto" ></a>   
 Displays the bitangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
 
 [Stage & Character Lighting]
