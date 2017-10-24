@@ -1,6 +1,6 @@
 ## [Home](https://github.com/jam1garner/Smash-Forge/wiki/Home)
 ### Models
-[DAE Importing](https://github.com/jam1garner/Smash-Forge/wiki/DAE-Importing)  
+#### [DAE Importing](https://github.com/jam1garner/Smash-Forge/wiki/DAE-Importing)  
 [Mesh List](https://github.com/jam1garner/Smash-Forge/wiki/Mesh-List)  
 ### Stages
 [LVD Editing](https://github.com/jam1garner/Smash-Forge/wiki/LVD-Editor)  
