@@ -19,6 +19,33 @@ If Forge crashes when opening models, your system most likely doesn't support th
 If there are issues with bones or LVD rendering, for example, this is most likely a bug within the program. Please report these issues so they can be fixed. Descriptions of what specifically is broken is necessary to diagnose these issues.
 
 ## Shader Error Logs
+Texture_ErrorLog.txt
+```
+Program ID: 13
+MaxUniformBlockSize: 572657868
+Vendor: ATI Technologies Inc.
+Renderer: Radeon (TM) RX 480 Graphics
+OpenGL Version: 4.5.13474 Compatibility Profile Context 22.19.162.4
+GLSL Version: 4.50
+
+Vertex Shader
+Attribute Count: 1
+gl_VertexID, Position: -1
+
+Uniform Count: 0
+
+Fragment Shader
+Attribute Count: 1
+gl_VertexID, Position: -1
+
+Uniform Count: 6
+alphaOverride, Position: 0
+renderAlpha, Position: 1
+renderB, Position: 2
+renderG, Position: 3
+renderR, Position: 4
+image, Position: 5
+```
 Smash Forge can generate error logs for all of the shaders to better help the developers
 debug shading issues. In addition, the logs contain basic system information to understand what types of systems are having issues. If MBN files don't render properly, you should check the MBN error log, for example. If nothing renders, this most likely means your system is not current enough to support OpenGL and GLSL 3.30.
 
