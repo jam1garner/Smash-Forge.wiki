@@ -1,4 +1,5 @@
 # Viewing param (.bin) files in Smash Forge
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Param Editing.png" align="top" height="auto" width="auto" ></a>
 Smash Forge contains labels for many of the common .bin files. All of the labelled .bin
 files have a corresponind .ini file in the `param_labels` folder. You can still edit .bin files
 that do not have a label. In this case, the groups and values will have basic number labels. The files can be opened using `File > Open > Open File` or `Ctrl + O`. The following param files have
