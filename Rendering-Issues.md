@@ -86,8 +86,7 @@ Renderer: Intel(R) HD Graphics 620
 OpenGL Version: 4.5.0 - Build 22.20.16.4729
 GLSL Version: 4.50 - Build 22.20.16.4729
 ```
-
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error tex.png" align="top" height="auto" width="auto" ></a>  
 ### Shader Compilation Error Examples
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 1.png" align="top" height="auto" width="auto" ></a>  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 2.png" align="top" height="auto" width="auto" ></a>  
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 3.png" align="top" height="auto" width="auto" ></a>
