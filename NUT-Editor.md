@@ -1,3 +1,4 @@
+# NUT Editor
 ## File  
 ### Open NUT
 Open a NUT file from your computer.
@@ -14,13 +15,14 @@ Imports all the DDS files from the specified folder and creates a new NUT.
 
 ## Texture  
 ### Import
-Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature.  
+Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature. Use png instead.
 ### Export
 Export the selected texture as a DDS file to be used with other programs.  
 ### Remove
 Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.  
 ### Replace
 Replace the selected texture with a DDS or PNG image on your computer.  
+
 ## Editing  
 ### Edit With Default Program
 Opens the selected texture in the default program for .DDS files.    
@@ -37,8 +39,49 @@ The texture ID displayed in hexadecimal. Typing in the textbox will edit the tex
 ### RGBA
 Enables/disables rendering of the Red, Green, Blue, and Alpha Channels for all textures in the NUT editor.   
 
+# NUT Editing
+## Texture IDs
+Smash Forge uses 32 bit hexadecimal numbers for texture IDs unlike Injectpack, which uses decimal.
+In hex, numbers go from 00 to FF (0 to 255) for each byte. Your texture IDs must be valid numbers in hex for everything to work properly.
+
+### Valid Texture IDs
+* only contains characters 0 to 9 and a to f (capital letters are also fine)
+* 32 digits
+    * should be `40220001.dds` instead of `01.dds`
+* does share the same ID as another texture
+
+### Example: 40220001.dds
+| Byte | Description | Value |
+| ------------- | ------------- | -----|
+|Byte 1| Texture Type | 40 (character) |
+|Byte 2 | Character | 22 (Rosalina) |
+|Byte 3 | Slot Number | 00 (c00) |
+|Byte 4 | Texture Number | 01 (texture 1) |
+
+## NUT Editor Limitations
+Forge currently doesn't support importing the uncompressed `ABGR8888` format. Some other formats may also not work. Instead, import ABGR textures as `.png`, which will work both in game and in Forge. When exporting default nuts, mip maps will not be preserved. Mip maps will be preserved for custom nuts, however. Editing default nuts using Forge's NUT Editor requires you to remake the NUT. The process is described in the following sections.
+
 ## Editing Default NUTs in Forge
-Due to differences in format, if you choose to use Smash Forge to edit a previously unedited NUT file from the game, you will need to recreate the NUT. This requires you to export the entire NUT and resave all the textures. Save the textures as DXT1 or DXT5 with mipmaps. Importing as PNG for ABGR textures will also work. Once you have resaved all the textures, you can import the entire NUT to create a new NUT. After completing these steps correctly, you can import, replace, and edit the textures as you normally would with a custom NUT file.
+Due to differences in format, if you choose to use Smash Forge to edit a previously unedited NUT file from the game, you will need to recreate the NUT. This requires you to export the entire NUT and resave all the textures. Save the textures as DXT1 or DXT5 with mipmaps. Forge currently doesn't support ABGR8888. Use png instead. Once you have resaved all the textures, you can import the entire NUT to create a new NUT. After completing these steps correctly, you can import, replace, and edit the textures as you normally would with a custom NUT file.
+
+### Converting Default NUT to Custom
+1. open model.nut
+2. export entire NUT
+3. resave all textures with mipmaps as DXT1 or DXT5
+4. resave ABGR8888 textures as .png or DXT1
+5. import entire NUT
+6. save new NUT
 
 ## Creating a New Custom NUT in Forge
 Forge is a much easier method for creating custom NUT files than the previous method using NUT_Create. The easiest way to create a new NUT file is from a folder containing all the DDS files you want to import. The DDS files should have proper dimensions and format. Each value should be named based on the texture ID in hexadecimal. Textures should be named `40220001.DDS` rather than `MyTexture.DDS`, for example.  
+
+### Method 1
+1. import entire NUT
+2. save new NUT  
+
+### Method 2
+1. File > New NUT
+2. Texture > Import for each NUT
+3. save new NUT
+
+## Editing Custom NUTS
