@@ -20,21 +20,21 @@ correspond to the numbers used in Forge's material editor. You can find [Part 1]
 ``` xml
 <mesh name="Rosetta_FaceM_VIS_O_OBJ_O_NOSORT_FAR">
   <polygon id="2">
-    <material flags="9a211067" srcFactor="3" dstFactor="1" AlphaFunc="0" AlphaTest="0" cullmode="405" zbuffoff="0">
+    <material flags="9a211067" srcFactor="3" dstFactor="1" AlphaFunc="0" AlphaTest="0" RefAlpha="0" cullmode="405" zbuffoff="0">
       <texture hash="40220003" wrapmodeS="1" wrapmodeT="1" minfilter="3" magfilter="2" mipdetail="6" />
       <texture hash="40220004" wrapmodeS="1" wrapmodeT="1" minfilter="3" magfilter="2" mipdetail="6" />
       <texture hash="40220015" wrapmodeS="3" wrapmodeT="3" minfilter="3" magfilter="2" mipdetail="6" />
       <texture hash="10080000" wrapmodeS="1" wrapmodeT="1" minfilter="3" magfilter="2" mipdetail="2" />
       <param name="NU_colorSamplerUV">1 1 0 0 </param>
       <param name="NU_lightMapColorOffset">0 0 0 0 </param>
-      <param name="NU_specularParams">70 0.6 0 </param>
-      <param name="NU_fresnelParams">1.02 0 0 1 </param>
-      <param name="NU_fresnelColor">0.963 0.568 0.568 0.6 </param>
-      <param name="NU_specularColor">0.6923077 0.5726193 0.5171539 1 </param>
-      <param name="NU_aoMinGain">0.605 0.3222533 0.170005 0 </param>
+      <param name="NU_specularParams">70 0.6 0 0 0 </param>
+      <param name="NU_fresnelParams">1.02 0 0 1 0 </param>
+      <param name="NU_fresnelColor">0.963 0.568 0.568 0.6 0 </param>
+      <param name="NU_specularColor">0.6923077 0.5726193 0.5171539 1 0 </param>
+      <param name="NU_aoMinGain">0.605 0.3222533 0.170005 0 0 </param>
       <param name="NU_blinkColor">0 0 0 0 </param>
       <param name="NU_alphaBlendParams">0 0 0 0 </param>
-      <param name="NU_materialHash">1.071382E-16 0 0 0 </param>
+      <param name="NU_materialHash">24f70b3e 0 0 0 </param>
     </material>
   </polygon>
 </mesh>
