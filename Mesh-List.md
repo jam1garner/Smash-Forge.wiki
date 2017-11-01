@@ -25,6 +25,12 @@ Two models can be merged into one by right clicking one of the models and select
 or `Merge > Above` to merge the model with the one below or above it, respectively.  
 
 ### Add Blank Mesh  
+
+### Generate Tan/Bitan
+Regenerate the tangents and bitangents for every polygon in the selected model using the normals and UVs. Resave the NUD
+to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
+DAE imports.
+
 ## Polygon Groups  
 ### Reposition  
 ### Single Bind to Bone  
@@ -43,6 +49,10 @@ Deletes the selected polygon. This cannot be undone.
 ### Flip UVs (Horizontal)   
 ### Smooth Normals
 Average the normals of the selected polygon. This action cannot be undone.   
+### Generate Tan/Bitan
+Regenerate the tangents and bitangents for only the selected polygon using normals and UVs. Resave the NUD
+to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
+DAE imports.
 ### Detach
 The selected polygon will be detached from the current mesh and be added to a new
 mesh.  
