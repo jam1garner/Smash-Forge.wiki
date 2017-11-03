@@ -15,9 +15,14 @@ Model1
 ### Save as NUD  
 Save the selected model as a NUD. Use this option when you are done making changes to a model. If you edit multiple models, you will have to save each model individually.   
 ### Make Metal  
-Converts all the materials of the selected model to a metal material. This feature preserves normal and diffuse maps, meaning that the texture IDs of the diffuse map and normal map will be the same in the metal material. Materials that do not have a normal map will not use a metal material with a normal map.    
+Opens a new window for creating a new metal material to be applied to all polygons in the selected model. The material properties will udpate in real time. To apply the other changes, click the `Apply` button.  
+**Override Diffuse Tex ID-** replaces all diffuse tex IDs with the entered ID when enabled.
+**Tex ID-** set this to the tex ID in hexadecimal of the dark metal diffuse texture.  
+**Normal Map-** `Preserve Normal Maps` will use the existing normal map for each material or use a material without a normal map if the original material doesn't use a normal map.
+`No Normal Maps` will use a material without normal maps for everything.   
+**Material Properties-** set the values for all the relevant material properties for metal materials. The changes will be reflected in the viewport in real time. See the material editing guides for more information.
 ### Material
-The [Material Inject XML](https://github.com/jam1garner/Smash-Forge/wiki/Material-Inject-XML) page contains more information on how to use this feature.
+The [Material Inject XML](https://github.com/jam1garner/Smash-Forge/wiki/Material-Inject-XML) page contains more information on how to use this feature.  
 **Export as XML-** saves an XML file containing all the material data for the model. This file can be edited in any text editor.  
 **Import from XML-** inject materials from an XML file. This is useful for transferring old materials to a new model.   
 ### Merge
@@ -26,12 +31,18 @@ or `Merge > Above` to merge the model with the one below or above it, respective
 
 ### Add Blank Mesh  
 
+### Calculate normals
+Recalculate the mesh normals based on vertex position. This can be useful if the current normals are missing or messed up. For more fine tuned results, use a 3d modeling application and reimport the DAE.
+
+### Smooth Normals
+Recalculate the mesh normals based on vertex position and then average the results. This can fix the jagged appearance of some models due to incorrect normals. Some geometry may cause issues when trying to smooth normals.
+
 ### Generate Tan/Bitan
 Regenerate the tangents and bitangents for every polygon in the selected model using the normals and UVs. Resave the NUD
 to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
 DAE imports.
 
-## Polygon Groups  
+## Meshes
 ### Reposition  
 ### Single Bind to Bone  
 Opens a menu to select a bone from the VBN. The mesh will be rigged just to this
@@ -48,11 +59,9 @@ Deletes the selected polygon. This cannot be undone.
 ### Flip UVs (Vertical)    
 ### Flip UVs (Horizontal)   
 ### Smooth Normals
-Average the normals of the selected polygon. This action cannot be undone.   
+Recalculate the mesh normals based on vertex position and then average the results. This can fix the jagged appearance of some models due to incorrect normals. Some geometry may cause issues when trying to smooth normals.   
 ### Generate Tan/Bitan
-Regenerate the tangents and bitangents for only the selected polygon using normals and UVs. Resave the NUD
-to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
-DAE imports.
+Regenerate the tangents and bitangents for only the selected polygon using normals and UVs. Resave the NUD to save the new tangents and bitangents. Tangents and bitangents are generated automatically for DAE imports.
 ### Detach
 The selected polygon will be detached from the current mesh and be added to a new
 mesh.  
