@@ -10,6 +10,16 @@
 | ------------- | ------------- |
 |d / delete| delete material property|
 
+### NUT Editor
+*The texture rendering window must be selected*  
+
+| Keystroke | Action |
+| ------------- | ------------- |
+|r | toggle render red channel|
+|g | toggle render green channel|
+|b | toggle render blue channel|
+|a | toggle render alpha channel|
+
 
 ### Viewport
 
