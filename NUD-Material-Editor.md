@@ -35,6 +35,11 @@ Replace the current material with one of the material presets. There are differe
 ### Save Preset  
 Saves the current material as a .NMT file you can use when loading presets. Place your material presets in the materials folder of the Smash Forge main directory.  
 
+### Material Preview Images
+Some of the character material presets now have preview images. I highly recommend redownloading Forge if you do not have the presets listed above. Material presets will not
+be changed when Forge updates. Any material preset with a .png file of the same name in the `Preview Images` folder will display the image in the material selector. If you add
+a preset to the `Character Mats` or `Stage Mats` folder, you can add a preview image as well. If you add `myMaterial.nmt`, for example. You will need to create a `myMaterial.png`.  
+
 # Material Selector
 Most materials will only have a `Material_0`. For materials with multiple layers, such as eyes with final smash materials, you will also be able to select the `Material_1`.
 
@@ -74,7 +79,7 @@ Displays the ID of the currently selected texture. If you want to change the ID,
 ### WrapModeX
 The wrap mode can be either repeat, mirror or clamp.
 ### WrapModeY  
-The wrap mode can be either repeat, mirror or clamp. 
+The wrap mode can be either repeat, mirror or clamp.
 ### Map Mode
 This should just be left at TexCoord.
 ### Min Filter
@@ -89,11 +94,18 @@ This section contains checkboxes for all of the different texture types. The che
 
 ## Effects
 ### Shadows  
+
 # Properties Tab  
 ### Properties  
-A list of all the material properties of the selected material. You can add properties from the drop down menu or remove properties.     
+A list of all the material properties of the selected material. You can add properties from the drop down menu or remove properties.    
+
 ### Param
-Each material property has four parameters that can be edited. Researched parameters will have labels. Values that are still being researched will have the default labels of param1, param2, etc.     
+Each material property has four parameters that can be edited. Researched parameters will have labels. Values that are still being researched will have the default labels of param1, param2, etc.    
+
+### Param Sliders
+Forge has sliders for each of the four params for quicker editing. The maximum parameter value possible using the slider depends on the material property and parameter. You can
+enter values in the text boxes greater than the maximum value or smaller than the minimum value possible with the sliders.
+
 ### Description
 A description of what the function of the four values for the material value. Usually, this is an RGB color with an additional parameter. See the material editing guide for more detailed descriptions and screenshots.    
 
