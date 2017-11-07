@@ -24,6 +24,6 @@ Scales the imported model using this value as a multiplier.
 ### Open VBN
 Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."    
 ### Vert Type
-Precision of the vertex normals, tangents, and bitangents. Currently, tangents and bitangents are always recalculated on import.  
+Precision of the vertex normals, tangents, and bitangents. Currently, tangents and bitangents are always recalculated on import. To have a model save tangents/bitangents, you need to use a vert type that supports tangents/bitangents.  
 ### Bone Type
 Precision of the skin weights. This is best set to Bone Weight(Float).
