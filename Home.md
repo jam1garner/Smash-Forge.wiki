@@ -16,7 +16,7 @@
     * [Hitbox/Hurtbox Visualization](https://github.com/jam1garner/Smash-Forge/wiki/Hitbox-and-Hurtbox-Visualization)  
     * [Render Settings](https://github.com/jam1garner/Smash-Forge/wiki/Render-Settings)  
     * [Reporting Rendering Issues](https://github.com/jam1garner/Smash-Forge/wiki/Rendering-Issues)  
-    * [Stage & Character Lighting](https://github.com/jam1garner/Smash-Forge/wiki/Stage-&-Character-Lighting)  
+    * [Stage & Character Lighting](https://github.com/jam1garner/Smash-Forge/wiki/Stage-Lighting)  
 * Animations
     * [Animations](https://github.com/jam1garner/Smash-Forge/wiki/Animations)
 

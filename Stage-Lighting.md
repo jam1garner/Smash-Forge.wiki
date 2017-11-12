@@ -38,14 +38,23 @@ Distance based fog provides a sense of depth to stages. The object’s color is 
 
 
 # Forge Stage Lighting
-The stage lighting settings for Forge's viewport can be found under `View > Render Settings` and `View > Stage Lighting`. The Stage Lighting UI contains tabs for character lights, stage diffuse light sets, and area lights. The render settings can toggle stage lighting on/off.
+The stage lighting settings for Forge's viewport can be found under `View > Render Settings` and `View > Stage Lighting`. The Stage Lighting UI contains tabs for character lights, stage diffuse light sets, and area lights. The render settings can toggle stage lighting on/off. You can open the `area_light.xmb` or `light_set_param.bin` files individually or by using `File > Open Stage`.
 
 ## Character Lighting
 The character lighting tab contains the diffuse/ambient light and the hemisphere fresnel light from the first group of the light_set_param.bin. Note that the fresnel light affects stage models as well.
 
 ### Diffuse
 This light controls the diffuse and ambient color for character models. The colors use HSV.
+The diffuse/ambient color gradient is rendered in the color preview square.
 ### Fresnel  
 This light controls the ground and sky color for the hemisphere fresnel lighting. The colors use HSV.
+The sky/ground color gradient is rendered in the color preview square.
 
 ## Stage Lighting
+The left list displays all of the light sets from 0 to 15. The right list displays each of the 4 lights in them
+selected light set. There are 64 diffuse lights for stage models in total, but most will be unused. Selecting a
+particular light will display the color and rotation for the selected light. The settings can be edited using the
+textboxes or sliders. The colors use HSV. Angles are in degrees. The lists and values are updated every time a light_set_param is opened.
+
+## Area lights
+Displays the color gradient, rotation, scale, and position values for all of the area lights for the stage. Not all stages use area lights, so the list may be blank.
