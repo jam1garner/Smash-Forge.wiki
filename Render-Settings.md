@@ -92,6 +92,7 @@ Displays the tangents remapped to a visible range. Black regions will cause issu
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/bitangents.png" align="top" height="auto" width="auto" ></a>   
 Displays the bitangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
 ### Light Set
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Windy Lightset.png" align="top" height="auto" width="auto" ></a>  
 Displays different colors for different light set numbers. The colors are also listed in the stage lighting tab.
 
 | Light Set | Color |

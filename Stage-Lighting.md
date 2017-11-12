@@ -57,4 +57,5 @@ particular light will display the color and rotation for the selected light. The
 textboxes or sliders. The colors use HSV. Angles are in degrees. The lists and values are updated every time a light_set_param is opened.
 
 ## Area lights
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Area Lights.png" align="top" height="auto" width="auto" ></a> 
 Displays the color gradient, rotation, scale, and position values for all of the area lights for the stage. Not all stages use area lights, so the list may be blank.
