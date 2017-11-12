@@ -8,6 +8,8 @@ Enables/disables drawing VBN files in the viewport. Bones will always draw on to
 Enables/disables drawing the floor grid. The appearance of the floor grid can be customized in the config file.    
 ### Render Background
 Enables/disables drawing the background. The background color is black when disabled. Renders with alpha will have transparent backgrounds with this disabled.  
+### Render Area Light Bounding boxes
+Enables/disables drawing wireframe bounding boxes representing the area light regions.
 
 # Model Render Settings
 ### Show Vertex Colors
@@ -52,7 +54,7 @@ Cubemap and sphere map reflections.
 * NU_fresnelParams,
 * NU_reflectionColor, NU_reflectionParams, NU_softLightingParams, NU_customSoftLightParams, NU_alphaBlendParams  
 
-## [Stage & Character Lighting](https://github.com/jam1garner/Smash-Forge/wiki/Stage-&-Character-Lighting)
+## [Stage Lighting](https://github.com/jam1garner/Smash-Forge/wiki/Stage-&-Character-Lighting)
 
 ## Render Modes
 You can choose between several different rendering modes for previewing lighting/materials and debugging shading issues.
