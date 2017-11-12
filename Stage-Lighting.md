@@ -36,8 +36,8 @@ The exponent can be either isotropic (NU_specularParams) or anisotropic (NU_refl
 ### Fog
 Distance based fog provides a sense of depth to stages. The object’s color is blended with the fog color based on the distance between the object and the camera. Farther objects have a more intense fog. NU_fogParams controls the minimum and maximum intensities and distances for the fog effect. The fog color and brightness is calculated from HSV values in the light_set_param.bin.
 
-
 # Forge Stage Lighting
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/MarioU.png" align="top" height="auto" width="auto" ></a>
 The stage lighting settings for Forge's viewport can be found under `View > Render Settings` and `View > Stage Lighting`. The Stage Lighting UI contains tabs for character lights, stage diffuse light sets, and area lights. The render settings can toggle stage lighting on/off. You can open the `area_light.xmb` or `light_set_param.bin` files individually or by using `File > Open Stage`.
 
 ## Character Lighting
@@ -57,5 +57,5 @@ particular light will display the color and rotation for the selected light. The
 textboxes or sliders. The colors use HSV. Angles are in degrees. The lists and values are updated every time a light_set_param is opened.
 
 ## Area lights
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Area Lights.png" align="top" height="auto" width="auto" ></a> 
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Area Lights.png" align="top" height="auto" width="auto" ></a>
 Displays the color gradient, rotation, scale, and position values for all of the area lights for the stage. Not all stages use area lights, so the list may be blank.
