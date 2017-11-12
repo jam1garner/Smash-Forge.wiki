@@ -1,5 +1,6 @@
 # light_set_param.bin
-Forge can edit and save the light_set_param.bin from a stage's render folder. Forge will also label most of the values for easier editing. You can read more about editing param files in [Editing Param Files](https://github.com/jam1garner/Smash-Forge/wiki/Editing-Param-Files).
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Giratina Render.png" align="top" height="auto" width="auto" ></a>  
+Forge can edit and save the light_set_param.bin from a stage's render folder. Forge will also label most of the values for easier editing. You can read more about editing param files in [Editing Param Files](https://github.com/jam1garner/Smash-Forge/wiki/Editing-Param-Files). The above render uses the lighting from `fig_photo3`.
 ## light_set Structure
 Stage can have up to 16 different lights used for stage models. Each light has an associated fog color. Character lighting is found under the `Misc` group.  
 ### Misc
