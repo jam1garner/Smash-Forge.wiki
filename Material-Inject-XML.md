@@ -53,8 +53,7 @@ The model is organized into meshes. Each mesh has a name that will match the nam
 
 ### Adding or Removing Polygons/Meshes
 If you add or remove meshes and don't want to export the materials again, you will
-have to edit the XML file. Change the `xx` in `<NUDMATERIAL polycount="xx">` to
-match the new number of polygon groups. New polygons, meshes, etc can be added to
+have to edit the XML file. New polygons, meshes, etc can be added to
 the XML. You may need to update the polygon ID if you add or remove a polygon from
 a mesh with multiple polygons.
 
@@ -74,8 +73,7 @@ to match the appropriate texture in the model.nut or [dummy texture](https://gam
 these textures to the model.nut.
 
 ### Common Errors with Material Inject XML
-1. The poly count is incorrect. Make sure `xx` contains the correct number of polygon
-groups for the line `<NUDMATERIAL polycount="xx">` in the first line of the XML file.
+1. The poly count is incorrect. 
 The easiest way to tell what the correct number should be is to export the materials from
 your model as XML and read the first line of the file.
 2. The syntax is incorrect. The basic structure is ``<section start> section attribute </section end>``. Don't forget the closing tag!
