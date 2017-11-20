@@ -2,13 +2,32 @@
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Material XML/Material Inject XML.png" align="top" height="auto" width="auto" ></a>
 Smash Forge contains functionality to edit materials manually using an XML file, similar to the old Material_Inject scripts. This version has fewer bugs, meaning that NUDs won't be incompatible with Forge after injecting. Anything you can do with Forge's Material Editor can be done with the XML file, but it gives you more manual control. XML is a specially formatted text file, so any text editor will be fine. I recommend [Notepad++](https://notepad-plus-plus.org/) or [Atom](https://atom.io/).
 
-### Exporting Materials
+## Exporting Materials
 To export the materials as an XML file, right click the Model 0 in the mesh list and select `Material > Export material as XML`.
 Choose a name that makes sense and save the file.
 
-### Importing Materials
+## Importing Materials
 When you're done editing the XML file, save it and import from XML by right clicking Model 0
 and selecting `Material > Import from XML`.
+
+### XML Import errors
+Material Inject XML is much more user friendly and stable than previous text-based material editing methods. Smash Forge will warn you of common errors preventing proper injection.
+
+#### Param Array Length
+"Polygon`ID` does not contain 4 valid values for `property name`."  
+Each material property should have 4 decimal values. Each value is separated by a space.
+
+### Polygon Count
+"Expected `NUD polygon count` polygons but found `XML polygon count` in the XML file. The last polygon(s) will be ignored."  
+The XML file should contain the same number of polygons as the NUD. Make sure to double check the polygon IDs when copy pasting materials.
+
+### Duplicate Material Property
+"Polygon`ID` contains more than 1 instance of `property name`. Only the first instance will be added."  
+Each material should not contain duplicate definitions for a material property.
+
+### XML Parse Error
+"An error occurred reading the XML file."
+This means some other sort of error occurred while trying to read the XML file. This usually means the XML syntax is wrong, such as forgetting closing tags.
 
 ## Editing Materials
 The XML file can be edited in your text editor of choice. The process is very similar to the
@@ -73,7 +92,7 @@ to match the appropriate texture in the model.nut or [dummy texture](https://gam
 these textures to the model.nut.
 
 ### Common Errors with Material Inject XML
-1. The poly count is incorrect. 
+1. The poly count is incorrect.
 The easiest way to tell what the correct number should be is to export the materials from
 your model as XML and read the first line of the file.
 2. The syntax is incorrect. The basic structure is ``<section start> section attribute </section end>``. Don't forget the closing tag!
