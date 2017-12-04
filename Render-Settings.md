@@ -108,12 +108,13 @@ vertex. The check box enables a gradient ramp for skin weights.
 
 
 | Light Set | Color |
-| ------------- | ------------- |
-|0 | Black|
-|1 | Cyan|
-|2 | Yellow|
-|3 | Red|
-|4 | Magenta|
+| ----------| ----  |
+| 0 | Black |
+| 1 | Cyan |
+| 2 | Blue |
+| 3 | Yellow |
+| 4 | Magenta|
+| 5 | Green |
 
 # Z Depth
 ### Enable Depth testing
