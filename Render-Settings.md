@@ -78,22 +78,34 @@ Displays the RGB channels of the normal maps. Alpha blending is disabled. Models
 Displays the RGB channels of the vertex color. Alpha blending is disabled.  
 ### Ambient Occlusion  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/ambient occlusion.png" align="top" height="auto" width="auto" ></a>   
-Displays the alpha channel of the normal maps, which is the ambient occlusion map. Alpha blending is disabled.  
+Displays the alpha channel of the normal maps, which is the ambient occlusion
+map. Alpha blending is disabled.  
 ### UVCoords  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/uv coords.png" align="top" height="auto" width="auto" ></a>   
-The red channel is the U coordinate, the green channel is the V coordinates, and the blue channel is always 1. Alpha blending is disabled.  
+The red channel is the U coordinate, the green channel is the V coordinates, and
+the blue channel is always 1. Alpha blending is disabled. The radio buttons
+enabling displaying different UV channels.
 ### UVTestPattern  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/uv test pattern.png" align="top" height="auto" width="auto" ></a>   
-Renders the model with a single UV test pattern texture for every model. This is useful for checking UV maps.  
+Renders the model with a single UV test pattern texture for every model. This is
+useful for checking UV maps. The radio buttons enabling displaying different
+UV channels.
 ### Tangents  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/tangents.png" align="top" height="auto" width="auto" ></a>   
-Displays the tangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
+Displays the tangents remapped to a visible range. Black regions will cause
+issues with normal map rendering.  
 ### Bitangents  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/bitangents.png" align="top" height="auto" width="auto" ></a>   
-Displays the bitangents remapped to a visible range. Black regions will cause issues with normal map rendering.  
+Displays the bitangents remapped to a visible range. Black regions will cause
+issues with normal map rendering.  
 ### Light Set
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Windy Lightset.png" align="top" height="auto" width="auto" ></a>  
 Displays different colors for different light set numbers. The colors are also listed in the stage lighting tab.
+### Bone weights
+Displays the skin weights for the selected bone in the `Bone Tree` tab. Black
+represents no influence and white represents full influence by the bone for that
+vertex. The check box enables a gradient ramp for skin weights.
+
 
 | Light Set | Color |
 | ------------- | ------------- |
@@ -105,15 +117,21 @@ Displays different colors for different light set numbers. The colors are also l
 
 # Z Depth
 ### Enable Depth testing
-Enables/disables depth testing for all models. Disabling depth testing looks better for Game & Watch but should be enabled for all other cases.  
+Enables/disables depth testing for all models. Disabling depth testing looks
+better for Game & Watch but should be enabled for all other cases.  
 ### Z Axis Scale
-Scales all of the depth values by the specified amount. This can be used to give objects a flat appearance (Game & Watch). The effect is purely visual and does not change the actual geometry.
+Scales all of the depth values by the specified amount. This can be used to give
+objects a flat appearance (Game & Watch). The effect is purely visual and does
+not change the actual geometry.
 
 # System Information  
-When reporting issues with model rendering, please include this information to help diagnose issues.  
+When reporting issues with model rendering, please include this information to
+help diagnose issues.  
 ### OpenGL Version:
-The maximum shading language version supported by your computer. This should be at least 3.30 in order to use model rendering.  
+The maximum shading language version supported by your computer. This should be
+at least 3.30 in order to use model rendering.  
 ### Renderer  
-Displays the name of the renderer (GPU). Examples include Intel(R)HD Graphics 620, Radeon(TM) RX 480 Graphics, etc.
+Displays the name of the renderer (GPU). Examples include Intel(R)HD Graphics
+620, Radeon(TM) RX 480 Graphics, etc.
 
 # Area Lights (WIP)
