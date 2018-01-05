@@ -11,12 +11,14 @@ Save the selected NUT file to the specified location.
 # Texture List Right Click Menu
 These menu options are accessed by right clicking in an empty space in the
 texture list of the NUT Editor.
+### Import New Texture
+Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature. Use png instead.
 ### Export to Folder
 Save all textures from the selected NUT as DDS files to the specified folder. This does not preserve mipmaps for unmodified NUT files from the game.  
 ### Import from Folder
 Imports all the DDS files from the specified folder and creates a new NUT.  
-### Import New Texture
-Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature. Use png instead.
+### Set TexID for NUT
+Opens a window to select the type, character, and slot number for the new texture IDs. This affects all textures in the selected NUT. Values in the popup window are in decimal, but the texture list will display the values in hexadecimal.  
 
 # Texture Right Click Menu
 Right clicking on a texture name in the texture list will open up a menu with the following functions.
@@ -35,8 +37,7 @@ Opens the selected texture in the default program for .DDS files.
 Select a program to open and edit the selected texture.  
 ### Import Edited File
 Import the edited version of the selected texture. This will replace the existing texture with the edited one. Select this option after saving and editing the texture.  
-### TexID
-Opens a window to select the type, character, and slot number for the new texture IDs. This affects all textures in the selected NUT. Values in the popup window are in decimal, but the texture list will display the values in hexadecimal.  
+
 
 ## Texture Settings Panel  
 ### Hash ID
