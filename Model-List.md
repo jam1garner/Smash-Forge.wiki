@@ -1,5 +1,25 @@
 # Model List
+**Wii U**
+* Folder
+    * model.nud
+        * meshes
+            * polygon
+    * model.nut
+        * textures
+    * model.vbn
+        * bones
+        * model.sb
+    * model.mta
+    * model.xmb
 
+**3DS**
+* BCH
+    * models
+        * mesh
+            * polygroup
+    * textures
+    * materials
+    * animations
 # Accessing the Mesh List Menus
 The corresponding menu can be accessed by right clicking a model, polygon group, or polygon. Models have a mario icon, polygon groups have a complicated polygon icon, and polygons have a triangle icon. Models will be structured in the mesh list as follows:
 

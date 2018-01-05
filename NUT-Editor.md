@@ -1,29 +1,34 @@
-# NUT Editor
-## File  
-### Open NUT
+# File Menu
+### Open > Open File
 Open a NUT file from your computer.
-### New NUT
+### New > NUT
 Creates a new, empty NUT file.  
-### Save NUT
-Save the selected NUT file to the specified location.    
-### Save NUT (ZLIB)
-Save the selected NUT file with ZLIB compression to the specified location.
-### Export Entire NUT
-Save all textures from the selected NUT as DDS files to the specified folder. This does not preserve mipmaps for unmodified NUT files from the game.  
-### Import Entire NUT
-Imports all the DDS files from the specified folder and creates a new NUT.  
+### Save
+Save the selected NUT file with ZLIB compression.
+### Save As
+Save the selected NUT file to the specified location.
 
-## Texture  
-### Import
+# Texture List Right Click Menu
+These menu options are accessed by right clicking in an empty space in the
+texture list of the NUT Editor.
+### Export to Folder
+Save all textures from the selected NUT as DDS files to the specified folder. This does not preserve mipmaps for unmodified NUT files from the game.  
+### Import from Folder
+Imports all the DDS files from the specified folder and creates a new NUT.  
+### Import New Texture
 Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature. Use png instead.
+
+# Texture Right Click Menu
+Right clicking on a texture name in the texture list will open up a menu with the following functions.
+### Replace
+Replace the selected texture with a DDS or PNG image on your computer.  
 ### Export
 Export the selected texture as a DDS file to be used with other programs.  
 ### Remove
 Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.  
-### Replace
-Replace the selected texture with a DDS or PNG image on your computer.  
 
-## Editing  
+# Editing Menu
+When opening the NUT Editor, the edit menu will appear at the top of the program.
 ### Edit With Default Program
 Opens the selected texture in the default program for .DDS files.    
 ### Pick Program to Edit With
