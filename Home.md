@@ -1,7 +1,7 @@
 ## Table of Contents
 * Models
     * [DAE Importing](https://github.com/jam1garner/Smash-Forge/wiki/DAE-Importing)  
-    * [Mesh List](https://github.com/jam1garner/Smash-Forge/wiki/Mesh-List)  
+    * [Model List](https://github.com/jam1garner/Smash-Forge/wiki/Model-List)  
 * Stages
     * [LVD Editing](https://github.com/jam1garner/Smash-Forge/wiki/LVD-Editor)  
 * Param files
