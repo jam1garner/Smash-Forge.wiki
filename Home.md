@@ -21,6 +21,8 @@
     * [Animations](https://github.com/jam1garner/Smash-Forge/wiki/Animations)
 
 ## What is Smash Forge?
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Application No File.png" align="top" height="auto" width="auto" ></a>  
+
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Application Main.png" align="top" height="auto" width="auto" ></a>  
 Smash Forge is a program started by Jam1Garner with help from Ploaj, Sammi, Struz, SMG, Rubendal, Smb123w64gb, and others for working with Smash 4 filetypes. It includes Model importing, animation importing, and working with everything from character movesets to level data.
 
