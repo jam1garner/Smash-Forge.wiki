@@ -4,6 +4,7 @@
 | ctrl + s | save file|
 |ctrl + shift + o| open character folder|
 |ctrl + shift + s| open stage folder|
+|ctrl + shift + 3| open 3DS character folder|
 
 ### NUD Material Editor
 | Keystroke | Action |
@@ -22,12 +23,9 @@
 
 
 ### Viewport
-
+*If the arrow key zoom does not work, try holding ctrl while zooming.*
 | Keystroke | Action |
 | ------------- | ------------- |
-|r| save render alpha|
-|p | save render no alpha|
-|g | save gif for selected animation|
 |shift | increase zoom speed |
 |up  | zoom in |
 |down | zoom out |
