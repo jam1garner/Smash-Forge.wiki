@@ -12,7 +12,7 @@
 |d / delete| delete material property|
 
 ### NUT Editor
-*The texture rendering window must be selected*  
+*The texture rendering view must be selected*  
 
 | Keystroke | Action |
 | ------------- | ------------- |
@@ -21,21 +21,11 @@
 |b | toggle render blue channel|
 |a | toggle render alpha channel|
 
-
 ### Viewport
-*If the arrow key zoom does not work, try holding ctrl while zooming.*
+*If the arrow key zoom does not work, hold ctrl while zooming.*  
+
 | Keystroke | Action |
 | ------------- | ------------- |
 |shift | increase zoom speed |
 |up  | zoom in |
 |down | zoom out |
-
-### FPS Camera
-
-| Keystroke | Action |
-| ------------- | ------------- |
-|f | toggle fps camera |
-|w| zoom in|
-|a| move left |
-|s| zoom out |
-|d| move right |
