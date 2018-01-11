@@ -1,18 +1,20 @@
 ## Importing a DAE to use with Smash Forge
-NUD files can be created in Smash Forge from models in the DAE format. This allows for importing custom models. The most reliable method to get a DAE to work with Forge is to export the FBX from 3ds Max with the axis set to Z-up under Advanced Options. Open the FBX file in Noesis and export as DAE. Open the DAE file in Smash Forge and select the appropriate import settings. Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php) before importing the model for the best results. DAEs from Blender will work in newer versions of Smash Forge.
+NUD files can be created in Smash Forge from models in the DAE format. This allows for importing custom rigged models.
+
+The most reliable method to get a DAE to work with Forge is to export the FBX from 3ds Max with the axis set to Z-up under Advanced Options. Open the FBX file in Noesis and export as DAE. Open the DAE file in Smash Forge and select the appropriate import settings. Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php) before importing the model for the best results. DAEs from Blender will work in newer versions of Smash Forge.
 
 ## Import Options
 ### Flip UVs  
 Vertically flips the texture coordinates (UVs).
-### Rotate 90  
+### Rotate 90 degrees
 Rotates the imported model 90 degrees along the X Axis.  
-### Remove \#\#\# from Mesh Name
-Removes the "\#\#\#" text that is generated in some 3D modeling programs.
+### Translate UVs vertically b -1
+Shifts all of the UVs down 1 tile.
 ### Import Textures  
 Imports all textures associated with the model into the NUT Editor, as long as their names are 1 to 8-digit hexadecimal numbers and are either DDS or PNG image files.
 ### Ignore Vertex Colors (sets all to 127)
 Sets all Vertex Colors on the model to 127, 127, 127.
-### Divide Vert Color by 2
+### Divide vertex color values by 2
 Divides the value of each color channel by 2 for all parts of the model with Vertex Colors.
 ### Smooth Normals
 Averages the normals of the imported model.  
