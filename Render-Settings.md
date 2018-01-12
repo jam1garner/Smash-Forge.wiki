@@ -119,7 +119,7 @@ Displays different colors for different light set numbers. The colors are also l
 <a href="url"><img
 src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights color 2.png" align="top" height="auto" width="auto" ></a>  
 
-Displays the skin weights for the selected bone in the `Bone Tree` tab. In the `BnW` mode, black
+Displays the skin weights for the selected bone in the Bone Editor. To open the bone editor, right click the model.vbn in the Model List and select "Open Edit." In the BnW mode, black
 represents no influence and white represents full influence by the bone for that
 vertex. The two color modes recreate the color ramps used in popular 3d modeling applications.
 
