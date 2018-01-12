@@ -20,20 +20,28 @@
     * textures
     * materials
     * animations
-# Accessing the Mesh List Menus
-The corresponding menu can be accessed by right clicking a model, polygon group, or polygon. Models have a mario icon, polygon groups have a complicated polygon icon, and polygons have a triangle icon. Models will be structured in the mesh list as follows:
 
-Model0
-* mesh0
-  * polygon0
-  * polygon1
+# Accessing the Model List Menus
+The corresponding menu can be accessed by right clicking a model, polygon group, or polygon. Models have a mario icon, meshes have a complicated polygon icon, and polygons have a triangle icon. Models will be structured in the model list as follows:
 
-Model1
-  * mesh0
-    * polygon0
-    * polygon1
+* c00
+    * Model0
+        * mesh0
+          * polygon0
+          * polygon1
+    * Model1
+        * mesh0
+            * polygon0
+            * polygon1
 
-## Models
+## NUD Folders
+### Import from DAE
+### Export as DAE
+### Merge
+Two models can be merged into one by right clicking one of the models and selecting `Merge > Below`
+or `Merge > Above` to merge the model with the one below or above it, respectively.  
+
+## NUD Models
 ### Save as NUD  
 Save the selected model as a NUD. Use this option when you are done making changes to a model. If you edit multiple models, you will have to save each model individually.   
 ### Make Metal  
@@ -47,9 +55,6 @@ Opens a new window for creating a new metal material to be applied to all polygo
 The [Material Inject XML](https://github.com/jam1garner/Smash-Forge/wiki/Material-Inject-XML) page contains more information on how to use this feature.  
 **Export as XML-** saves an XML file containing all the material data for the model. This file can be edited in any text editor.  
 **Import from XML-** inject materials from an XML file. This is useful for transferring old materials to a new model.   
-### Merge
-Two models can be merged into one by right clicking one of the models and selecting `Merge > Below`
-or `Merge > Above` to merge the model with the one below or above it, respectively.  
 
 ### Add Blank Mesh  
 
@@ -64,14 +69,14 @@ Regenerate the tangents and bitangents for every polygon in the selected model u
 to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
 DAE imports.
 
-## Meshes
+## NUD Meshes
 ### Reposition  
 ### Single Bind to Bone  
 Opens a menu to select a bone from the VBN. The mesh will be rigged just to this
 selected bone. This is useful for objects that don't deform and thus need only
 a single bone.
 
-## Polygons  
+## NUD Polygons  
 ### Edit Material
 Open a material editor for the selected polygon. See the NUD Material Editor page for more information. Many changes in the material editor will be rendered in real time in the viewport with Material Lighting enabled.    
 ### Copy Material
