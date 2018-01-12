@@ -114,14 +114,18 @@ Displays different colors for different light set numbers. The colors are also l
 ### Bone weights
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights bnw.png" align="top" height="auto" width="auto" ></a>  
 
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights color 1.png" align="top" height="auto" width="auto" ></a>  
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights color 1.png" align="top" height="auto" width="auto" ></a>
+<a href="url"><img
+src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/boneWeightGradient.png" align="top" height="auto" width="auto" ></a>  
 
 <a href="url"><img
 src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights color 2.png" align="top" height="auto" width="auto" ></a>  
+<a href="url"><img
+src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/boneWeightGradient2.png" align="top" height="auto" width="auto" ></a>  
 
 Displays the skin weights for the selected bone in the Bone Editor. To open the bone editor, right click the model.vbn in the Model List and select "Open Edit." In the BnW mode, black
 represents no influence and white represents full influence by the bone for that
-vertex. The two color modes recreate the color ramps used in popular 3d modeling applications.
+vertex. In the two colored modes, the left of the ramp represents full influence (1.0), and the right of the ramp represents no influence (0.0).
 
 # Z Depth
 ### Enable Depth testing
