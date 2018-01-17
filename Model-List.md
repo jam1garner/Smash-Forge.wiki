@@ -58,10 +58,10 @@ The [Material Inject XML](https://github.com/jam1garner/Smash-Forge/wiki/Materia
 
 ### Add Blank Mesh  
 
-### Calculate normals
+### Normals > Recalculate
 Recalculate the mesh normals based on vertex position. This can be useful if the current normals are missing or messed up. For more fine tuned results, use a 3d modeling application and reimport the DAE.
 
-### Smooth Normals
+### Normals > Smooth
 Recalculate the mesh normals based on vertex position and then average the results. This can fix the jagged appearance of some models due to incorrect normals. Some geometry may cause issues when trying to smooth normals.
 
 ### Generate Tan/Bitan
@@ -76,6 +76,17 @@ Opens a menu to select a bone from the VBN. The mesh will be rigged just to this
 selected bone. This is useful for objects that don't deform and thus need only
 a single bone.
 
+### Normals > Recalculate
+Recalculate the mesh normals based on vertex position. This can be useful if the current normals are missing or messed up. For more fine tuned results, use a 3d modeling application and reimport the DAE.
+
+### Normals > Smooth
+Recalculate the mesh normals based on vertex position and then average the results. This can fix the jagged appearance of some models due to incorrect normals. Some geometry may cause issues when trying to smooth normals.
+
+### Generate Tan/Bitan
+Regenerate the tangents and bitangents for every polygon in the selected model using the normals and UVs. Resave the NUD
+to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
+DAE imports.
+
 ## NUD Polygons  
 ### Edit Material
 Open a material editor for the selected polygon. See the NUD Material Editor page for more information. Many changes in the material editor will be rendered in real time in the viewport with Material Lighting enabled.    
@@ -85,10 +96,17 @@ Opens a polygon selector to select what materials will be replaced with the curr
 Deletes the selected polygon. This cannot be undone.     
 ### Flip UVs (Vertical)    
 ### Flip UVs (Horizontal)   
-### Smooth Normals
-Recalculate the mesh normals based on vertex position and then average the results. This can fix the jagged appearance of some models due to incorrect normals. Some geometry may cause issues when trying to smooth normals.   
+
+### Normals > Recalculate
+Recalculate the mesh normals based on vertex position. This can be useful if the current normals are missing or messed up. For more fine tuned results, use a 3d modeling application and reimport the DAE.
+
+### Normals > Smooth
+Recalculate the mesh normals based on vertex position and then average the results. This can fix the jagged appearance of some models due to incorrect normals. Some geometry may cause issues when trying to smooth normals.
+
 ### Generate Tan/Bitan
-Regenerate the tangents and bitangents for only the selected polygon using normals and UVs. Resave the NUD to save the new tangents and bitangents. Tangents and bitangents are generated automatically for DAE imports.
+Regenerate the tangents and bitangents for every polygon in the selected model using the normals and UVs. Resave the NUD
+to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
+DAE imports.
 ### Detach
 The selected polygon will be detached from the current mesh and be added to a new
 mesh.  
