@@ -66,9 +66,10 @@ You can choose between several different rendering modes for previewing lighting
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/shaded.png" align="top" height="auto" width="auto" ></a>  
 Fully shaded with all textures and materials rendered. Allows for alpha blending.   
 ### Normals
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normals color.png" align="top" height="auto" width="auto" ></a>  
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/Normals.png" align="top" height="auto" width="auto" ></a>  
 Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.   
 ### Lighting    
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/Lighting.png" align="top" height="auto" width="auto" ></a>  
 Displays the diffuse lighting for the model using white for the diffuse color.
 ### Diffuse Maps
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/diffuse maps.png" align="top" height="auto" width="auto" ></a>   
