@@ -28,3 +28,9 @@ Models may have the incorrect orientation when importing. This can usually be fi
 Precision of the vertex normals, tangents, and bitangents. Currently, tangents and bitangents are always recalculated on import. To have a model save tangents/bitangents, you need to use a vert type that supports tangents/bitangents.
 ### Bone Type
 Precision of the skin weights. This is best set to Bone Weight(Float).
+
+### File Size Comparison
+| Vert Type | Bone Type | File Size |
+| --------- | --------- | --------- |
+| Normals, Tan, Bi-Tan (Float) | Bone Weight(Float) | 4.65 MB |
+| Normals, Tan, Bi-Tan (Half Float) | Bone Weight(Float) | 3.34 MB |
