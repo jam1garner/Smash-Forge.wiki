@@ -52,7 +52,11 @@ Cubemap and sphere map reflections.
 * NU_specularParams
 * NU_fresnelColor
 * NU_fresnelParams,
-* NU_reflectionColor, NU_reflectionParams, NU_softLightingParams, NU_customSoftLightParams, NU_alphaBlendParams  
+* NU_reflectionColor
+* NU_reflectionParams
+* NU_softLightingParams
+* NU_customSoftLightParams
+* NU_alphaBlendParams  
 
 ## [Stage Lighting](https://github.com/jam1garner/Smash-Forge/wiki/Stage-&-Character-Lighting)
 
@@ -61,18 +65,17 @@ You can choose between several different rendering modes for previewing lighting
 ### Shaded   
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/shaded.png" align="top" height="auto" width="auto" ></a>  
 Fully shaded with all textures and materials rendered. Allows for alpha blending.   
-### Normals(Color)  
+### Normals
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normals color.png" align="top" height="auto" width="auto" ></a>  
-Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
-### Normals(BnW)
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normals BnW.png" align="top" height="auto" width="auto" ></a>     
-A special greyscale representation of vertex normals. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.    
+Displays the vertex normals remapped to a visible range. This mode is also affected by normal maps. Black regions when normal maps are enabled indicates issues with tangents or bitangents.   
+### Lighting    
+Displays the diffuse lighting for the model using white for the diffuse color.
 ### Diffuse Maps
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/diffuse maps.png" align="top" height="auto" width="auto" ></a>   
-Displays only the RGB channels of the diffuse textures with no shading.  
+Displays only the RGBA channels of the diffuse textures with flat shading.  
 ### Normal Maps  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/normal maps.png" align="top" height="auto" width="auto" ></a>   
-Displays the RGB channels of the normal maps. Alpha blending is disabled. Models without a normal map will display the default texture.
+Displays the RGB channels of the normal maps. Alpha blending is disabled. Models without a normal map will display the default texture. The alpha channel is the ambient occlusion render mode.
 ### Vertex Color
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/vertex color.png" align="top" height="auto" width="auto" ></a>   
 Displays the RGB channels of the vertex color. Alpha blending is disabled.  
