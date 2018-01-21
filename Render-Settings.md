@@ -104,11 +104,6 @@ issues with normal map rendering.
 ### Light Set
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Windy Lightset.png" align="top" height="auto" width="auto" ></a>  
 Displays different colors for different light set numbers. The colors are also listed in the stage lighting tab.
-### Bone weights
-Displays the skin weights for the selected bone in the `Bone Tree` tab. Black
-represents no influence and white represents full influence by the bone for that
-vertex. The check box enables a gradient ramp for skin weights.
-
 
 | Light Set | Color |
 | ----------| ----  |
@@ -118,6 +113,22 @@ vertex. The check box enables a gradient ramp for skin weights.
 | 3 | Yellow |
 | 4 | Magenta|
 | 5 | Green |
+
+### Bone weights
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights bnw.png" align="top" height="auto" width="auto" ></a>  
+
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights color 1.png" align="top" height="auto" width="auto" ></a>
+<a href="url"><img
+src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/boneWeightGradient.png" align="top" height="auto" width="auto" ></a>  
+
+<a href="url"><img
+src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/weights color 2.png" align="top" height="auto" width="auto" ></a>  
+<a href="url"><img
+src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/boneWeightGradient2.png" align="top" height="auto" width="auto" ></a>  
+
+Displays the skin weights for the selected bone in the Bone Editor. To open the bone editor, right click the model.vbn in the Model List and select "Open Edit." In the BnW mode, black
+represents no influence and white represents full influence by the bone for that
+vertex. In the two colored modes, the left of the ramp represents full influence (1.0), and the right of the ramp represents no influence (0.0).
 
 # Z Depth
 ### Enable Depth testing

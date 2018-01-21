@@ -35,6 +35,25 @@ other material editing scripts. All material properties use floating point value
 that values will be written as 0.0 or 1.0 instead of 0 or 255. The srcFactor, wrapModeS, etc
 correspond to the numbers used in Forge's material editor. You can find [Part 1](https://gamebanana.com/tuts/12139) and [Part 2](https://gamebanana.com/tuts/12214) of the material editing guide on Gamebanana for more information.
 
+### Material Attributes
+| Attribute | Abbreviation | Type
+| --------- | ------------ | ---- |
+| Flags | flags | uint (hex) |
+| Source Factor | srcFactor | int |
+| Destination Factor | dstFactor | int |
+| Alpha Function | AlphFunc | int |
+| Reference Alpha | RefAlpha | int (0 to 255) |
+
+### Texture Attributes
+| Attribute | Abbreviation | Type
+| --------- | ------------ | ---- |
+| Wrap Mode S | wrapmodeS | int |
+| Wrap Mode T | wrapmodeT | int |
+| Min Filter | minfilter | int |
+| Mag Filter | magfilter | int |
+
+
+
 ### Material XML Structure
 ``` xml
 <mesh name="Rosetta_FaceM_VIS_O_OBJ_O_NOSORT_FAR">
