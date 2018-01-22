@@ -1,112 +1,125 @@
+# LVD Editor
+The LVD Editor is used to edit stage level data, such as collisions, spawn points, camera boundaries, and death boundaries. These are stored in a single .lvd file, which is located in a stage's "param" folder.
 
-# The Editor
-The LVD Editor is used to edit Stage data, such as collisions, spawn points, camera boundaries, and death boundaries. These are stored in a single .lvd file, which is located in a stage's "param" folder.
+Upon opening an .lvd file in Smash Forge, the LVD Editor will appear, with a list of the LVD's objects on the left. Selecting an entry from this list will open its editing options on the right.
 
-The LVD Editor is located in the tab labelled "Level Editor" at the bottom of the rightmost sidebar. The entry list for the LVD is located at the bottom of the leftmost sidebar, labelled "LVDList". To add an entry, simply click "Edit" at the top of the window, then "Add LVD Entry", and finally select an entry to add.
+To add an entry to an LVD, simply right-click on one of the object types in the list (e.g. 'Collisions'), and click the corresponding 'Add' option. A new entry will be added to the list.
 
-# Collisions
+To delete an entry from an LVD, select that entry in the list and then right-click on it, and select 'Delete Entry'. You can also delete the currently selected entry by pressing the 'd' key.
 
-### Name  
-The name of the collision  
-### Start Position  
-A point of origin for the collision, check the box if the point will be used  
-### Rig Collision  
-Whether or not the collision is connected to a bone  
-### flag3  
+## LVD Object
+These are the editing options that are common to all LVD entries that you can select in the list.
+#### Name
+The name of the object. It usually starts with a prefix representing the object's type (e.g. 'COL_' for collisions). This has a maximum length of 56 characters.
+#### Subname
+This is usually the name of the object, except without the prefix. If the object is bound to animate with a bone or model, this will usually be the name of that model folder instead. This has a maximum length of 64 characters.
+#### Start Position
+A point of origin for the object. If the object is animated, this is usually enabled, with the position being the first frame of animation. This has different behavior with different objects types; for example, for collisions, it is an offset on the collision's position, but for general points, it is an override on the point's position.
+#### Bone to Rig To
+The name of the bone that the object is bound to. The bone should exist in the model specified by the subname.
 
-### Drop Through  
-Determines whether or not a player can tap down to drop through the collision  
-### Bone to Rig to  
-The bone the collision is attached to  
-
+## Collisions
+#### flag1
+It is unknown what this flag does. If you find out, please let us know.
+#### Rig Collision
+Sets whether or not the collision is bound to a bone or model. If it is, it will animate with the model and/or bone specified in the Subname and Bone to Rig To.
+#### flag3
+It is unknown what this flag does. If you find out, please let us know.
+#### Drop Through
+Sets whether or not a player can tap down on the control stick to drop through the collision. ('Soft' collision)
 ### Vertices
-
-One corner of a collision, they connect to each other automatically. They can be created with the **+** button, and can be removed with the **-** button. Their X and Y coordinates specify where they are placed in the stage.
-
+A 2-dimensional point representing a corner of a collision. Each one is automatically connected to the next. They can be created with the **+** button, and can be removed with the **-** button. Their X and Y coordinates specify where they are placed in the stage, relative to the collision's bind and/or start position.
 ### Lines
-
-Created when two vertices connect to each other.
-
-### Passthrough Angle   
-The angle at which an object can travel through the collision. Usually are perpendicular to the Line they are assigned to.  
-### Physics Material   
-Specifies what sound will be played when interacted with with the exception of "Hurt", which damages players  
-### Left Ledge   
-Allows the leftmost vertex of the line to be grabbed  
-### Right Ledge   
-Allows the rightmost vertex of the line to be grabbed  
-### No Wall Jump   
-Disables the ability for players to perform a Wall Jump on the Line
-
-### Passthrough Angle Values
-
+A line that represents the space between two vertices, making up the terrain.
+#### Passthrough Angle
+The angle at which a player or other interaction can travel through the line. This is usually perpendicular to the line.
 * **45 to 135:** Floor (Blue)
 * **136 to 224:** Left Wall (Green)
 * **225 to 315:** Ceiling (Red)
 * **316 to 44:** Right Wall (Green)
+#### Physics Material
+The type of terrain the line uses. This affects things like the sound or visual effect played from movement on the terrain, and traction.
+#### Left Ledge
+Whether or not the left side of the line is a grabbable ledge.
+#### Right Ledge
+Whether or not the right side of the line is a grabbable ledge.
+#### No Wall Jump
+Whether or not players will be able to wall-jump and wall-cling on this line.
+### Cliffs
+A cliff is an object designed to represent a grabbable ledge in a collision. They are found on every grabbable ledge in the game. In the LVD Editor list, a collision's cliffs will be listed under that collision (as child nodes in the tree). Usually, you don't need to worry about modifying cliffs; instead, you can automatically generate cliffs for all of the collisions in the LVD, by right-clicking on 'Collisions' and selecting 'Regenerate Cliffs'.
 
-# Spawns
+If you do need to modify a cliff, you can select it like any other entry to bring up its editing options.
+#### Position
+You can edit the X and Y position of the cliff. The position should be the same as the position of the vertex that the cliff would correspond to.
+#### Angle
+This controls which direction the cliff is facing. It is -1 for left and 1 for right.
+#### Line
+This is the number of the line in the parent collision that this cliff should be applied to.
 
-Where players are spawned in at the beginning of a match. 4 to 8 spawns can be created for one LVD. The naming for them is as follows:
 
-**Name 1:** SPAWN\_00\_P0X  
-**Name 2:** 00\_P0X
+## Spawns
+Represents the position each player will spawn at the beginning of a match. 4 to 8 spawns can be created for one LVD, and a player that does not have an applicable spawn will spawn at 0,0. The naming for them is as follows:
+
+**Name:** SPAWN\_00\_P0X  
+**Subname:** 00\_P0X
 
 "X" is the player number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
 
-# Respawns
 
-Where a player's respawn platform stops moving after they die. You must have 1 respawn for each Spawn. The naming for respawns is as follows:
+## Respawns
+Represents the position players will respawn at after a KO. These are not tied to player number; rather, each player will respawn at the lowest number respawn that is not occupied at the time of respawning. The naming for respawns is as follows:
 
-**Name 1:** RESPAWN\_00\_P0X  
-**Name 2:** 00\_P0X
+**Name:** RESPAWN\_00\_P0X  
+**Subname:** 00\_P0X
 
-"X" is the player number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
+"X" is the respawn number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
 
-# Enemy Spawners
 
-# Item Spawners
-
-The areas where items will be spawned in. Each entry has sections that are further divided into vertices. The area between the vertices is where ttems will be spawned periodically.
-
+## Item Spawners
+These objects control where items will spawn on the stage. Each entry is made up of sections that are the area covered between the vertices of the section. It is good practice to make sure the stage is sufficiently covered by item spawners.
 ### Sections
-
-These can be created using the **+** button and can be removed with the **-** button. You must have one selected to edit its Vertices
-
+These can be created using the **+** button and can be removed with the **-** button. You must have one selected to edit its vertices.
 ### Vertices
-
 These can be created using the **+** button and can be removed with the **-** button. They can be moved using the X and Y boxes.
 
-# Camera Bounds
 
-The boundaries of where the edge of the camera will go. Each edge of the boundary will visually create a square around the stage. Outside the camera bounds, players will take a small amount of damage each second.
-
-**X+ -** The boundary in the positive X direction, to the right of the stage  
-**X- -** The boundary in the negative X direction, to the left of the stage  
-**Y+ -** The boundary in the positive Y direction, above the stage  
-**Y- -** The boundary in the negative Y direction, underneath the stage
-
-# Death Boundaries
-
-The boundaries of where players will die if they cross them. It is generally a good practice to make these around 50 units away from the Camera Boundaries.
+## Camera Boundaries
+The boundaries that the camera doesn't move past. This represents the total view of the stage. Outside of the camera bounds, players will be in the 'hoop damage' state.
 
 **X+ -** The boundary in the positive X direction, to the right of the stage  
 **X- -** The boundary in the negative X direction, to the left of the stage  
 **Y+ -** The boundary in the positive Y direction, above the stage  
 **Y- -** The boundary in the negative Y direction, underneath the stage
 
-# General Points
 
-Used to mark the placement of certain actions within the stage. They must exist in order for the actions to work properly. They must all be named:
+## Death Boundaries
+The boundaries that players will be KO'ed upon crossing (also known as 'blast lines'). These should usually be at least 50 units from the camera boundaries.
 
-GeneralPoint3D\_\_tag\_\_\_0000\_Kir
+**X+ -** The boundary in the positive X direction, to the right of the stage  
+**X- -** The boundary in the negative X direction, to the left of the stage  
+**Y+ -** The boundary in the positive Y direction, above the stage  
+**Y- -** The boundary in the negative Y direction, underneath the stage
 
-### General Point Names
 
-**\_tag\_\_\_0000\_KirifudaPikmin -** Olimar Final Smash; Point where the ship spawns  
-**\_tag\_\_\_0000\_KirifudaIke1 -** Location of any action that takes a player above the stage to unleash a barrage of hits before slamming downwards  
-**\_tag\_\_\_0000\_KirifudaNess -** Ness and Lucas Final Smash, Point where PK Starstorm projectiles originate from
+## General Points
+3-dimensional points representing the positions of certain special functions. They must exist in order for the actions to work properly. 
+### Final Smash points
+There are three points which affect the positions at which some fighters' Final Smashes take place. They all have the name: GeneralPoint3D\_\_tag\_\_\_0000\_Kir
+
+Their subnames are as follows:
+* **\_tag\_\_\_0000\_KirifudaPikmin** - Olimar's Final Smash; this is the point that the ship will fly to and fly down from.
+* **\_tag\_\_\_0000\_KirifudaIke1** - The position of any 'trapping' Final Smash in which the user/victims are transported to the top of the screen.
+* **\_tag\_\_\_0000\_KirifudaNess** - Ness' and Lucas' Final Smash; this is the origin point of the starstorm.
+
 
 ## General Shapes
+(Placeholder)
 
-# Hurtboxes
+
+## Hurtboxes
+(Placeholder)
+
+
+## Enemy Spawners
+(Placeholder)
+
