@@ -37,6 +37,7 @@ The angle at which a player or other interaction can travel through the line. Th
 * **136 to 224:** Left Wall (Green)
 * **225 to 315:** Ceiling (Red)
 * **316 to 44:** Right Wall (Green)
+
 #### Physics Material
 The type of terrain the line uses. This affects things like the sound or visual effect played from movement on the terrain, and traction.
 #### Left Ledge
@@ -55,7 +56,6 @@ You can edit the X and Y position of the cliff. The position should be the same 
 This controls which direction the cliff is facing. It is -1 for left and 1 for right.
 #### Line
 This is the number of the line in the parent collision that this cliff should be applied to.
-
 
 ## Spawns
 Represents the position each player will spawn at the beginning of a match. 4 to 8 spawns can be created for one LVD, and a player that does not have an applicable spawn will spawn at 0,0. The naming for them is as follows:
@@ -102,7 +102,7 @@ The boundaries that players will be KO'ed upon crossing (also known as 'blast li
 
 
 ## General Points
-3-dimensional points representing the positions of certain special functions. They must exist in order for the actions to work properly. 
+3-dimensional points representing the positions of certain special functions. They must exist in order for the actions to work properly.
 ### Final Smash points
 There are three points which affect the positions at which some fighters' Final Smashes take place. They all have the name: GeneralPoint3D\_\_tag\_\_\_0000\_Kir
 
@@ -122,4 +122,3 @@ Their subnames are as follows:
 
 ## Enemy Spawners
 (Placeholder)
-
