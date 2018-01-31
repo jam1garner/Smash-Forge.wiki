@@ -60,19 +60,19 @@ This is the number of the line in the parent collision that this cliff should be
 ## Spawns
 Represents the position each player will spawn at the beginning of a match. 4 to 8 spawns can be created for one LVD, and a player that does not have an applicable spawn will spawn at 0,0. The naming for them is as follows:
 
-**Name:** SPAWN\_00\_P0X  
-**Subname:** 00\_P0X
+**Name:** START\_00\_PXX  
+**Subname:** 00\_PXX
 
-"X" is the player number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
+"XX" is the player number (in double digits), ranging from 1 to 8. You can change the X and Y values to change the position of the spawn.
 
 
 ## Respawns
 Represents the position players will respawn at after a KO. These are not tied to player number; rather, each player will respawn at the lowest number respawn that is not occupied at the time of respawning. The naming for respawns is as follows:
 
-**Name:** RESTART\_00\_P0X  
-**Subname:** 00\_P0X
+**Name:** RESTART\_00\_PXX  
+**Subname:** 00\_PXX
 
-"X" is the respawn number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
+"XX" is the respawn number (in double digits), ranging from 1 to 8. You can change the X and Y values to change the position of the respawn.
 
 
 ## Item Spawners
