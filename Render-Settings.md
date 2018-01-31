@@ -91,6 +91,8 @@ the blue channel is always 1. Alpha blending is disabled. The radio buttons
 enabling displaying different UV channels.
 ### UVTestPattern  
 <a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/uv test pattern.png" align="top" height="auto" width="auto" ></a>   
+<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Render Modes/UVPattern.png" align="top" height="auto" width="auto" ></a>   
+
 Renders the model with a single UV test pattern texture for every model. This is
 useful for checking UV maps. The radio buttons enabling displaying different
 UV channels.
