@@ -69,7 +69,7 @@ Represents the position each player will spawn at the beginning of a match. 4 to
 ## Respawns
 Represents the position players will respawn at after a KO. These are not tied to player number; rather, each player will respawn at the lowest number respawn that is not occupied at the time of respawning. The naming for respawns is as follows:
 
-**Name:** RESPAWN\_00\_P0X  
+**Name:** RESTART\_00\_P0X  
 **Subname:** 00\_P0X
 
 "X" is the respawn number, ranging from 1 to 8. You can use the X and Y wheels to adjust the position of the respawns.
