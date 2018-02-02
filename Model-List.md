@@ -54,7 +54,11 @@ Opens a new window for creating a new metal material to be applied to all polygo
 ### Material
 The [Material Inject XML](https://github.com/jam1garner/Smash-Forge/wiki/Material-Inject-XML) page contains more information on how to use this feature.  
 **Export as XML-** saves an XML file containing all the material data for the model. This file can be edited in any text editor.  
-**Import from XML-** inject materials from an XML file. This is useful for transferring old materials to a new model.   
+**Import from XML-** inject materials from an XML file. This is useful for transferring old materials to a new model.
+### Vertex Color  
+**Set to White-** sets all vertex colors to (127,127,127,255).  
+**Select Color-** open a color editor menu and sets all vertex colors to the chosen color after exiting.  
+**Set to Attribute-** sets all vertex colors to the selected vertex attribute.  
 
 ### Add Blank Mesh  
 
@@ -87,6 +91,11 @@ Regenerate the tangents and bitangents for every polygon in the selected model u
 to save the new tangents and bitangents. Tangents and bitangents are generated automatically for
 DAE imports.
 
+### Vertex Color  
+**Set to White-** sets all vertex colors to (127,127,127,255).  
+**Select Color-** open a color editor menu and sets all vertex colors to the chosen color after exiting.  
+**Set to Attribute-** sets all vertex colors to the selected vertex attribute.  
+
 ## NUD Polygons  
 ### Edit Material
 Open a material editor for the selected polygon. See the NUD Material Editor page for more information. Many changes in the material editor will be rendered in real time in the viewport with Material Lighting enabled.    
@@ -110,3 +119,8 @@ DAE imports.
 ### Detach
 The selected polygon will be detached from the current mesh and be added to a new
 mesh.  
+
+### Vertex Color  
+**Set to White-** sets all vertex colors to (127,127,127,255).  
+**Select Color-** open a color editor menu and sets all vertex colors to the chosen color after exiting.  
+**Set to Attribute-** sets all vertex colors to the selected vertex attribute.  
