@@ -45,10 +45,7 @@ or `Merge > Above` to merge the model with the one below or above it, respective
 ### Save as NUD  
 Save the selected model as a NUD. Use this option when you are done making changes to a model. If you edit multiple models, you will have to save each model individually.   
 ### Make Metal  
-Opens a new window for creating a new metal material to be applied to all polygons in the selected model. The material properties will udpate in real time. To apply the other changes, click the `Apply` button.  
-**Override Diffuse Tex ID-** replaces all diffuse tex IDs with the entered ID when enabled.
-**Tex ID-** set this to the tex ID in hexadecimal of the dark metal diffuse texture.  
-**Normal Map-** `Preserve Normal Maps` will use the existing normal map for each material or use a material without a normal map if the original material doesn't use a normal map.
+Opens a new window for creating a new metal material to be applied to all polygons in the selected model. See the [Make Metal](https://github.com/jam1garner/Smash-Forge/wiki/Make-Metal) page for details.
 `No Normal Maps` will use a material without normal maps for everything.   
 **Material Properties-** set the values for all the relevant material properties for metal materials. The changes will be reflected in the viewport in real time. See the material editing guides for more information.
 ### Material
