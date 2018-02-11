@@ -46,8 +46,7 @@ or `Merge > Above` to merge the model with the one below or above it, respective
 Save the selected model as a NUD. Use this option when you are done making changes to a model. If you edit multiple models, you will have to save each model individually.   
 ### Make Metal  
 Opens a new window for creating a new metal material to be applied to all polygons in the selected model. See the [Make Metal](https://github.com/jam1garner/Smash-Forge/wiki/Make-Metal) page for details.
-`No Normal Maps` will use a material without normal maps for everything.   
-**Material Properties-** set the values for all the relevant material properties for metal materials. The changes will be reflected in the viewport in real time. See the material editing guides for more information.
+
 ### Material
 The [Material Inject XML](https://github.com/jam1garner/Smash-Forge/wiki/Material-Inject-XML) page contains more information on how to use this feature.  
 **Export as XML-** saves an XML file containing all the material data for the model. This file can be edited in any text editor.  
