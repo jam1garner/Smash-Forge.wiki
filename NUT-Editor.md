@@ -61,6 +61,7 @@ Your texture IDs must be valid numbers in hex for everything to work properly.
 * does share the same ID as another texture
 
 ### Example: 40220001.dds
+
 | Byte | Description | Value |
 | ------------- | ------------- | -----|
 |Byte 1| Texture Type | 40 (character) |
@@ -90,14 +91,16 @@ file.
 Autogenerating mip maps should work in most cases. Refer to the values below if
 the NUT is causing the game to freeze, most likely from incorrect mip map counts.
 
-4096x4096 = 3 | 4 | 13 mips
-2048x2048 | 2048x1024 = 3 | 4 | 12 mips
-1024x1024 | 1024x512 | 1024x256 = 3 | 4 | 11 mips
-512x512 | 512x256 | 512x128 = 3 | 4 | 10 mips
-256x256 | 256x128 | 256x64 = 3 | 4 | 9 mips
-128x128 | 128x64 | 128x32 = 3 | 4 | 8 mips
-64x64 | 64x32 = 1 | 3 | 4 mips
-32x32 = 1 mips
+| Resolution | Mip Maps|
+| --------- | -------- |
+| 4096x4096 | 3, 4, 13 |
+| 2048x2048, 2048x1024 | 3, 4, 12 |
+| 1024x1024, 1024x512, 1024x256 | 3, 4, 11 |
+| 512x512, 512x256, 512x128 | 3, 4, 10 |
+| 256x256, 256x128, 256x64 | 3, 4, 9|
+| 128x128, 128x64, 128x32 |3, 4, 8 |
+| 64x64, 64x32 | 1, 3, 4 |
+| 32x32 | 1 |
 
 ### Converting Default NUT to Custom
 1. open model.nut
