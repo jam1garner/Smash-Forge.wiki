@@ -58,7 +58,7 @@ Your texture IDs must be valid numbers in hex for everything to work properly.
 * only contains characters 0 to 9 and a to f (capital letters are also fine)
 * 32 digits
     * should be `40220001.dds` instead of `01.dds`
-* does share the same ID as another texture
+* does not share the same ID as another texture
 
 ### Example: 40220001.dds
 
