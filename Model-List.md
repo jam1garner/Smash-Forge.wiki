@@ -38,7 +38,7 @@ The corresponding menu can be accessed by right clicking a model, polygon group,
 ### Import from DAE
 ### Export as DAE
 ### Merge
-Two models can be merged into one by right clicking one of the models and selecting `Merge > Below`
+Two models can be merged into one by right clicking one of the model folders and selecting `Merge > Below`
 or `Merge > Above` to merge the model with the one below or above it, respectively.  
 
 ## NUD Models
