@@ -12,13 +12,20 @@ Save the selected NUT file to the specified location.
 These menu options are accessed by right clicking in an empty space in the
 texture list of the NUT Editor.
 ### Import New Texture
-Import a DDS file from your computer into the NUT. PNG images can also be imported. Change the ID using the text box or the TexID feature. Use png instead.
+Import a DDS file from your computer into the NUT. PNG images can also be
+imported. Change the ID using the text box or the TexID feature. Use png
+instead.
 ### Export to Folder
-Save all textures from the selected NUT as DDS files to the specified folder. This does not preserve mipmaps for unmodified NUT files from the game.  
+Save all textures from the selected NUT as DDS files to the specified folder.
+This does not preserve mipmaps for unmodified NUT files from the game.  
 ### Import from Folder
 Imports all the DDS files from the specified folder and creates a new NUT.  
 ### Set TexID for NUT
-Opens a window to select the type, character, and slot number for the new texture IDs. This affects all textures in the selected NUT. Values in the popup window are in decimal, but the texture list will display the values in hexadecimal.  
+Opens a window to select the type, character, and slot number for the new
+texture IDs. This affects all textures in the selected NUT. Values in the popup
+window are in decimal, but the texture list will display the values in
+hexadecimal. Note that you will have to remake the NUT file if you have not
+already done so due to limitations of Forge.  
 
 # Texture Right Click Menu
 Right clicking on a texture name in the texture list will open up a menu with the following functions.
@@ -36,8 +43,9 @@ Opens the selected texture in the default program for .DDS files.
 ### Pick Program to Edit With
 Select a program to open and edit the selected texture.  
 ### Import Edited File
-Import the edited version of the selected texture. This will replace the existing texture with the edited one. Select this option after saving and editing the texture.  
-
+Import the edited version of the selected texture. This will replace the
+existing texture with the edited one. Select this option after saving and
+editing the texture.  
 
 ## Texture Settings Panel  
 ### Hash ID
@@ -128,3 +136,7 @@ texture ID in hexadecimal. Textures should be named `40220001.DDS` rather than
 3. save new NUT
 
 ## Editing Custom NUTS
+Custom NUTs can easily be edited. The NUT Editor enables adding, removing, and
+replacing DDS textures in the NUT. Be sure to save the NUT after making changes.
+Default NUTs only need to be remade once, so only textures that are edited need
+to be resaved for custom NUTs.

@@ -34,12 +34,17 @@ The corresponding menu can be accessed by right clicking a model, polygon group,
             * polygon0
             * polygon1
 
-## NUD Folders
+## Model Folders
 ### Import from DAE
 ### Export as DAE
 ### Merge
 Two models can be merged into one by right clicking one of the model folders and selecting `Merge > Below`
 or `Merge > Above` to merge the model with the one below or above it, respectively.  
+### Tex ID NUD/NUT
+Opens a texture ID selector window. After clicking apply, the texture IDs of the
+model.nud and model.nut will be changed. Note that this will require you to
+remake the NUT if you have not already done so. See the NUT Editor page for
+details.
 
 ## NUD Models
 ### Save as NUD  
@@ -50,7 +55,8 @@ Opens a new window for creating a new metal material to be applied to all polygo
 ### Material
 The [Material Inject XML](https://github.com/jam1garner/Smash-Forge/wiki/Material-Inject-XML) page contains more information on how to use this feature.  
 **Export as XML-** saves an XML file containing all the material data for the model. This file can be edited in any text editor.  
-**Import from XML-** inject materials from an XML file. This is useful for transferring old materials to a new model.
+**Import from XML-** inject materials from an XML file. This is useful for transferring old materials to a new model.  
+**Tex ID-** opens a texture ID selector window. After clicking apply, the texture IDs of the model.nud changed.
 ### Vertex Color  
 **Set to White-** sets all vertex colors to (127,127,127,255).  
 **Select Color-** open a color editor menu and sets all vertex colors to the chosen color after exiting.  
