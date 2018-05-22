@@ -4,7 +4,7 @@
 Enables/disables drawing of all models in the viewport. This is useful if you're only interested in seeing the skeleton, LVD, etc.  
 ### Show Model Selection
 Enables/disables drawing a white outline around selected meshes or polygons.
-### Show Eireframe
+### Show Wireframe
 Enables/disables drawing a white wireframe over all models in the viewport.
 ### Render Bones  
 Enables/disables drawing VBN files in the viewport. Bones will always draw on top of everything else.  
