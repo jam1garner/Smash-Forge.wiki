@@ -18,6 +18,9 @@ instead.
 ### Export to Folder
 Save all textures from the selected NUT as DDS files to the specified folder.
 This does not preserve mipmaps for unmodified NUT files from the game.  
+### Export to Folder as PNG
+Save all the textures from the selected NUT as PNG files with alpha to the specified folder.
+Note that PNG does not support mipmaps. Using the `(Separate Alpha)` option will save the images as `<texid>_rgb.png` and `<texid>_alpha.png`.
 ### Import from Folder
 Imports all the DDS files from the specified folder and creates a new NUT.  
 ### Set TexID for NUT
@@ -34,7 +37,9 @@ Replace the selected texture with a DDS or PNG image on your computer.
 ### Export
 Export the selected texture as a DDS file to be used with other programs.  
 ### Remove
-Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.  
+Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.
+### Export as PNG
+Export the selected texture as a PNG with alpha. This is more reliable than DDS export. Note that PNG does not support mipmaps.
 
 # Editing Menu
 When opening the NUT Editor, the edit menu will appear at the top of the program.
@@ -52,7 +57,7 @@ editing the texture.
 The texture ID displayed in hexadecimal. Typing in the textbox will edit the
 texture ID of the selected texture. Save the NUT to save your changes.
 
-### RGBA
+### RGBA Buttons
 Enables/disables rendering of the Red, Green, Blue, and Alpha Channels for all
 textures in the NUT editor.   
 
