@@ -1,3 +1,6 @@
+# Editing Values
+All values update in real time. Rendering is not supported for all values, however. Be sure to save the NUD to preserve any changes.
+
 # Material Presets  
 If you do not have the material presets listed below, you should redownload the latest_commit.zip. Descriptions, images, and usage tips can be found in Part 2 of the material editing guide.  
 * Character Mats
@@ -33,22 +36,20 @@ If you do not have the material presets listed below, you should redownload the 
 ### Load Preset  
 Replace the current material with one of the material presets. There are different presets for character and stage materials.
 ### Save Preset  
-Saves the current material as a .NMT file you can use when loading presets. Place your material presets in the materials folder of the Smash Forge main directory.  
+Saves the current material as a .NMT file you can use when loading presets. Place your material presets in the `materials` folder of the Smash Forge directory.  
 
 ### Material Preview Images
-Some of the character material presets now have preview images. I highly recommend redownloading Forge if you do not have the presets listed above. Material presets will not
-be changed when Forge updates. Any material preset with a .png file of the same name in the `Preview Images` folder will display the image in the material selector. If you add
-a preset to the `Character Mats` or `Stage Mats` folder, you can add a preview image as well. If you add `myMaterial.nmt`, for example. You will need to create a `myMaterial.png`.  
+Material presets will not be changed when Forge is updated using the included updater (clicking the green download icon). When Forge is launched, preset images are rendered automatically for all presets using the same shading used for NUD models.
 
 # Material Selector
-Most materials will only have a `Material_0`. For materials with multiple layers, such as eyes with final smash materials, you will also be able to select the `Material_1`.
+Most materials will only have a `Material_0`. For materials with multiple layers, such as eyes with final smash materials, you will also be able to select the `Material_1`. The `+` and `x` buttons will add and delete the selected material, respectively. Polygons will always have at least one material and no more than two materials.
 
 # Material Flags Tab  
 ##  Flags
 The material flags represented in hexadecimal. Editing the values in the text box will update the material flags.
-Some flags values will be rendered in the viewport. Changing the 4th byte will change the textures used.
+Some flags values will enable certain shading effects in the viewport. Changing the 4th byte will change the textures used by the model.
 ## Blending  
-This section controls alpha blending and alpha testing.
+This section controls alpha blending and alpha testing. These values are still a WIP, so descriptions and viewport rendering may not match in game.
 ### SrcFactor
 The source factor used for alpha blending.  
 ### DstFactor  
@@ -65,7 +66,9 @@ Enables/disables face culling. Back or front faces can be culled.
 
 ## Effects
 ### Shadows
+Enables shadow casting for the polygon. Forge does not currently render shadows.
 ### Glow
+Used by some polygons to enable a bloom effect.
 
 # Textures Tab  
 ## Textures  
@@ -91,10 +94,6 @@ The texure filtering method used for magnification. Using `Linear` will prevent 
 ## 4th Byte (experimental WIP)
 This section contains checkboxes for all of the different texture types. The checkboxes are disabled for now until texture flags are better understood. Changing the 4th byte will change what checkboxes are enabled in this section.
 
-
-## Effects
-### Shadows  
-
 # Properties Tab  
 ### Properties  
 A list of all the material properties of the selected material. You can add properties from the drop down menu or remove properties.    
@@ -106,8 +105,8 @@ Each material property has four parameters that can be edited. Researched parame
 Forge has sliders for each of the four params for quicker editing. The maximum parameter value possible using the slider depends on the material property and parameter. You can
 enter values in the text boxes greater than the maximum value or smaller than the minimum value possible with the sliders.
 
-### Description
-A description of what the function of the four values for the material value. Usually, this is an RGB color with an additional parameter. See the material editing guide for more detailed descriptions and screenshots.    
+### Description Tooltips
+A description of the function of the four parameter values will display when hovering the mouse over the parameter name. Usually, this is an RGB color with an additional parameter. General descriptions are displayed when hovering the mouse over the property name (ex: "NU_diffuseColor"). See the material editing guide for more detailed descriptions and screenshots.    
 
 # Material Editing Tutorial
 You can find [Part 1](https://gamebanana.com/tuts/12139) and [Part 2](https://gamebanana.com/tuts/12214) of the material editing guide on Gamebanana. Part 1 covers many of the material properties and includes example images and explanations. Part 2 explains flags, material presets, textures, and other effects.
