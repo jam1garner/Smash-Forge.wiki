@@ -107,7 +107,7 @@ require some editing in a text editor, however. The basic process is as follows.
 
 ### Copying Materials
 You can copy paste materials by copy pasting everything inside the `<material> </material>` tags. Aftering copying the material, you will need to fix the `texture hash`
-to match the appropriate texture in the model.nut or [dummy texture](https://gamebanana.com/tuts/12214). If you are copying a material with more textures than the original material, be sure that you have added
+to match the appropriate texture in the model.nut or [dummy texture](https://gamebanana.com/tuts/12601). If you are copying a material with more textures than the original material, be sure that you have added
 these textures to the model.nut.
 
 ### Common Errors with Material Inject XML
