@@ -29,3 +29,6 @@
 |shift | increase zoom speed |
 |up  | zoom in |
 |down | zoom out |
+| mousewheel scroll | zoom in/out |
+| left click (drag) | rotate camera |
+| right click (drag) | pan camera |
