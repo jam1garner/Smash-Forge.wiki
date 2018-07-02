@@ -107,6 +107,9 @@ Opens a polygon selector to select what materials will be replaced with the curr
 Deletes the selected polygon. This cannot be undone.     
 ### Flip UVs (Vertical)    
 ### Flip UVs (Horizontal)   
+### Open UV Viewer
+Opens a window that displays the selected polygon's UVs in red on top of the UV test pattern.
+UVs outside of the 0 to 1 range will be cut off and not render in the window.  
 
 ### Normals > Recalculate
 Recalculate the mesh normals based on vertex position. This can be useful if the current normals are missing or messed up. For more fine tuned results, use a 3d modeling application and reimport the DAE.
