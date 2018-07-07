@@ -1,5 +1,5 @@
 # light_set_param.bin
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Giratina Render.png" align="top" height="auto" width="auto" ></a>  
+[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Giratina Render.png]]  
 Forge can edit and save the light_set_param.bin from a stage's render folder. Forge will also label most of the values for easier editing. You can read more about editing param files in [Editing Param Files](https://github.com/jam1garner/Smash-Forge/wiki/Editing-Param-Files). The above render uses the lighting from `fig_photo3`.
 ## light_set Structure
 Stages can have up to 16 different light groups used for stage models. Each light group contains 4 diffuse lights and has an associated fog color. Character lighting is found under the `Misc` group. The fresnel lighting in the `Misc` group affects fighters and stage models.
@@ -56,7 +56,7 @@ specular = pow(dot(N, halfAngle), exponent);
 Distance based fog provides a sense of depth to stages. The object’s color is blended with the fog color based on the distance between the object and the camera. Farther objects have a more intense fog. NU_fogParams controls the minimum and maximum intensities and distances for the fog effect. The fog color and brightness is calculated from HSV values in the light_set_param.bin.
 
 # Forge Stage Lighting
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/MarioU.png" align="top" height="auto" width="auto" ></a>
+[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/MarioU.png]]  
 The stage lighting settings for Forge's viewport can be found under `View > Render Settings` and `View > Stage Lighting`. The Stage Lighting UI contains tabs for character lights, stage diffuse light sets, and area lights. The render settings can toggle stage lighting on/off. You can open the `area_light.xmb` or `light_set_param.bin` files individually or by using `File > Open Stage`.
 
 ## Character Lighting
@@ -76,7 +76,7 @@ particular light will display the color and rotation for the selected light. The
 textboxes or sliders. The colors use HSV. Angles are in degrees. The lists and values are updated every time a light_set_param is opened.
 
 ## Area lights
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Area Lights.png" align="top" height="auto" width="auto" ></a>
+[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Stage Lighting/Area Lights.png]]  
 Displays the color gradient, rotation, scale, and position values for all of the area lights for the stage. Not all stages use area lights, so the list may be blank. The UI is still a WIP at the moment.
 
 ### col_ceiling
