@@ -58,11 +58,10 @@ GLSL Version: 4.50 - Build 22.20.16.4729
 ```
 
 ### Shader Compilation Error Examples
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 1.png" align="top" height="auto" width="auto" ></a>  
+[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 1.png]]  
 This is usually caused by an issue with the vertex shader, which controls vertex positions and animations.
 
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 2.png" align="top" height="auto" width="auto" ></a>  
+[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 2.png]]  
 This is usually caused by an issue with the fragment shader, which controls the shading of the model.
 
-<a href="url"><img src="https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/forge shader error 3.png" align="top" height="auto" width="auto" ></a>  
 Textures or screen shaders will appear solid black or solid white for a shader error, depending on the graphics driver.
