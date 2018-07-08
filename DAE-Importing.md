@@ -2,14 +2,18 @@
 NUD files can be created in Smash Forge from models in the DAE format. This allows for importing custom rigged models.
 
 ## Supported DAE Formats
-Forge will give an error message about unsupported formats if the dae file can not be read. Only the `triangles` format with normalized indices is supported, so dae files containing `polylist` will not work. *These daes can be converted to a readable format by opening the dae and exporting a new dae using Noesis.*
+Forge will give an error message about unsupported formats if the DAE file can not be read. Only the `triangles` format with normalized indices is supported, so DAE files containing `polylist` will not work. *These DAEs can be converted to a readable format by opening the DAE and exporting a new DAE using Noesis.*
 
 ## Reliable Conversion Workflows
-The most reliable method to get a DAE to work with Forge is to export the FBX from **3ds Max** with the axis set to **Z-up** under Advanced Options. Open the FBX file in **Noesis** and export as DAE. Open the DAE file in Smash Forge and select the appropriate import settings.
+1. Export an FBX from another 3d modeling app (optional)
+2. Export an FBX from 3ds Max. Set the axis conversion to Z-up under Advanced Options.
+3. Open the FBX file in Noesis and export as DAE. Do not use `-smooth norm 0.001`. The smoothing step is no longer necessary.
+4. Open the DAE in Smash Forge and select appropriate import settings.
 
-Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php) to reliably generate dae files in a readable format. DAEs from Blender will sometimes work in newer versions of Smash Forge.
 
-For stage models with multiple UV channels, export the dae directly from 3ds Max. Noesis will remove the extra UV channels. Stage models rarely require manual rigging, so skipping the Noesis step usually doesn't cause issues.
+Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php) to reliably generate DAE files in a readable format. DAEs from Blender will sometimes work in newer versions of Smash Forge.
+
+For stage models with multiple UV channels, export the DAE directly from 3ds Max. Noesis will remove the extra UV channels. Stage models rarely require manual rigging, so skipping the Noesis step usually doesn't cause issues.
 
 ## Import Options
 ### Flip UVs  
