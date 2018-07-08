@@ -1,7 +1,15 @@
 ## Importing a DAE to use with Smash Forge
 NUD files can be created in Smash Forge from models in the DAE format. This allows for importing custom rigged models.
 
-The most reliable method to get a DAE to work with Forge is to export the FBX from 3ds Max with the axis set to Z-up under Advanced Options. Open the FBX file in Noesis and export as DAE. Open the DAE file in Smash Forge and select the appropriate import settings. Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php) before importing the model for the best results. DAEs from Blender will work in newer versions of Smash Forge.
+## Supported DAE Formats
+Forge will give an error message about unsupported formats if the dae file can not be read. Only the `triangles` format with normalized indices is supported, so dae files containing `polylist` will not work. *These daes can be converted to a readable format by opening the dae and exporting a new dae using Noesis.*
+
+## Reliable Conversion Workflows
+The most reliable method to get a DAE to work with Forge is to export the FBX from **3ds Max** with the axis set to **Z-up** under Advanced Options. Open the FBX file in **Noesis** and export as DAE. Open the DAE file in Smash Forge and select the appropriate import settings.
+
+Other methods of generating a DAE file may work, but it is recommended to use [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php) to reliably generate dae files in a readable format. DAEs from Blender will sometimes work in newer versions of Smash Forge.
+
+For stage models with multiple UV channels, export the dae directly from 3ds Max. Noesis will remove the extra UV channels. Stage models rarely require manual rigging, so skipping the Noesis step usually doesn't cause issues.
 
 ## Import Options
 ### Flip UVs  
@@ -15,7 +23,7 @@ Imports all textures associated with the model into the NUT Editor, as long as t
 ### Ignore Vertex Colors (sets all to 127)
 Sets all Vertex Colors on the model to 127, 127, 127, 127.
 ### Divide vertex color values by 2
-Divides the value of each color channel (red, green, and blue, but not alpha) by 2 for all parts of the model with vertex colors.
+Divides the RGB values (not alpha) by 2 for all parts of the model with vertex colors. 3d modeling programs typically use 255 as white; Smash 4 uses 127 as white.
 ### Smooth Normals
 Averages the normals of the imported model.  
 ### Use Stage Material
