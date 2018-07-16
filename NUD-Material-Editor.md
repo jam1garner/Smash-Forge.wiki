@@ -1,5 +1,6 @@
 # Editing Values
-All values update in real time. Rendering is not supported for all values, however. Be sure to save the NUD to preserve any changes.
+All values update in real time. Rendering is not supported for all values, however. Be sure to save
+the NUD to preserve any changes.
 
 # Material Presets  
 If you do not have the material presets listed below, you should redownload the latest_commit.zip. Descriptions, images, and usage tips can be found in Part 2 of the material editing guide.  
@@ -34,41 +35,50 @@ If you do not have the material presets listed below, you should redownload the 
     * Mat15 [Cubemap + Norm + Char Reflection]
 
 ### Load Preset  
-Replace the current material with one of the material presets. There are different presets for character and stage materials.
+Replace the current material with one of the material presets. There are different presets for
+character and stage materials.
 ### Save Preset  
-Saves the current material as a .NMT file you can use when loading presets. Place your material presets in the `materials` folder of the Smash Forge directory.  
+Saves the current material as a .NMT file you can use when loading presets. Place your material
+presets in the `materials\Character Mats` or `materials\Stage Mats` folder of the Smash Forge
+directory.  
 
 ### Material Preview Images
-Material presets will not be changed when Forge is updated using the included updater (clicking the green download icon). When Forge is launched, preset images are rendered automatically for all presets using the same shading used for NUD models.
+Material presets will not be changed when Forge is updated using the included updater (clicking the
+green download icon). When the material editor is opened, preset images are rendered automatically
+for all presets using the same shading used for NUD models.
 
 # Material Selector
-Most materials will only have a `Material_0`. For materials with multiple layers, such as eyes with final smash materials, you will also be able to select the `Material_1`. The `+` and `x` buttons will add and delete the selected material, respectively. Polygons will always have at least one material and no more than two materials.
+Most materials will only have a `Material_0`. For materials with multiple layers, such as eyes with
+final smash materials, you will also be able to select the `Material_1`. The `+` and `x` buttons
+will add and delete the selected material, respectively. Polygons will always have at least one
+material and no more than two materials.
 
-# Material Flags Tab  
-##  Flags
+# General Tab  
+##  Material Flags
 The material flags represented in hexadecimal. Editing the values in the text box will update the material flags.
 Some flags values will enable certain shading effects in the viewport. Changing the 4th byte will change the textures used by the model.
-## Blending  
-This section controls alpha blending and alpha testing. These values are still a WIP, so descriptions and viewport rendering may not match in game.
+## Alpha Blending  
+This section controls alpha blending. See the [Material Editing Guide Part II](https://gamebanana.com/tuts/12214) for more information. Not all values will render accurately in the viewport.
 ### SrcFactor
 The source factor used for alpha blending.  
 ### DstFactor  
-The destination factor used for alpha blending.  
-### AlphaTest
-Enables/disables alpha testing.  
+The destination factor used for alpha blending. Can also control the blending equation.
+## Alpha Testing
+Enables/disables alpha testing. See the [Material Editing Guide Part II](https://gamebanana.com/tuts/12214) for more information.
 ### AlphaFunc
 The function used to test whether a fragment passes or fails the alpha test.  
-### Ref Alpha  
-The comparison value used to discard fragments when alpha testing. Values are 0 - 255 rather than 0.0 - 1.0.  
+### Reference Alpha  
+The comparison value used to discard fragments when alpha testing. Values are 0 to 255 rather than 0.0 to 1.0.  
+## Misc
+These values can usually be left at their default value.
 ### Cull Mode
 Enables/disables face culling. Back or front faces can be culled.  
 ### z-Buffer Offset  
-
-## Effects
+???
 ### Shadows
-Enables shadow casting for the polygon. Forge does not currently render shadows.
+Enables shadow casting for the polygon. Shadow casting is still highly experimental for Forge's viewport.
 ### Glow
-Used by some polygons to enable a bloom effect.
+Used by some polygons to enable a glow effect.
 
 # Textures Tab  
 ## Textures  
