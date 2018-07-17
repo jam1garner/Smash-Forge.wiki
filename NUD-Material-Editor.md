@@ -66,7 +66,7 @@ The destination factor used for alpha blending. Can also control the blending eq
 ## Alpha Testing
 Enables/disables alpha testing. See the [Material Editing Guide Part II](https://gamebanana.com/tuts/12214) for more information.
 ### AlphaFunc
-The function used to test whether a fragment passes or fails the alpha test.  
+The function used to test whether a fragment passes the alpha test.  
 ### Reference Alpha  
 The comparison value used to discard fragments when alpha testing. Values are 0 to 255 rather than 0.0 to 1.0.  
 ## Misc
