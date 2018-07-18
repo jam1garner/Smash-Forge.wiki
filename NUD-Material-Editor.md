@@ -84,9 +84,18 @@ Used by some polygons to enable a glow effect.
 ## Textures  
 Renders the RGB channels on the left and the alpha channel on the right for the selected texture.  
 ### Textures List  
-Displays the texture types used for the current material. Changing the texture flags will update this list.  
+Displays the texture types used for the current material. Changing the texture flags will update
+the types of textures in this list.
+
+Double click on of the texture thumbnails to open a texture selection window. Double click on one
+of the texture icons or select a texture and hit apply. This is faster than copy pasting the ID.
+Texture icons are generated for any NUT files that are currently open.
+
 ## Texture ID
-Displays the ID of the currently selected texture. If you want to change the ID, use the NUT Editor instead. The Texture ID should match a texture in the model.nut or a dummy texture ID.
+Displays the ID associated with the currently selected texture. If you want to change the ID in the
+NUT itself, use the NUT Editor instead. The Texture ID should match a texture in the model.nut or a
+dummy texture ID. Incorrect texture IDs will render as black in the RGB/ALpha previews and white
+in the textures list.
 
 ## Texture Properties
 ### WrapModeX
@@ -96,27 +105,38 @@ The wrap mode can be either repeat, mirror or clamp.
 ### Map Mode
 This should just be left at TexCoord.
 ### Min Filter
-The texure filtering method used for minimizing. This can usually just be left at `Nearest` or `Nearest_Mipmap_Linear`.
+The texure filtering method used for minimizing. This can usually just be left at `Nearest` or
+`Nearest_Mipmap_Linear`.
 ### Mag Filter
-The texure filtering method used for magnification. Using `Linear` will prevent textures from looking jagged when zooming in. For low resolution spritework, such as Pac Man's ghosts, set this to `Nearest` to avoid blurring the textures.   
+The texure filtering method used for magnification. Using `Linear` will prevent textures from
+looking jagged when zooming in. For low resolution spritework, such as Pac Man's ghosts, set this to
+`Nearest` to avoid blurring the textures.   
 ### Mip Detail
 
-## 4th Byte (experimental WIP)
-This section contains checkboxes for all of the different texture types. The checkboxes are disabled for now until texture flags are better understood. Changing the 4th byte will change what checkboxes are enabled in this section.
 
 # Properties Tab  
 ### Properties  
-A list of all the material properties of the selected material. You can add properties from the drop down menu or remove properties.    
+A list of all the material properties of the selected material. You can add properties from the drop
+down menu or remove properties.    
 
 ### Param
-Each material property has four parameters that can be edited. Researched parameters will have labels. Values that are still being researched will have the default labels of param1, param2, etc.    
+Each material property has four parameters that can be edited. Researched parameters will have
+labels. Values that are still being researched will have the default labels of param1, param2, etc.    
 
 ### Param Sliders
-Forge has sliders for each of the four params for quicker editing. The maximum parameter value possible using the slider depends on the material property and parameter. You can
-enter values in the text boxes greater than the maximum value or smaller than the minimum value possible with the sliders.
+Forge has sliders for each of the four params for quicker editing. The maximum parameter value
+possible using the slider depends on the material property and parameter. You can enter values in
+the text boxes greater than the maximum value or smaller than the minimum value possible with the
+sliders.
 
 ### Description Tooltips
-A description of the function of the four parameter values will display when hovering the mouse over the parameter name. Usually, this is an RGB color with an additional parameter. General descriptions are displayed when hovering the mouse over the property name (ex: "NU_diffuseColor"). See the material editing guide for more detailed descriptions and screenshots.    
+A description of the function of the four parameter values will display when hovering the mouse over
+the parameter name. Usually, this is an RGB color with an additional parameter. General descriptions
+are displayed when hovering the mouse over the property name (ex: "NU_diffuseColor"). See the
+material editing guide for more detailed descriptions and screenshots.    
 
-# Material Editing Tutorial
-You can find [Part 1](https://gamebanana.com/tuts/12139) and [Part 2](https://gamebanana.com/tuts/12214) of the material editing guide on Gamebanana. Part 1 covers many of the material properties and includes example images and explanations. Part 2 explains flags, material presets, textures, and other effects.
+# Material Editing Tutorials
+You can find [Part 1](https://gamebanana.com/tuts/12139) and [Part
+2](https://gamebanana.com/tuts/12214) of the material editing guide on Gamebanana. Part 1 covers
+many of the material properties and includes example images and explanations. Part 2 explains flags,
+material presets, textures, and other effects.
