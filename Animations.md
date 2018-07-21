@@ -1,5 +1,5 @@
 ## Viewing Bone Animations
-[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Animations.png]]
+[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Animation.png]]
 Smash Forge can be used to preview bone and material animations (MTA). Fighter animations are found in the motion folder. Click File > Open and select one of the .pac files, which contain various animations. The main.pac in `motion/body/main.pac` contains many of the standard animations.
 Animations will also be opened when using Open Character and selecting the fighter folder.
 
