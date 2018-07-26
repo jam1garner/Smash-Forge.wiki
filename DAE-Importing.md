@@ -23,22 +23,22 @@ Rotates the imported model by 90 degrees along the X Axis.
 ### Translate UVs vertically by -1
 Shifts all of the UVs down by 1 tile.
 ### Import Textures  
-Imports all textures associated with the model into the NUT Editor, as long as their names are 1 to 8-digit hexadecimal numbers and are either DDS or PNG image files.
+*Currently not functioning.*
 ### Ignore Vertex Colors (sets all to 127)
 Sets all Vertex Colors on the model to 127, 127, 127, 127.
 ### Divide vertex color values by 2
 Divides the RGB values (not alpha) by 2 for all parts of the model with vertex colors. 3d modeling programs typically use 255 as white; Smash 4 uses 127 as white.
 ### Smooth Normals
-Averages the normals of the imported model.  
+Averages the normals of the imported model. *Not recommended.*
 ### Use Stage Material
 Assigns a basic stage material to all models. The material flags will be set to `A2001001`.   
 ### Scale
 Scales the imported model using this value as a multiplier.  
 ### Open VBN
-Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."    
+Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."   
+
 ### Vert Type
-The precision of the vertex normals, tangents, and bitangents. Currently, tangents and bitangents are always recalculated on import. To have a model save tangents/bitangents, you need to use a vert type that supports tangents/bitangents.    
-**Recommended:** Normals, Tan, Bi-Tan (Half Float)
+The precision of the vertex normals, tangents, and bitangents. Tangents and bitangents are always recalculated on import. To have a model save tangents/bitangents, you need to use a vert type that supports tangents/bitangents.  
 
 | Vert Type | Size per vert |
 | --------- | ------------- |
@@ -47,9 +47,11 @@ The precision of the vertex normals, tangents, and bitangents. Currently, tangen
 | Normals, Tan, Bi-Tan (Float) | 52 bytes |
 | Normals (Half Float) | 8 bytes |
 | Normals, Tan, Bi-Tan (Half Float) | 24 bytes |
+
+**Recommended:** Normals, Tan, Bi-Tan (Half Float)
+
 ### Weight Type
-The precision of the bone weights.    
-**Recommended:** Byte
+The precision of the vertex bone weights.    
 
 | Weight Type | Size per vert |
 | --------- | ------------- |
@@ -57,3 +59,5 @@ The precision of the bone weights.
 | Float | 32 bytes |
 | Half Float | 16 bytes |
 | Byte | 8 bytes |
+
+**Recommended:** Byte
