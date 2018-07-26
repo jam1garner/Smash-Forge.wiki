@@ -1,26 +1,20 @@
 # Minimum System Requirements
-Smash Forge uses OpenGL for rendering.
-Forge requires at least OpenGL and GLSL versions 3.30 for model and texture rendering.
-Rendering for hitboxes, hurtboxes, LVD, bones, etc uses legacy features of OpenGL and should work
-fine on most systems.
+| Feature | OpenGL Version |
+| ------------- | ------------- |
+| Shaders (models, textures, background) | 3.3 |
+| NUT PNG export and viewport PNG renders | 3.3 |
+| Overlays (LVD, bones, bounding boxes, etc) | 2.1 or higher (older versions not tested) |
 
 # Rendering on Legacy Hardware
-Forge will still run on older hardware, but shader rendering will be disabled. Models will be invisible and textures will appear solid black or white. This is the expected behavior. If your system does not support the necessary OpenGL version, please only post bug reports for crashes. *If a warning message appears for shader compilation errors, it's safe to click "Ok" or close the warning prompt.*
+Forge will still run on older hardware, but shader rendering will be disabled. Models will be invisible and textures will appear solid black or white. This is the expected behavior. If your system does not support the necessary OpenGL version, please only post bug reports for crashes.
 
 # Reporting Rendering Issues
-Rendering and shaders in Smash Forge are constantly be changed and improved. Due to the
-nature of OpenGL, rendering may not work properly on certain systems.  
+Due to the nature of OpenGL, rendering may not work properly, even on modern systems. Hardware and driver differences between graphics processors may result in crashes or visual differences.
+
+**Rendering is tested on the latest AMD Radeon and Intel Integrated graphics drivers. Other graphics processors may experience more driver related bugs.**
 
 You can report issues in the #Smash-Forge channel of the Smash 4 Modding discord or on the
- [Bug Tracker](https://github.com/jam1garner/Smash-Forge/issues). Please upload the shader error logs when reporting issues. Note that issues reported on Github are checked less frequently.
-
-If models appear invisible (just bones render)
-or the textures in the NUT Editor and Material Editor appear white, this is most likely a shader
-issue.
-
-If Forge crashes when opening models, your system most likely doesn't support the necessary version of OpenGL. **Be sure you have downloaded the latest drivers.** Uploading a shader error log will still be helpful in this case. Some shader compilation errors may also cause crashes.
-
-If there are issues with bones or LVD rendering, for example, this is most likely a bug within the program. Please report these issues so they can be fixed. Descriptions of what specifically is broken is necessary to diagnose these issues.
+ [Bug Tracker](https://github.com/jam1garner/Smash-Forge/issues). Please upload the shader error logs when reporting issues involving models or textures.
 
 ## Shader Error Logs
 Smash Forge can generate error logs for all of the shaders to better help the developers debug
@@ -34,9 +28,11 @@ Logs` folder in Forge's main directory. Please send a zip of all the error logs 
 all the files individually.
 
 ### System information
-*Shaders are developed on modern AMD and Intel graphics, so Nvidia Geforce users are more likely to encounter rendering errors.*
 The shader error log contains basic system information to see what systems are having issues with
-rendering in Forge. Keep in mind the error logs will look slightly for different systems. The following examples are of modern GPUS. The version numbers for each of the examples is 4.50, but each is formatted slightly differently. Only version 3.30 is required, which was released around 2010. *Older versions of OpenGL will not be supported at this time.*
+rendering in Forge. Keep in mind the error logs will look slightly for different systems. The
+following examples are of modern GPUS. The version numbers for each of the examples is 4.50, but
+each is formatted slightly differently. Only version 3.30 is required, which was released
+around 2010. *Older versions of OpenGL will not be supported.*
 
 ```
 Vendor: ATI Technologies Inc.
