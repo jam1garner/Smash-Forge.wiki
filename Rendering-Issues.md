@@ -6,6 +6,7 @@
 | Overlays (LVD, bones, bounding boxes, etc) | 2.1 or higher (older versions not tested) |
 
 # Rendering on Legacy Hardware
+[[https://github.com/jam1garner/Smash-Forge/wiki/Images/Rendering Errors/Application OpenGL Failed.png]]  
 Forge will still run on older hardware, but shader rendering will be disabled. Models will be invisible and textures will appear solid black or white. This is the expected behavior. If your system does not support the necessary OpenGL version, please only post bug reports for crashes.
 
 # Reporting Rendering Issues
