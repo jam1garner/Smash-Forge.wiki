@@ -117,13 +117,13 @@ the NUT is causing the game to freeze, most likely from incorrect mip map counts
 | 64x64, 64x32 | 1, 3, 4 |
 | 32x32 | 1 |
 
-### Converting Default NUT to Custom
-1. open model.nut
-2. export entire NUT
-3. resave all textures with mipmaps as DXT1 or DXT5
-4. resave ABGR8888 textures as .png or DXT1
-5. import entire NUT
-6. save new NUT
+### Converting Default NUT to DDS
+1. Open the NUT.
+2. Export entire NUT to a folder.
+3. Click yes to regenerate mipmaps when prompted.
+4. Create a new NUT.
+5. Import all from the previous folder.
+6. Save and replace the old NUT with the new NUT.
 
 ## Creating a New Custom NUT in Forge
 Forge is a much easier method for creating custom NUT files than the previous
@@ -142,8 +142,6 @@ texture ID in hexadecimal. Textures should be named `40220001.DDS` rather than
 2. Texture > Import for each NUT
 3. save new NUT
 
-## Editing Custom NUTS
-Custom NUTs can easily be edited. The NUT Editor enables adding, removing, and
+## Editing DDS NUTS
+DDS NUTs can easily be edited. The NUT Editor enables adding, removing, and
 replacing DDS textures in the NUT. Be sure to save the NUT after making changes.
-Default NUTs only need to be remade once, so only textures that are edited need
-to be resaved for custom NUTs.
