@@ -40,6 +40,8 @@ Export the selected texture as a DDS file to be used with other programs.
 Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.
 ### Export as PNG
 Export the selected texture as a PNG with alpha. This is more reliable than DDS export. Note that PNG does not support mipmaps.
+### Regenerate Mipmaps
+Regenerates the existing mipmaps based on the base mip level. This will fix DDS textures exported from GTX NUTs, which fail to export mipmaps properly. 
 
 # Editing Menu
 When opening the NUT Editor, the edit menu will appear at the top of the program.
