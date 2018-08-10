@@ -84,13 +84,29 @@ Your texture IDs must be valid numbers in hex for everything to work properly.
 |Byte 3 | Slot Number | 00 (c00) |
 |Byte 4 | Texture Number | 01 (texture 1) |
 
-## NUT Editor Limitations
-Forge currently doesn't support importing the uncompressed `ABGR8888` format.
-Some other formats may also not work. Instead, import ABGR textures as `.png`,
-which will work both in game and in Forge. When exporting default nuts, mip maps
-will not be preserved. Mip maps will be preserved for custom nuts, however.
-Editing default nuts using Forge's NUT Editor requires you to remake the NUT.
-The process is described in the following sections.
+## Supported Texture Formats
+
+| NUT Format | BCn|
+| ----- | ---- |
+| RgbaS3tcDxt1 | (BC1) |
+| RgbaS3tcDxt3 | (BC2) |
+| RgbaS3tcDxt5 | (BC3) |
+| Rgb16 | *N/A* |
+| Rgba/Abgr | *N/A* |
+| RedRgtc1 | (BC4) |
+| RgRgtc2 | (BC5) |
+
+
+| DDS Format | BCn|
+| ----- | ---- |
+| RgbaS3tcDxt1 | (BC1) |
+| RgbaS3tcDxt3 | (BC2) |
+| RgbaS3tcDxt5 | (BC3) |
+| RedRgtc1 | (BC4) |
+| RgRgtc2 | (BC5) |
+| Rgba | *N/A* |
+
+*Note: Import RGBA/ABGR textures as `.png`.*
 
 ## Editing Default NUTs in Forge
 Due to differences in format, if you choose to use Smash Forge to edit a
