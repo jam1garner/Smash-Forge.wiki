@@ -94,7 +94,7 @@ Texture icons are generated for any NUT files that are currently open.
 ## Texture ID
 Displays the ID associated with the currently selected texture. If you want to change the ID in the
 NUT itself, use the NUT Editor instead. The Texture ID should match a texture in the model.nut or a
-dummy texture ID. Incorrect texture IDs will render as black in the RGB/ALpha previews and white
+dummy texture ID. Incorrect texture IDs will render as black in the RGB/Alpha previews and white
 in the textures list.
 
 ## Texture Properties
