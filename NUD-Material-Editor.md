@@ -3,36 +3,7 @@ All values update in real time. Rendering is not supported for all values, howev
 the NUD to preserve any changes.
 
 # Material Presets  
-If you do not have the material presets listed below, you should redownload the latest_commit.zip. Descriptions, images, and usage tips can be found in Part 2 of the material editing guide.  
-* Character Mats
-    * Mat01 [Beginners Material]
-    * Mat02 [Standard Nrm Map]
-    * Mat03 [Skin Ramp]
-    * Mat04 [Metal NUD]
-    * Mat05 [Metal Ganon Armor]
-    * Mat06 [Metal Reflectivity Map]
-    * Mat07 [Cel-Shade]
-    * Mat08 [Material Colored Hair]
-    * Mat09 [Satin Material]
-    * Mat10 [Smash64 Look]
-    * Mat11 [JoeTE Glow]
-    * Mat12 [Bayo Hair Spec Ramp]
-* Stage Mats
-    * Mat01 [Regular]
-    * Mat02 [Glow]
-    * Mat03 [Diffuse + Light map]
-    * Mat04 [DiffuseSpec + Reflection]
-    * Mat05 [Water + Norm]
-    * Mat06 [Water + Cubemap]
-    * Mat07 [Diffuse + Norm]
-    * Mat08 [Diffuse + Cubemap]
-    * Mat09 [Diffuse + Cubemap+Norm]
-    * Mat10 [Diffuse + Diffuse]
-    * Mat11 [Regular + Colors]
-    * Mat12 [Magma + 3 UV]
-    * Mat13 [Diffuse + Refl + finalColor]
-    * Mat14 [Clouds + Norm]
-    * Mat15 [Cubemap + Norm + Char Reflection]
+Forge's updater will not overwrite the existing presets. Download the latest commit from Github to ensure you have the latest presets. Descriptions, images, and usage tips can be found in Part 2 of the material editing guide.   
 
 ### Load Preset  
 Replace the current material with one of the material presets. There are different presets for
