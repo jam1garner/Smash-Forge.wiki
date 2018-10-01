@@ -118,11 +118,11 @@ entire NUT to create a new NUT. After completing these steps correctly, you can
 import, replace, and edit the textures as you normally would with a custom NUT
 file.
 
-### Mip Map Counts
-Autogenerating mip maps should work in most cases. Refer to the values below if
-the NUT is causing the game to freeze, most likely from incorrect mip map counts.
+### Mipmap Counts
+Autogenerating mipmaps should work in most cases. Refer to the values below if
+the NUT is causing the game to freeze, most likely from incorrect mipmap counts.
 
-| Resolution | Mip Maps|
+| Resolution | Mipmaps|
 | --------- | -------- |
 | 4096x4096 | 3, 4, 13 |
 | 2048x2048, 2048x1024 | 3, 4, 12 |
