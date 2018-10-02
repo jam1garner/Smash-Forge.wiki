@@ -19,8 +19,9 @@ instead.
 Save all textures from the selected NUT as DDS files to the specified folder.
 This does not preserve mipmaps for unmodified NUT files from the game.  
 ### Export to Folder as PNG
-Save all the textures from the selected NUT as PNG files with alpha to the specified folder.
-Note that PNG does not support mipmaps. Using the `(Separate Alpha)` option will save the images as `<texid>_rgb.png` and `<texid>_alpha.png`.
+Save all the textures from the selected NUT as PNG files with alpha to the specified folder. Note
+that PNG does not support mipmaps. Using the `(Separate Alpha)` option will save the images as
+`<texid>_rgb.png` and `<texid>_alpha.png`.
 ### Import from Folder
 Imports all the DDS files from the specified folder and creates a new NUT.  
 ### Set TexID for NUT
@@ -39,9 +40,11 @@ Export the selected texture as a DDS file to be used with other programs.
 ### Remove
 Deletes the selected texture from the NUT. This change will become permanent once you save the NUT.
 ### Export as PNG
-Export the selected texture as a PNG with alpha. This is more reliable than DDS export. Note that PNG does not support mipmaps.
+Export the selected texture as a PNG with alpha. This is more reliable than DDS export. Note that
+PNG does not support mipmaps.
 ### Regenerate Mipmaps
-Regenerates the existing mipmaps based on the base mip level. This will fix DDS textures exported from GTX NUTs, which fail to export mipmaps properly. 
+Regenerates the existing mipmaps based on the base mip level. This will fix DDS textures exported
+from GTX NUTs, which fail to export mipmaps properly.
 
 # Editing Menu
 When opening the NUT Editor, the edit menu will appear at the top of the program.
@@ -109,16 +112,14 @@ Your texture IDs must be valid numbers in hex for everything to work properly.
 *Note: Import RGBA/ABGR textures as `.png`.*
 
 ## Editing Default NUTs in Forge
-Due to differences in format, if you choose to use Smash Forge to edit an
-unedited NUT file from the game or a  NUT modified using Injectpack, you will need to recreate the NUT.
-This requires you to export the entire NUT and resave all the textures. Save the
-textures as DXT1 or DXT5 with mipmaps. Forge currently doesn't support ABGR8888.
-Use png instead. 
+**Due to differences in format, unedited NUT file from the game or NUT files modified using
+*Injectpack will need to be converted before editing in Smash Forge.**
+This requires you to export the entire NUT and resave all the textures. Save the textures as DXT1 or
+DXT5 with mipmaps. Forge currently doesn't support ABGR8888 textures, so use PNG instead.
 
-If quality isn't a major concern, follow the steps in `Converting Default NUT to DDS`
-to regenerate the entire NUT. After completing these steps correctly, you can import, replace, 
-and edit the textures as you normally would with a custom NUT
-file.
+If quality isn't a major concern, follow the steps in `Converting Default NUT to DDS` to regenerate
+the entire NUT. After completing these steps correctly, you can import, replace, and edit the
+textures as you normally would with a custom NUT file.
 
 ### Mipmap Counts
 Autogenerating mipmaps should work in most cases. Refer to the values below if
