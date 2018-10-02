@@ -113,7 +113,7 @@ Your texture IDs must be valid numbers in hex for everything to work properly.
 
 ## Editing Default NUTs in Forge
 **Due to differences in format, unedited NUT file from the game or NUT files modified using
-*Injectpack will need to be converted before editing in Smash Forge.**
+Injectpack will need to be converted before editing in Smash Forge.**
 This requires you to export the entire NUT and resave all the textures. Save the textures as DXT1 or
 DXT5 with mipmaps. Forge currently doesn't support ABGR8888 textures, so use PNG instead.
 
