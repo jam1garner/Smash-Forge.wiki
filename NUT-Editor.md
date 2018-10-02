@@ -109,13 +109,15 @@ Your texture IDs must be valid numbers in hex for everything to work properly.
 *Note: Import RGBA/ABGR textures as `.png`.*
 
 ## Editing Default NUTs in Forge
-Due to differences in format, if you choose to use Smash Forge to edit a
-previously unedited NUT file from the game, you will need to recreate the NUT.
+Due to differences in format, if you choose to use Smash Forge to edit an
+unedited NUT file from the game or a  NUT modified using Injectpack, you will need to recreate the NUT.
 This requires you to export the entire NUT and resave all the textures. Save the
 textures as DXT1 or DXT5 with mipmaps. Forge currently doesn't support ABGR8888.
-Use png instead. Once you have resaved all the textures, you can import the
-entire NUT to create a new NUT. After completing these steps correctly, you can
-import, replace, and edit the textures as you normally would with a custom NUT
+Use png instead. 
+
+If quality isn't a major concern, follow the steps in `Converting Default NUT to DDS`
+to regenerate the entire NUT. After completing these steps correctly, you can import, replace, 
+and edit the textures as you normally would with a custom NUT
 file.
 
 ### Mipmap Counts
@@ -135,11 +137,8 @@ the NUT is causing the game to freeze, most likely from incorrect mipmap counts.
 
 ### Converting Default NUT to DDS
 1. Open the NUT.
-2. Export entire NUT to a folder.
-3. Click yes to regenerate mipmaps when prompted.
-4. Create a new NUT.
-5. Import all from the previous folder.
-6. Save and replace the old NUT with the new NUT.
+2. Right click in an empty space in the textures list and select "Regenerate All Existing Mipmaps."
+3. Save the NUT.
 
 ## Creating a New Custom NUT in Forge
 Forge is a much easier method for creating custom NUT files than the previous
@@ -150,13 +149,13 @@ texture ID in hexadecimal. Textures should be named `40220001.DDS` rather than
 `MyTexture.DDS`, for example.  
 
 ### Method 1
-1. import entire NUT
-2. save new NUT  
+1. Import the entire NUT from folder of DDS files.
+2. Save the NUT.
 
 ### Method 2
 1. File > New NUT
 2. Texture > Import for each NUT
-3. save new NUT
+3. save the NUT.
 
 ## Editing DDS NUTS
 DDS NUTs can easily be edited. The NUT Editor enables adding, removing, and
