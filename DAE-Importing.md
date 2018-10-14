@@ -35,7 +35,7 @@ Assigns a basic stage material to all models. The material flags will be set to 
 ### Scale
 Scales the imported model using this value as a multiplier.  
 ### Open VBN
-Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import."   
+Models may have the incorrect orientation when importing. This can usually be fixed by opening the appropriate VBN file from the import menu before clicking "import." This may also fix issues with models being invisible in Forge after opening the exported NUD.     
 
 ### Vert Type
 The precision of the vertex normals, tangents, and bitangents. Tangents and bitangents are always recalculated on import. To have a model save tangents/bitangents, you need to use a vert type that supports tangents/bitangents.  
