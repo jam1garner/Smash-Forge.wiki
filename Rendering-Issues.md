@@ -14,7 +14,7 @@ Due to the nature of OpenGL, rendering may not work properly, even on modern sys
 
 **Rendering is tested on the latest AMD Radeon and Intel Integrated graphics drivers. Other graphics processors may experience more driver related bugs.**
 
-You can report issues in the #Smash-Forge channel of the Smash 4 Modding discord or on the
+You can report issues in the
  [Bug Tracker](https://github.com/jam1garner/Smash-Forge/issues). Please upload the shader error logs when reporting issues involving models or textures.
 
 ## Shader Error Logs
