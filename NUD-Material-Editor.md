@@ -111,3 +111,5 @@ You can find [Part 1](https://gamebanana.com/tuts/12139) and [Part
 2](https://gamebanana.com/tuts/12214) of the material editing guide on Gamebanana. Part 1 covers
 many of the material properties and includes example images and explanations. Part 2 explains flags,
 material presets, textures, and other effects.
+
+[Material Research Repository](https://github.com/ScanMountGoat/Sm4sh-Material-Research)
